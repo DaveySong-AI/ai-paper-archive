@@ -1,0 +1,72 @@
+{
+  "abstract": "MIT 提出 SwaT（Swarm Telepathy）方法，实现不同 LLM 家族间 KV-cache 的跨模型传递：通过轻量级冻结翻译器转换 KV-cache 格式，无需微调主体模型，训练成本低于1 GPU-day，平均准确率提升约40%。",
+  "keyPoints": [
+    "首次实现跨模型家族（如 LLaMA ↔ Gemma ↔ Phi）的 KV-cache 直接复用",
+    "引入轻量冻结翻译器，完成 KV-cache 的结构对齐与格式转换",
+    "发送方与接收方主干模型全程冻结，不修改原始权重",
+    "训练开销极低（<1 GPU-day），支持即插即用式多模型协同",
+    "在多步推理与代理任务中验证有效性，平均准确率提升显著"
+  ],
+  "method": {
+    "problem": "不同架构 LLM 之间无法直接共享中间状态（KV-cache），导致多模型协同需依赖低效文本接口",
+    "approach": "以 KV-cache 为媒介替代文本通信，通过翻译器桥接异构模型的键值缓存表示",
+    "design": [
+      "设计分层 KV 映射模块，解耦位置编码、头维度与层归一化差异",
+      "采用参数高效适配（PEFT）策略仅训练翻译器，主干冻结",
+      "引入缓存保真度损失函数，约束翻译后 KV 的语义一致性",
+      "支持单向/双向 KV 传递，兼容多种模型组合"
+    ],
+    "setup": "详见原文"
+  },
+  "conclusion": {
+    "findings": "KV-cache 可作为比文本更高效、更保真的跨模型通信载体；翻译器能有效弥合架构鸿沟",
+    "impact": "为多模型智能体（LLM swarm）、异构模型联邦推理、低开销模型协作提供新范式",
+    "limitations": "当前仅验证有限模型族组合；长程依赖与动态长度场景泛化性待验证"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "SwaT",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "跨模型通信瓶颈",
+        "note": "不同LLM家族KV-cache不兼容，被迫退化为文本交互，信息损失大",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "KV翻译器",
+        "note": "轻量冻结模块，将源模型KV映射为目标模型KV格式，主干完全冻结",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "跨家族KV传递",
+        "note": "首次支持LLaMA/Gemma/Phi等异构模型间KV-cache直传，无需文本中转",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "准确率+40%",
+        "note": "在多步推理与agent任务中平均准确率提升约40%，训练成本<1 GPU-day",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "智能体新范式",
+        "note": "推动LLM Swarm、异构联邦推理发展，降低多模型协同部署门槛",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}
