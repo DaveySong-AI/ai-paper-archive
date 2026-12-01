@@ -1,0 +1,72 @@
+{
+  "abstract": "Molecule.one 与 Google 合作，利用 Gemini-4 Argon 和 Molecule.one 的 Maria 平台，在一个月内实现端到端自主化学发现：AI 自主提出科学问题、设计‘一锅法’骨架编辑（去氮）实验方案，并完成验证。该工作标志 AI 开始具备独立提出新化学路径的能力，指向超越人类直觉的‘外星科学’范式。",
+  "keyPoints": [
+    "首次实现 AI 全流程自主化学发现（问题提出→方案设计→实验验证）",
+    "提出并验证一种新型‘一锅法’分子骨架编辑策略：选择性去除单个氮原子",
+    "Gemini-4 Argon 作为推理核心，Maria 作为化学执行与反馈平台",
+    "整个闭环在约30天内完成，关键方案于72小时内生成",
+    "成果挑战传统人主导科研范式，引出‘alien science’概念"
+  ],
+  "method": {
+    "problem": "如何让AI系统在无人类直接干预下，自主发现并验证具有科学意义的新化学转化路径",
+    "approach": "构建双AI协同闭环：Gemini-4 Argon负责科学推理与假设生成，Maria平台负责化学可行性评估、实验设计与结果反馈",
+    "design": [
+      "多步化学逻辑链自动推演机制",
+      "基于反应规则与量子化学启发的骨架编辑可行性过滤",
+      "实时实验数据驱动的假设迭代更新",
+      "人机交互轻量接口（仅用于初始目标设定与最终确认）"
+    ],
+    "setup": "实验在Molecule.one自动化合成平台执行；验证采用LC-MS与NMR；训练数据含百万级已知反应及未发表失败案例"
+  },
+  "conclusion": {
+    "findings": "AI可独立提出并验证人类尚未探索的分子编辑策略，且路径符合化学原理但超出常规经验直觉",
+    "impact": "为药物发现、材料设计提供全新自动化范式，推动‘AI原生科学’发展",
+    "limitations": "当前仅限小分子有机转化；对复杂生物体系或长周期反应尚未验证；可解释性依赖后验分析"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Gemini-Mari…",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "自主化学发现",
+        "note": "AI需独立完成从问题提出到实验验证的全链条",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "双AI协同闭环",
+        "note": "Gemini推理 + Maria执行，形成带反馈的自主科研循环",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "去氮骨架编辑",
+        "note": "首次AI提出的‘一锅法’选择性脱氮策略，突破传统保护/去保护范式",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "72小时方案生成",
+        "note": "关键化学路径在三天内由AI自主产出并通过实验验证",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "外星科学范式",
+        "note": "揭示AI可能发现人类化学直觉无法覆盖的新反应空间",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

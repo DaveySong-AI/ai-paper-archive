@@ -1,0 +1,72 @@
+{
+  "abstract": "微软Code|AI与VS Code团队提出一种统一架构，使用单一模型同时支持GitHub Copilot的代码补全、邻近编辑和远距离编辑。模型输出带锚点的diff patch而非原始代码，每个响应可包含多个编辑操作，客户端利用缓存实现高效上下文复用，显著降低token消耗（减少58.93%）。",
+  "keyPoints": [
+    "首次用单一大模型统一处理补全、邻近编辑、远距离编辑三类任务",
+    "输出格式从原始代码改为带语义锚点的diff patch，提升编辑精准性与可组合性",
+    "单次响应支持多编辑操作，减少往返请求与冗余token开销",
+    "客户端缓存机制协同模型，实现上下文感知的增量编辑推理",
+    "实证显示token用量下降58.93%，兼顾效率、准确性与工程可部署性"
+  ],
+  "method": {
+    "problem": "代码智能辅助中补全与编辑任务割裂、输出冗余、上下文复用低效",
+    "approach": "设计统一生成范式：将所有代码生成行为建模为锚点引导的结构化diff编辑",
+    "design": [
+      "锚点驱动的diff patch生成：在源码中定位语义稳定位置作为编辑锚点",
+      "多编辑打包机制：单次响应内聚合多个独立diff操作",
+      "客户端缓存协同：缓存历史编辑状态以支持锚点解析与上下文对齐",
+      "统一训练目标：联合优化补全、邻近/远距编辑的序列到结构化patch映射"
+    ],
+    "setup": "详见原文"
+  },
+  "conclusion": {
+    "findings": "单一模型可高质量覆盖Copilot核心交互模式，diff patch输出大幅降低token成本并增强编辑可控性",
+    "impact": "推动代码生成从‘文本续写’范式转向‘结构化编辑’范式，为IDE级AI助手提供新架构基准",
+    "limitations": "锚点鲁棒性依赖源码结构稳定性；远距离编辑在高度动态上下文中需进一步验证"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Copilot Uni…",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "任务割裂低效",
+        "note": "补全、邻近编辑、远距编辑长期由不同模型或策略处理，token冗余高",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "锚点diff生成",
+        "note": "将所有输出转为带源码锚点的结构化diff patch，支持多编辑打包",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "单模型统一架构",
+        "note": "首个在生产级Copilot中验证的端到端统一模型，token减少58.93%",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "客户端缓存协同",
+        "note": "缓存历史编辑状态，支撑锚点解析与上下文增量更新，降低延迟",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "编辑范式升级",
+        "note": "推动代码生成从文本续写转向可组合、可验证、可回溯的结构化编辑",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

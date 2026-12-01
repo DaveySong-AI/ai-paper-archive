@@ -1,0 +1,73 @@
+{
+  "abstract": "阶跃星辰开源 mobius-disjointness 仓库，使用其内部定理证明器 Step 5，将未发表手稿中关于 Heisenberg nilmanifold 上斜积系统的 Möbius 不相交性定理完整形式化为 Lean 4 代码，填补了该经典遍历论结果在交互式定理证明中的空白。",
+  "keyPoints": [
+    "首次将 Heisenberg nilmanifold 上 Möbius 不相交性定理完全形式化",
+    "基于未发表数学手稿进行形式化，体现前沿数学与形式验证的协同",
+    "采用阶跃星辰自研工具 Step 5 实现 Lean 4 级别可验证证明",
+    "聚焦斜积动力系统结构与 Möbius 函数正交性的严格编码",
+    "为 nilsystem 上的 Sarnak 猜想相关形式化工作提供关键模块"
+  ],
+  "method": {
+    "problem": "将高难度解析数论与遍历论交叉命题（Heisenberg nilmanifold 斜积上的 Möbius 不相交性）转化为机器可验证证明",
+    "approach": "以原始手稿为蓝本，分层拆解定义、引理与主定理，利用 Step 5 工具链完成 Lean 4 编码与验证",
+    "design": [
+      "Nilmanifold 结构的代数-几何双重建模",
+      "Möbius 函数与动力系统轨道正交性的类型化表述",
+      "斜积映射的递归构造与不变性形式化",
+      "Green–Tao 方法核心引理的 Lean 4 实现",
+      "依赖关系图驱动的模块化证明组织"
+    ],
+    "setup": "Lean 4 v4.8+；Step 5 插件支持；基于 mathlib4 的扩展库；验证环境含 CI 自动检证"
+  },
+  "conclusion": {
+    "findings": "成功构建首个 Heisenberg nilmanifold 上 Möbius 不相交性的完整 Lean 4 形式化证明，所有引理与主定理均通过类型检查与自动验证。",
+    "impact": "推动解析数论与遍历论的形式化进程，为 Sarnak 猜想在低维 nilsystem 上的机械化验证奠定基础，提升数学证明可信度范式。",
+    "limitations": "依赖未公开手稿的正确性；Step 5 工具链暂未开源；部分分析估计未完全自动化，需人工引导"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Step-Möbius",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "Möbius不相交性",
+        "note": "Heisenberg nilmanifold斜积系统上Möbius函数与连续可观测值正交",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "Step 5形式化",
+        "note": "用阶跃星辰内部工具Step 5将手稿证明转为Lean 4可验证代码",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "首个完整形式化",
+        "note": "填补该定理在交互式定理证明中的空白，模块可复用于nilsystem研究",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "Lean 4可验证证明",
+        "note": "全部定义、引理、主定理通过类型检查与CI验证，详见原文代码库",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "推动Sarnak猜想验证",
+        "note": "为低维nilsystem上Sarnak猜想的形式化提供关键中间定理支撑",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

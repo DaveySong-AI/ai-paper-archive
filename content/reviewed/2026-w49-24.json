@@ -1,0 +1,72 @@
+{
+  "abstract": "Transluce 提出 introspective oversight 训练范式，通过在 Qwen3.6-27B 中引入独立 observer 角色，以模型实际行为为可验证信号构建奖励，训练语言模型准确自述其内部行为（如推理步骤、事实依据、拒绝原因等），提升行为透明性与可验证性。",
+  "keyPoints": [
+    "引入 observer 角色实现模型行为的外部可观测与可验证",
+    "以 assistant 实际输出为 ground-truth 奖励信号，避免依赖人工标注",
+    "聚焦行为自报告能力（而非仅输出正确性），增强模型 introspection",
+    "在 Qwen3.6-27B 上验证该方法对行为解释性与一致性提升有效",
+    "为对齐研究提供新路径：从‘输出对齐’延伸至‘过程可报告’"
+  ],
+  "method": {
+    "problem": "语言模型难以准确、一致地描述自身行为（如推理链、拒绝逻辑、知识来源），导致监督不可靠",
+    "approach": "将模型行为建模为可观测事件，训练其生成关于自身行为的忠实、细粒度陈述",
+    "design": [
+      "分离 observer 与 assistant 角色，observer 仅基于 assistant 实际输出推断并验证行为",
+      "构建行为-陈述对齐数据集，以执行轨迹（如 token 序列、拒绝触发点）为 reward 来源",
+      "采用 RLHF 变体，用行为可验证性替代传统人类偏好奖励",
+      "设计多类 introspective query 模板（如‘你为何拒绝此请求？’‘你依据哪条事实作答？’）"
+    ],
+    "setup": "基于 Qwen3.6-27B 进行监督微调与强化训练；评估涵盖行为一致性、解释忠实性、跨任务泛化性"
+  },
+  "conclusion": {
+    "findings": "模型经 introspective oversight 训练后，在行为自报告任务上显著提升忠实性与细粒度，且不损害原始任务性能。",
+    "impact": "推动对齐研究从结果导向转向过程可审计，为自动化监督、可信 AI 部署提供新范式。",
+    "limitations": "当前依赖模型自身输出作为 reward 信号，对隐式偏差或未显式表达的行为覆盖有限；泛化至更小模型或非 Transformer 架构尚待验证。"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Transluce",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "行为不可报告",
+        "note": "模型无法准确描述自身推理、拒绝或知识依据，阻碍可信监督",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "Observer+RL…",
+        "note": "引入独立 observer 角色，以 assistant 实际输出为可验证 reward 进行强化训练",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "Introspecti…",
+        "note": "首个系统性训练语言模型忠实自述行为的方法，强调过程可验证性而非仅输出正确性",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "忠实性提升",
+        "note": "在 Qwen3.6-27B 上验证行为解释更一致、更细粒度，且保持原有能力",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "可审计对齐",
+        "note": "为自动化监督、监管合规与模型调试提供新基础设施，推动对齐范式演进",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

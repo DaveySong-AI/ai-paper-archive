@@ -1,0 +1,71 @@
+{
+  "abstract": "UCSD Hao AI Lab 对 vLLM 项目超5000个PR进行审计，发现90–95%的真实代码改动位于支持热重载的安全边界内；但若修改涉及编译内核、原生CUDA代码或捕获的CUDA图，则仅保持权重常驻（keeping weights warm）不足以保障热重载正确性。",
+  "keyPoints": [
+    "热重载可行性高度依赖改动位置：多数PR（90–95%）不触碰底层CUDA敏感层",
+    "编译内核、原生CUDA实现与CUDA图捕获是热重载的主要失效点",
+    "‘保持权重常驻’是必要但不充分条件，需配套运行时可重载性验证机制",
+    "审计结果为vLLM热更新工程实践提供了实证边界与风险分类依据"
+  ],
+  "method": {
+    "problem": "评估vLLM中真实PR对热重载能力的实际影响范围与失效模式",
+    "approach": "基于代码变更粒度（文件/函数/IR层）对5000+ PR进行人工+规则辅助分类审计",
+    "design": [
+      "定义热重载安全边界：排除CUDA kernel、Triton算子、CUDA Graph相关文件",
+      "构建PR变更影响分析流水线，标记是否触及不可重载组件",
+      "交叉验证典型失败案例的运行时行为（如kernel重编译缺失导致崩溃）",
+      "统计各模块（attention、MLP、kv cache等）的改动分布与重载兼容性"
+    ],
+    "setup": "审计对象为vLLM开源仓库历史PR；未报告具体硬件/版本配置，详见原文"
+  },
+  "conclusion": {
+    "findings": "绝大多数vLLM功能迭代可在不重启服务前提下热重载，但底层CUDA相关修改仍需冷重启",
+    "impact": "为大模型推理服务的高可用架构设计提供实证指导，推动热更新工具链向CUDA感知方向演进",
+    "limitations": "未量化不同CUDA改动类型的具体失败率；未覆盖vLLM未来新增的异构加速器支持"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "vLLM热重载审计",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "热重载失效归因",
+        "note": "哪些PR改动会导致热重载失败？核心瓶颈在何处？",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "PR级审计框架",
+        "note": "结合代码变更定位与CUDA敏感模块映射，实现自动化分类",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "安全边界实证",
+        "note": "首次给出vLLM中90–95% PR支持热重载的统计证据",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "CUDA为关键瓶颈",
+        "note": "kernel、native CUDA、CUDA Graph三类修改无法热重载",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "驱动热更新演进",
+        "note": "推动推理框架构建CUDA-aware热重载验证与降级机制",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

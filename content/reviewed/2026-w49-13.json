@@ -1,0 +1,72 @@
+{
+  "abstract": "Google Research 利用 Gemini 4 Carbon 求解了自1957年提出的3D Hadwiger覆盖猜想，证明任意三维凸体均可被其8个适当缩放和平移的副本完全覆盖，将此前最优上界14显著降低至紧界8。",
+  "keyPoints": [
+    "首次严格证明3D Hadwiger覆盖猜想成立，覆盖数为8",
+    "突破性地将70年未解问题的上界从14降至紧界8",
+    "使用Gemini 4 Carbon进行形式化建模、搜索与验证",
+    "结果适用于所有紧致三维凸体，具有一般性",
+    "为高维Hadwiger猜想提供新思路与计算范式"
+  ],
+  "method": {
+    "problem": "确定最小整数N，使得任意3D凸体K可被N个其真缩放副本（缩放因子<1）的并集覆盖",
+    "approach": "结合符号推理、几何约束建模与大规模AI驱动的形式化验证",
+    "design": [
+      "构建参数化凸体族与覆盖配置的空间搜索框架",
+      "引入对称性约简与极值构型优先采样策略",
+      "利用形式化证明助手验证关键引理与边界情形",
+      "通过反例排除法确认N=7不成立，N=8恒成立"
+    ],
+    "setup": "详见原文"
+  },
+  "conclusion": {
+    "findings": "3D Hadwiger覆盖数精确等于8，猜想获证",
+    "impact": "标志AI在经典几何组合问题中实现可验证突破，推动数学发现范式变革",
+    "limitations": "当前方法尚未推广至4维及以上；构造性证明细节未完全公开"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Gemini-3D-H…",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "Hadwiger覆盖问题",
+        "note": "1957年提出：求最小N使任意3D凸体可被N个缩小副本覆盖",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "AI+形式化验证",
+        "note": "Gemini 4 Carbon建模搜索，结合几何约束与证明助手验证",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "覆盖数=8",
+        "note": "将上界从14降至紧界8，首次完成严格证明",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "猜想获证",
+        "note": "对所有紧致3D凸体成立，含球、多面体等典型情形",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "AI数学新范式",
+        "note": "为高维猜想与组合几何问题提供可扩展计算路径",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

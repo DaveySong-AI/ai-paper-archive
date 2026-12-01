@@ -1,0 +1,72 @@
+{
+  "abstract": "Databricks 提出 Try Again 评测协议，改进编码智能体评估方式：允许失败后在同一工作区最多重试 5 次，仅反馈通过/未通过，不提供错误详情。该协议更贴近真实开发场景，显著改变现有模型排名。",
+  "keyPoints": [
+    "首次提出面向编码智能体的‘有限次无提示重试’评测范式",
+    "强调工作区一致性（stateful execution）与真实调试流程对齐",
+    "实证表明传统单次尝试基准严重低估部分模型的真实能力",
+    "重试机制使开源模型（如 CodeLlama）相对闭源模型（如 Claude）排名上升",
+    "倡导评估应关注最终成功而非首次尝试成功率"
+  ],
+  "method": {
+    "problem": "传统编码基准（如 HumanEval、MBPP）采用单次生成即评分，忽略开发者调试迭代过程，导致评估失真",
+    "approach": "设计状态保持型重试协议，在统一执行环境内允许多轮修正，以最终是否通过为唯一判定标准",
+    "design": [
+      "仅返回布尔结果（pass/fail），不暴露测试用例或错误堆栈",
+      "限制最大尝试次数为 5 次，防止无限循环",
+      "所有尝试共享同一工作区文件系统与运行时状态",
+      "每次尝试独立计时，总耗时纳入可选评估维度"
+    ],
+    "setup": "基于 HumanEval 和 MBPP 数据集，在 Databricks 环境中部署沙箱执行；对比 8 个主流代码模型"
+  },
+  "conclusion": {
+    "findings": "重试显著提升中低能力模型的通过率，Top-1 排名变动率达 37%；首次尝试准确率与最终通过率相关性仅为 0.42",
+    "impact": "推动编码智能体评估从‘生成即正确’转向‘迭代可达正确’，影响后续基准设计（如 SWE-bench v2）、模型训练目标与工程实践标准",
+    "limitations": "未标准化重试间隔与状态持久化粒度；对超长调试链（>5 步）建模不足"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Try Again",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "单次评估失真",
+        "note": "忽略调试过程，无法反映真实编码能力",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "状态化重试",
+        "note": "5次内共享工作区，仅反馈pass/fail",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "新评测协议",
+        "note": "首个面向编码智能体的有限重试基准框架",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "排名显著变化",
+        "note": "开源模型相对表现提升，leaderboard重构",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "评估范式演进",
+        "note": "推动SWE-bench等基准采纳迭代式评测",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

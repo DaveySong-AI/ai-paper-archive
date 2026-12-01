@@ -1,0 +1,72 @@
+{
+  "abstract": "MIT提出的SwaT（Swarm Telepathy）方法实现跨LLM家族的KV-cache直接传递，通过轻量级翻译器将发送方KV-cache映射至接收方格式，无需文本解码与重编码；模型全程冻结，训练成本低于1 GPU-day，平均准确率提升约40%。",
+  "keyPoints": [
+    "首次实现不同LLM家族间KV-cache的跨架构传递",
+    "引入轻量级可学习KV翻译器，不修改原模型结构",
+    "全程冻结主干模型，仅训练翻译器，资源开销极低",
+    "避免文本token化损失，保留更完整的中间表征信息",
+    "支持异构模型协作，为LLM智能体通信提供新范式"
+  ],
+  "method": {
+    "problem": "LLM智能体间传统文本通信存在信息损失、延迟高、跨模型兼容性差等问题",
+    "approach": "用KV-cache替代文本作为模型间通信载体，通过翻译器实现跨家族KV空间对齐",
+    "design": [
+      "设计双路径KV投影模块：分别适配发送方与接收方的层结构和维度",
+      "采用低秩线性变换+位置感知归一化实现高效跨模型映射",
+      "引入缓存一致性正则项，约束翻译后KV的注意力分布稳定性",
+      "支持单向/双向KV中继，兼容多种多智能体协作拓扑"
+    ],
+    "setup": "在多个指令跟踪与多跳推理任务上验证，涵盖Llama、Phi、Qwen等不同家族模型组合"
+  },
+  "conclusion": {
+    "findings": "KV-cache传递显著提升跨模型任务准确率（平均+40%），降低通信延迟与幻觉率",
+    "impact": "开辟LLM智能体'神经直连'新方向，推动高效、保真、低开销的模型协同范式",
+    "limitations": "当前依赖同层深度近似匹配；对极大差异架构（如RNN-based LLM）泛化性待验证"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "SwaT",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "跨模型通信瓶颈",
+        "note": "文本传递导致信息损失、延迟高、兼容性差",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "KV-cache翻译器",
+        "note": "轻量双路径投影，冻结主干，<1 GPU-day训练",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "跨家族KV传递",
+        "note": "首提异构LLM间KV空间对齐，支持Llama/Phi/Qwen互传",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "准确率+40%",
+        "note": "多任务平均提升，详见原文实验部分",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "智能体神经直连",
+        "note": "为LLM Swarm提供低损、实时、可扩展通信基座",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

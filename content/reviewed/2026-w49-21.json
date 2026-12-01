@@ -1,0 +1,88 @@
+{
+  "abstract": "Amazon 提出七种样本高效的智能体后训练方法，旨在从有限 rollout 中更精准地分配动作信用，避免依赖大量采样。这些方法改进 GRPO 对整条轨迹平均分配奖励的缺陷，涵盖等价步骤合并（SALT）、修订分数回传（MURPHY）、梯度对齐奖励（RAD）等，并通过 nth_prime(n) 编程任务统一验证，总结出五条通用经验。",
+  "keyPoints": [
+    "针对 GRPO 奖励平均化问题，提出信用分配精细化的后训练范式",
+    "SALT 通过合并语义等价的动作步骤减少冗余学习",
+    "MURPHY 引入修订分数机制实现动态、可解释的信用回传",
+    "RAD 利用策略梯度方向对齐奖励信号以提升训练稳定性",
+    "七种方法均在相同编程任务上验证，并提炼出五条跨方法经验"
+  ],
+  "method": {
+    "problem": "智能体后训练中因奖励平均分配导致的样本效率低下与信用归属模糊",
+    "approach": "在固定 rollout 数据集上设计新型信用分配与优化目标，不新增采样",
+    "design": [
+      "等价动作步骤识别与合并（SALT）",
+      "基于修订反馈的逐步信用重标定（MURPHY）",
+      "策略梯度与奖励信号的方向对齐（RAD）",
+      "多粒度轨迹分段奖励归因",
+      "任务驱动的 rollout 重加权机制"
+    ],
+    "setup": "使用 nth_prime(n) 编程任务作为统一评估基准；所有方法共享相同初始 rollout 数据集"
+  },
+  "conclusion": {
+    "findings": "七种方法均显著提升单位 rollout 的学习效率；信用分配的细粒度与可解释性是关键；五条经验揭示了 reward shaping、step-wise credit、gradient-aware alignment 等共性原则",
+    "impact": "推动智能体后训练从‘数据驱动’转向‘推理驱动’，为低资源场景下的 agentic RL 提供新范式",
+    "limitations": "实验集中于符号化编程任务，泛化至视觉/具身环境需进一步验证"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "SEAPT",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "信用分配粗粒度",
+        "note": "GRPO 将整条轨迹奖励平均分配，忽略动作间贡献差异",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "七种后训练法",
+        "note": "SALT/MURPHY/RAD 等均复用原始 rollout，不新增采样",
+        "children": [
+          {
+            "type": "contribution",
+            "label": "SALT",
+            "note": "合并语义等价步骤，压缩无效学习路径",
+            "children": [],
+            "id": "n2-3-4"
+          },
+          {
+            "type": "contribution",
+            "label": "MURPHY",
+            "note": "用修订分数替代原始奖励，实现可解释信用回传",
+            "children": [],
+            "id": "n2-4-5"
+          }
+        ],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "五条经验",
+        "note": "涵盖 reward shaping、step-wise credit、gradient alignment 等共性原则",
+        "children": [],
+        "id": "n5-6"
+      },
+      {
+        "type": "result",
+        "label": "nth_prime 验证",
+        "note": "统一编程任务串联全部方法，量化比较样本效率提升",
+        "children": [],
+        "id": "n6-7"
+      },
+      {
+        "type": "impact",
+        "label": "低资源智能体训练",
+        "note": "为算力受限或 rollout 成本高的场景提供高效后训练新路径",
+        "children": [],
+        "id": "n7-8"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

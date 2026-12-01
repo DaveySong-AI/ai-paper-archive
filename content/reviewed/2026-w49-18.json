@@ -1,0 +1,72 @@
+{
+  "abstract": "Hao AI Lab 指出在 RSI（Retrieval-Augmented Self-Improvement）循环中，评估环节已成为主要性能瓶颈：即使编码模型推理速度大幅提升（如达1500 tps），整体运行时间仅缩短6%，83%的墙钟时间消耗于等待测试评估完成。",
+  "keyPoints": [
+    "评估阶段是RSI循环的实际瓶颈，而非模型推理",
+    "模型加速对端到端RSI耗时改善有限（仅+6%）",
+    "83%的总运行时间由评估等待主导",
+    "该现象在vLLM优化实证中被复现验证",
+    "揭示了RSI系统设计中评估模块亟需并行化与加速"
+  ],
+  "method": {
+    "problem": "RSI循环中端到端效率受限的根本原因不明",
+    "approach": "通过重放真实vLLM优化run，量化各阶段时间占比并分析加速潜力",
+    "design": [
+      "基于6小时原始RSI run进行反事实加速模拟",
+      "设定模型推理上限为1500 tps进行性能归因",
+      "分离推理、评估等待、I/O等关键阶段耗时",
+      "以墙钟时间为统一度量标准进行瓶颈定位"
+    ],
+    "setup": "vLLM-based RSI run，重放UCSD Hao AI Lab实测数据"
+  },
+  "conclusion": {
+    "findings": "评估延迟是RSI循环不可忽视的系统级瓶颈，模型推理加速收益被评估阻塞严重稀释",
+    "impact": "推动RSI架构向评估优先（evaluation-first）、异步评估、轻量代理评估等方向演进",
+    "limitations": "未公开评估模块具体实现细节与延迟构成，定量归因限于单次run重放"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Hao AI Lab …",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "RSI效率瓶颈不明",
+        "note": "传统关注模型推理，忽略评估环节的系统性延迟",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "反事实时间归因",
+        "note": "重放6小时vLLM run，模拟1500 tps推理上限下的耗时变化",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "83%等待评估",
+        "note": "首次量化指出评估等待占RSI墙钟时间绝对主导地位",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "加速仅+6%",
+        "note": "模型推理极致优化后，端到端运行时间改善微弱，详见原文",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "驱动评估架构革新",
+        "note": "呼吁设计异步、并行、近似评估机制以突破RSI吞吐瓶颈",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

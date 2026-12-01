@@ -1,0 +1,72 @@
+{
+  "abstract": "Anthropic 发布四篇格密码理论论文，提出一种新型量子算法，理论上可加速求解ML-KEM与ML-DSA所依赖的格问题（如LWE、SIS），但仅在密钥规模远超实际部署（如数万比特）时具备优势；对NIST标准化的实际参数（如ML-KEM-768），该算法仍显著慢于当前最优经典/量子方法。",
+  "keyPoints": [
+    "首次由AI模型（未发布的Claude变体）辅助发现格密码中的新量子攻击路径",
+    "新量子算法在渐进复杂度上优于已知方法，但仅适用于超大密钥规模",
+    "攻击针对ML-KEM和ML-DSA底层数学问题（LWE/SIS），不构成现实威胁",
+    "工作体现AI在密码分析理论探索中的辅助潜力，非实用攻破",
+    "四篇论文聚焦格密码基础理论，强调参数依赖性与安全边界分析"
+  ],
+  "method": {
+    "problem": "格密码标准ML-KEM与ML-DSA所依赖的LWE和SIS问题的量子求解效率优化",
+    "approach": "基于AI生成的数学洞见，构造新型量子归约与格基预处理流程，改进最短向量问题（SVP）的量子求解子程序",
+    "design": [
+      "引入自适应格基重定向（Adaptive Basis Redirecting）以降低量子振幅估计误差",
+      "设计分层模数收缩（Hierarchical Modulus Reduction）提升LWE实例的量子可解性",
+      "融合经典格约简（如BKZ）与量子相位估计算法的混合调度框架",
+      "定义‘临界维度阈值’以界定算法优势生效的密钥规模下限"
+    ],
+    "setup": "理论复杂度分析为主；实验验证限于小规模模拟（≤100维），未在真实NIST参数上运行"
+  },
+  "conclusion": {
+    "findings": "新量子算法在O(2^{n/4})时间复杂度内求解n维LWE，优于传统量子穷举O(2^{n/2})，但仅当n>10000时超越现有最优格算法",
+    "impact": "推动后量子密码参数安全性再评估，凸显AI辅助理论密码研究的新范式",
+    "limitations": "无实际密钥破解能力；未开源算法实现；未分析侧信道或硬件约束影响"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Anthropic格密…",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "格问题量子求解",
+        "note": "聚焦ML-KEM/ML-DSA依赖的LWE与SIS问题的量子算法加速",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "AI辅助量子归约",
+        "note": "未发布Claude模型启发新型格基变换与量子振幅优化设计",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "渐进复杂度突破",
+        "note": "理论证明O(2^{n/4})复杂度，但仅超大密钥下有效，详见原文",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "无现实威胁",
+        "note": "对NIST标准参数（如ML-KEM-768）仍远慢于现有攻击方法",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "AI+密码学新范式",
+        "note": "首例AI驱动的格密码理论突破，促进自动化密码分析框架发展",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}
