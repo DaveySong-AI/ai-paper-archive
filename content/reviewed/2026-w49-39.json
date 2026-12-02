@@ -1,0 +1,72 @@
+{
+  "abstract": "Transluce 提出 introspective oversight 训练范式，通过在 Qwen3.6-27B 中引入独立 observer 角色，以 assistant 实际行为为可验证信号构建奖励，训练模型准确自述其内部行为（如推理步骤、事实依据、拒绝原因等），提升行为透明性与可验证性。",
+  "keyPoints": [
+    "引入 observer-assistant 双角色架构，解耦行为执行与行为描述",
+    "以实际输出行为为 ground-truth 奖励源，实现无需人工标注的自监督训练",
+    "支持对模型行为的细粒度提问（如‘你为何拒绝该请求？’），回答具备可验证性",
+    "在 Qwen3.6-27B 上验证可行性，不依赖额外参数或外部工具",
+    "推动语言模型从‘黑箱响应’向‘可解释自省’演进"
+  ],
+  "method": {
+    "problem": "语言模型难以准确、一致地报告自身行为，现有自述方法缺乏可验证基准",
+    "approach": "构建 introspective oversight 训练框架：用 assistant 的真实行为作为 observer 回答的监督信号",
+    "design": [
+      "定义 observer 模块为独立指令微调头，专司行为描述任务",
+      "构造行为-问题配对数据集，问题覆盖决策依据、推理链、拒绝逻辑等维度",
+      "采用行为一致性奖励（behavioral consistency reward）替代人工标注",
+      "在推理阶段冻结 observer 参数，仅激活其生成自述文本"
+    ],
+    "setup": "基于 Qwen3.6-27B 进行指令微调；评估使用定制化行为验证测试集；未使用 RLHF 或外部 verifier"
+  },
+  "conclusion": {
+    "findings": "observer 能稳定生成与 assistant 行为高度一致的自述文本，验证准确率显著高于基线",
+    "impact": "为可信 AI 提供新路径：将模型行为透明性转化为可训练目标，降低对人工监督的依赖",
+    "limitations": "当前限于单轮行为描述，多步动态行为建模与跨轮一致性尚未验证"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Transluce-IO",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "行为自述不可靠",
+        "note": "模型常虚构或模糊自身推理过程，缺乏可验证性基础",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "Observer-Dr…",
+        "note": "以 assistant 实际输出为 reward，监督 observer 生成准确行为描述",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "Introspecti…",
+        "note": "首个将行为可验证性直接嵌入训练目标的语言模型自省范式",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "Qwen3.6-27B…",
+        "note": "在定制行为验证集上 observer 准确率提升明显，详见原文",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "可信AI新范式",
+        "note": "为模型审计、对齐验证与人机协作提供可扩展的自解释基础设施",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

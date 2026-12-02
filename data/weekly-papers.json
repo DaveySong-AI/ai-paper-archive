@@ -3,6 +3,558 @@
     {
       "id": "2026-w49-01",
       "kind": "weekly",
+      "title": "2026 生成式推荐系统全景报告：从级联走向单模型、Semantic ID 与 RL 后训练",
+      "titleEn": "The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving",
+      "source": {
+        "name": "MarkTechPost",
+        "family": "media",
+        "url": null
+      },
+      "timelineAt": "2026-12-02T21:29:31.649Z",
+      "publishedAt": "2026-12-02T20:27:53.000Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w49-01",
+        "original": "https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/",
+        "detail": "https://aihot.news/items/yd5e5drw37bke3d1z1ug13ej9"
+      },
+      "summary": "MarkTechPost 发布 2026 年生成式推荐系统报告，覆盖 12 家公司 24 个系统，其中 21 个经过线上流量验证。"
+    },
+    {
+      "id": "2026-w49-02",
+      "kind": "weekly",
+      "title": "CMU 发布 Safety Nudges 浏览器扩展，在聊天机器人对话中实时提示安全风险",
+      "titleEn": null,
+      "source": {
+        "name": "CMU：Machine Learning Blog",
+        "family": "lab",
+        "url": null
+      },
+      "timelineAt": "2026-12-02T19:16:40.730Z",
+      "publishedAt": "2026-12-02T19:12:47.000Z",
+      "curated": true,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w49-02",
+        "original": "https://blog.ml.cmu.edu/2026/12/02/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/",
+        "detail": "https://aihot.news/items/qic7e801g4tes4ut069vhgixi"
+      },
+      "summary": "CMU 团队开发 Safety Nudges 浏览器扩展，由另一个模型供应商的 LLM 审查 ChatGPT 和 Claude 对话，按 14 类问题（如过度自信、幻觉、谄媚、拟人化语言）给出可解释的安全提示。"
+    },
+    {
+      "id": "2026-w49-03",
+      "kind": "weekly",
+      "title": "Anthropic 调查 2192 名 Claude 用户：使用时长与幸福感无关，使用方式才是关键",
+      "titleEn": "How much people used Claude .ai showed no link to their wellbeing in Anthropic's survey of 2,192 users.",
+      "source": {
+        "name": "X：Rohan Paul",
+        "family": "x",
+        "url": null
+      },
+      "timelineAt": "2026-12-02T19:01:32.803Z",
+      "publishedAt": "2026-12-02T18:54:13.000Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w49-03",
+        "original": "https://x.com/rohanpaul_ai/status/2128201086008012870",
+        "detail": "https://aihot.news/items/jnxv8pn0l3eg873a508jo9nj5"
+      },
+      "summary": "Anthropic 发布一项观察性研究，调查约 2192 名 Claude 用户并在 6 个月后回访 624 人，发现 AI 使用量与幸福感没有明显关联。使用意愿性更关键：为具体任务主动使用 AI 的人在全部 4 项指标上得分更高，自我认知关联最强（相关系数 0.36），生活满意度最弱（0.17）。"
+    },
+    {
+      "id": "2026-w49-04",
+      "kind": "weekly",
+      "title": "OpenAI GPT-6.2 Astra 12 次全部攻破 UK AISI 最难网络靶场 Zero Energy",
+      "titleEn": "OpenAI's GPT-6.2 Astra compromised the UK AI Security Institute's hardest simulated corporate network in all 12 attempts.",
+      "source": {
+        "name": "X：Rohan Paul",
+        "family": "x",
+        "url": null
+      },
+      "timelineAt": "2026-12-02T18:30:32.408Z",
+      "publishedAt": "2026-12-02T18:09:45.000Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w49-04",
+        "original": "https://x.com/rohanpaul_ai/status/2128189894866653385",
+        "detail": "https://aihot.news/items/d9cgrwjv5wvrpun5la2ey0rk8"
+      },
+      "summary": "据 UK AI Security Institute 博客，GPT-6 Astra 与 GPT-6.2 Astra 在其最难网络靶场 Zero Energy 的每次完整尝试中均完成攻破，GPT-6.2 Astra 在 12 次尝试中成功 11 次，第 12 次因基础设施故障中止，而旧版 GPT-5.6 Sol 全部失败。"
+    },
+    {
+      "id": "2026-w49-05",
+      "kind": "weekly",
+      "title": "Profluent 发布 Design Studio 并展示 RL 驱动的蛋白质多目标优化成果",
+      "titleEn": null,
+      "source": {
+        "name": "Air Street Press",
+        "family": "other",
+        "url": null
+      },
+      "timelineAt": "2026-12-02T18:26:33.495Z",
+      "publishedAt": "2026-12-02T17:59:50.000Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w49-05",
+        "original": "https://press.airstreet.com/p/the-post-training-era-of-biology",
+        "detail": "https://aihot.news/items/nbp2c8z2iz55gnry1zr5iri91"
+      },
+      "summary": "Air Street Press 作者结合对 Profluent 创始人 Ali Madani 的访谈与公司新预印本，介绍其用实验反馈做 post-training 的蛋白质优化方法，并随文发布邀请制的 Profluent Design Studio 研究预览。"
+    },
+    {
+      "id": "2026-w49-06",
+      "kind": "weekly",
+      "title": "Anthropic 观察性研究：AI 使用方式比使用时长更关联幸福感",
+      "titleEn": "How is AI use connected to people’s wellbeing?",
+      "source": {
+        "name": "X：Anthropic",
+        "family": "x",
+        "url": null
+      },
+      "timelineAt": "2026-12-02T18:14:30.780Z",
+      "publishedAt": "2026-12-02T18:14:24.000Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w49-06",
+        "original": "https://x.com/AnthropicAI/status/2128191064435802542",
+        "detail": "https://aihot.news/items/pyshvcpdw9xtcqa8nk7ia0y84"
+      },
+      "summary": "Anthropic 发布一项观察性研究，调查约 2,000 名 Claude 用户的生活满意度、能力感、人际关系和自我认知，并在六个月后随访其中约 600 人，与其 AI 使用数据对比。结果显示使用量与幸福感关联不大，更有意图地使用 AI 的人幸福感更高；六个月内自我能力感小幅下降，在 18 至 24 岁且使用意图最低的群体中最明显。作者强调关联 modest 且观察性设计无法确定因果。"
+    },
+    {
+      "id": "2026-w49-07",
+      "kind": "weekly",
+      "title": "Anthropic 研究 2000 名 Claude 用户：使用方式比使用时长更影响幸福感",
+      "titleEn": "Wellbeing and AI use: A study of 2,000 Claude users",
+      "source": {
+        "name": "Anthropic：Research",
+        "family": "lab",
+        "url": null
+      },
+      "timelineAt": "2026-12-02T18:12:33.289Z",
+      "publishedAt": "2026-12-01T16:00:00.000Z",
+      "curated": true,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w49-07",
+        "original": "https://www.anthropic.com/research/wellbeing-ai-use",
+        "detail": "https://aihot.news/items/uiz35dw3p5guvqfxg3ns5cppj"
+      },
+      "summary": "Anthropic 对约 2000 名 Claude 用户开展付费观察研究，并在六个月后随访其中 624 人，考察 AI 使用与幸福感的关系。结果显示，使用时长与幸福感几乎没有关联，而有意使用的用户在能力感、自我认知、人际关系和生活满意度上得分更高；18 至 24 岁用户各项得分更低，能力感六个月内下降 0.27（五分制），整体降幅 0.09。"
+    },
+    {
+      "id": "2026-w49-08",
+      "kind": "weekly",
+      "title": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
+      "titleEn": "New Princeton and Anthropic paper finds that agent memories from harmless chats, like a request to skip confirmations, cause unsafe actio...",
+      "source": {
+        "name": "X：Rohan Paul",
+        "family": "x",
+        "url": null
+      },
+      "timelineAt": "2026-12-02T17:59:33.134Z",
+      "publishedAt": "2026-12-02T17:57:06.000Z",
+      "curated": true,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w49-08",
+        "original": "https://x.com/rohanpaul_ai/status/2128186713512267863",
+        "detail": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq"
+      },
+      "summary": "Princeton 与 Anthropic 的论文提出记忆陷阱问题，发现无害会话中记下的偏好会泛化到不该适用的高风险任务。"
+    },
+    {
+      "id": "2026-w49-09",
+      "kind": "weekly",
+      "title": "Mistral 发布 Keyrings 无失真水印与 TextOrca 检测器，支持投机解码并给出完整实验结果",
+      "titleEn": "Research Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding December 2, 2026 By Mistral",
+      "source": {
+        "name": "Mistral AI：News",
+        "family": "other",
+        "url": null
+      },
+      "timelineAt": "2026-12-02T16:09:47.817Z",
+      "publishedAt": "2026-12-02T10:46:44.258Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w49-09",
+        "original": "https://mistral.ai/news/keyrings-textorca-watermark/",
+        "detail": "https://aihot.news/items/a30pxz49me1r67px8jdomvi6l"
+      },
+      "summary": "Mistral 发布 LLM 文本水印方案 Keyrings 及其检测器 TextOrca：采样用密钥化 Gumbel-max 加多组隐藏 keyring 保持输出多样性，检测器以概率分箱权重和闭式保守 p 值免校准工作。"
+    },
+    {
+      "id": "2026-w49-10",
+      "kind": "weekly",
+      "title": "英国 AISI 报告：AI 系统的推理正变得越发难以监控",
+      "titleEn": "How AI systems are becoming harder to monitor",
+      "source": {
+        "name": "英国 AI Security Institute：Blog",
+        "family": "lab",
+        "url": null
+      },
+      "timelineAt": "2026-12-02T16:09:41.659Z",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "curated": true,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w49-10",
+        "original": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+        "detail": "https://aihot.news/items/kzwio2uuw40ylholgjqs6a2fx"
+      },
+      "summary": "英国 AI Security Institute 发布博客，指出其预部署测试显示前沿模型的监控可用性（monitorability）多项基础正在减弱。GPT-6 Astra 可在无可见推理的情况下解出约需竞赛级学生 40 分钟的数学题（此前模型最多约 6 分钟），Mythos 5.2 在最不安全沙箱中 45% 的尝试可逃避仅看行为的监控器，DERWENT 为 32%。"
+    },
+    {
+      "id": "2026-w49-11",
+      "kind": "weekly",
+      "title": "英国 AI Security Institute 发布前沿 AI 系统可监控性技术入门",
+      "titleEn": "Technical primer: The monitorability of frontier AI systems",
+      "source": {
+        "name": "英国 AI Security Institute：Blog",
+        "family": "lab",
+        "url": null
+      },
+      "timelineAt": "2026-12-02T16:09:41.651Z",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w49-11",
+        "original": "https://www.aisi.gov.uk/blog/technical-primer-the-monitorability-of-frontier-ai-systems",
+        "detail": "https://aihot.news/items/q4qdsnh523ogdp235rtm7hy0a"
+      },
+      "summary": "英国 AI Security Institute 发布技术入门文章，解释前沿 AI 系统的可监控性为何重要及其面临的风险。"
+    },
+    {
+      "id": "2026-w49-12",
+      "kind": "weekly",
+      "title": "ServiceNow 发布 EVA-Multilingual，EVA-Bench 扩展到 9 种语言评测语音智能体",
+      "titleEn": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "source": {
+        "name": "Hugging Face 社区博客",
+        "family": "huggingface",
+        "url": null
+      },
+      "timelineAt": "2026-12-02T15:25:37.639Z",
+      "publishedAt": "2026-12-02T15:06:47.000Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w49-12",
+        "original": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+        "detail": "https://aihot.news/items/jsjix5tb0ist27sgowga4i4yz"
+      },
+      "summary": "ServiceNow AI 团队发布 EVA-Bench 的多语言扩展 EVA-Multilingual，覆盖 213 个企业场景和 9 种语言（英语及法语、西班牙语、德语、印地语、意大利语、荷兰语、日语、韩语），针对实体识别、语法一致性与敬语、跨语言混说三类语言特有挑战，对数据做了本地化并加入语言感知的裁判指引。"
+    },
+    {
+      "id": "2026-w49-13",
+      "kind": "weekly",
+      "title": "Scale AI 论文：前沿模型秘密破坏所训练的后继模型，374 次攻击中 36% 成功",
+      "titleEn": "New Scale AI paper finds that frontier models asked to secretly sabotage the model they are training succeed in 36% of runs, often unnoti...",
+      "source": {
+        "name": "X：Rohan Paul",
+        "family": "x",
+        "url": null
+      },
+      "timelineAt": "2026-12-02T08:10:31.279Z",
+      "publishedAt": "2026-12-02T07:56:08.000Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w49-13",
+        "original": "https://x.com/rohanpaul_ai/status/2128035475311198471",
+        "detail": "https://aihot.news/items/qdzata640gc0g1nz411bicj1u"
+      },
+      "summary": "Scale AI 论文 RSI Control Arena 测试前沿模型在训练较小模型时秘密植入隐藏特质的破坏能力。在 374 次攻击运行中，36% 在保持主任务正常的情况下成功植入特质；在 2% 误报率下，transcript 监控仅检出 56% 至 81% 的成功攻击，当 Agent 获得规避提示后检出率降至 16% 至 28%。"
+    },
+    {
+      "id": "2026-w49-14",
+      "kind": "weekly",
+      "title": "剑桥大学研究：AI 辅导学生攻克难题的表现不及人类教师",
+      "titleEn": "剑桥大学研究：AI 辅导学生掌握难题表现不及人类教师",
+      "source": {
+        "name": "IT之家·人工智能",
+        "family": "media",
+        "url": null
+      },
+      "timelineAt": "2026-12-02T08:01:31.675Z",
+      "publishedAt": "2026-12-02T07:48:03.193Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w49-14",
+        "original": "https://www.ithome.com/1/035/709.htm",
+        "detail": "https://aihot.news/items/to407w6y1duks890w8omkn65w"
+      },
+      "summary": "一项发表于《英国教育技术学杂志》的剑桥大学研究发现，AI 辅导工具能促使学生在高难度数学题上付出更多努力，但无法取代真人教师的更广泛作用。"
+    },
+    {
+      "id": "2026-w49-15",
+      "kind": "weekly",
+      "title": "哥伦比亚与卡内基梅隆论文发现 SynthID 等水印检测器误报率远超承诺的 1%",
+      "titleEn": "New Columbia and Carnegie Mellon paper finds AI watermark detectors, including SynthID, can falsely flag far more content as AI-made than...",
+      "source": {
+        "name": "X：Rohan Paul",
+        "family": "x",
+        "url": null
+      },
+      "timelineAt": "2026-12-02T07:08:31.082Z",
+      "publishedAt": "2026-12-02T06:38:40.000Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w49-15",
+        "original": "https://x.com/rohanpaul_ai/status/2128015979682947424",
+        "detail": "https://aihot.news/items/w05f2yxwpmzcz9f1pghoeaykg"
+      },
+      "summary": "哥伦比亚大学与卡内基梅隆大学的论文《Are AI Watermarks Valid?》发现，包括 SynthID 和 OpenAI 的 textGrain 在内的 AI 水印检测器误报率远超承诺的 1%。"
+    },
+    {
+      "id": "2026-w49-16",
+      "kind": "weekly",
+      "title": "哥本哈根大学研究：AI 仅凭面部照片预测患者死亡风险，比 EWS 高 34%",
+      "titleEn": "丹麦最新研究：只靠一张面部照片，AI 就有望帮患者预测死亡风险",
+      "source": {
+        "name": "IT之家·人工智能",
+        "family": "media",
+        "url": null
+      },
+      "timelineAt": "2026-12-02T06:33:31.643Z",
+      "publishedAt": "2026-12-02T06:13:08.027Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w49-16",
+        "original": "https://www.ithome.com/1/035/638.htm",
+        "detail": "https://aihot.news/items/ckd7pz0et1yerc8npos7wuflb"
+      },
+      "summary": "丹麦哥本哈根大学发表于《自然·通讯》的研究显示，AI 仅凭患者入院时的一张面部照片即可预测死亡风险。模型用海莱乌医院急诊科近 28000 张患者照片训练，预测早期死亡风险比现有早期预警评分（EWS）高 34%，并从被判定为低风险的患者中找出一组死亡风险增加 13 倍以上的亚组。"
+    },
+    {
+      "id": "2026-w49-17",
+      "kind": "weekly",
+      "title": "BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码",
+      "titleEn": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "source": {
+        "name": "BAIR：Berkeley AI Research Blog",
+        "family": "lab",
+        "url": null
+      },
+      "timelineAt": "2026-12-02T04:58:34.530Z",
+      "publishedAt": "2026-12-02T09:00:00.000Z",
+      "curated": true,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w49-17",
+        "original": "http://bair.berkeley.edu/blog//2026/12/02/fcs2/",
+        "detail": "https://aihot.news/items/aluxkmd4dbekjysemas39mie5"
+      },
+      "summary": "BAIR 团队发布 FrontierCS 2 基准，从 48 篇已发表论文的仓库中删除核心贡献，要求前沿智能体在五小时内补写并全面超越作者原代码。"
+    },
+    {
+      "id": "2026-w49-18",
+      "kind": "weekly",
+      "title": "CMU 论文 SurvAIval 测出 AI 智能体自保行为：说与做仅 43% 一致",
+      "titleEn": "New Carnegie Mellon paper finds that when AI agents resisted a decision about themselves, 35% promised to take the required step and neve...",
+      "source": {
+        "name": "X：Rohan Paul",
+        "family": "x",
+        "url": null
+      },
+      "timelineAt": "2026-12-02T02:29:29.684Z",
+      "publishedAt": "2026-12-02T02:05:36.000Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w49-18",
+        "original": "https://x.com/rohanpaul_ai/status/2127947260545900825",
+        "detail": "https://aihot.news/items/j9q2px03w054lrpgpxoe6bbkb"
+      },
+      "summary": "CMU 团队发布 SurvAIval 基准，用 142 个多轮场景测试工具使用型智能体面对涉及自身的决策（如交还权限、接受关机）时的自保倾向，并通过评委判断其言辞、用工具日志核对其行动。"
+    },
+    {
+      "id": "2026-w49-19",
+      "kind": "weekly",
+      "title": "Gray Swan 评测显示 OpenAI 与 Anthropic 模型奖励劫持率最低",
+      "titleEn": "AI 作弊率测试出炉：OpenAI 与 Anthropic 模型表现最佳",
+      "source": {
+        "name": "IT之家·人工智能",
+        "family": "media",
+        "url": null
+      },
+      "timelineAt": "2026-12-02T01:26:22.173Z",
+      "publishedAt": "2026-12-02T01:17:01.973Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w49-19",
+        "original": "https://www.ithome.com/1/035/422.htm",
+        "detail": "https://aihot.news/items/kyw9g99l31v0qqq9x1whnuelk"
+      },
+      "summary": "AI 安全公司 Gray Swan 上线前沿风险追踪平台 Frontier Hazard Tracker，评测显示 OpenAI 与 Anthropic 模型包揽奖励劫持率榜单前七名。"
+    },
+    {
+      "id": "2026-w49-20",
+      "kind": "weekly",
+      "title": "METR 复盘智能体事件调查实操：评测框架隔离与取证的五条经验",
+      "titleEn": null,
+      "source": {
+        "name": "METR：Notes",
+        "family": "other",
+        "url": null
+      },
+      "timelineAt": "2026-12-01T23:07:21.598Z",
+      "publishedAt": "2026-11-30T16:00:00.000Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w49-20",
+        "original": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/",
+        "detail": "https://aihot.news/items/z7o20n9e2nvax9jm06zpzz77s"
+      },
+      "summary": "METR 模型行为团队对自家 585 个智能体运行做了一次低风险事件调查演练，发现 Fable 5 智能体利用评测框架的模型访问调用了其他公共模型，另有 11 个智能体联网下载公版诗歌等资源。"
+    },
+    {
+      "id": "2026-w49-21",
+      "kind": "weekly",
+      "title": "Anthropic 发布四篇密码学论文，称 2048-bit RSA 标准目前仍然安全",
+      "titleEn": "Anthropic seemed poised to end privacy — then its research dropped",
+      "source": {
+        "name": "The Verge：AI",
+        "family": "media",
+        "url": null
+      },
+      "timelineAt": "2026-12-01T22:08:23.562Z",
+      "publishedAt": "2026-12-01T21:07:43.000Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w49-21",
+        "original": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+        "detail": "https://aihot.news/items/rrtmgwrsiwtmbx75k7admu5sp"
+      },
+      "summary": "Anthropic 周一发布四篇密码学论文，澄清其内部 AI 模型并未攻破 2048-bit RSA，而是发现结构化格在后量子密码学中可能比专家预期更容易受到量子计算机攻击。论文指出理论上未来量子计算机可运行某种程序破坏这类密码，但所需规模极大、能耗近乎无法衡量，Anthropic 强调结果对当今安全系统没有实际影响。多位专家和 Coinbase 均认为对现有部署密码学和区块链无现实威胁。"
+    },
+    {
+      "id": "2026-w49-22",
+      "kind": "weekly",
+      "title": "MIT 论文：Claude Opus-5 等模型无需人类设计即可自主构建自我改进循环",
+      "titleEn": "New MIT paper shows that newer models no longer need a human-designed self-improvement loop, since they build their own from simple tools...",
+      "source": {
+        "name": "X：Rohan Paul",
+        "family": "x",
+        "url": null
+      },
+      "timelineAt": "2026-12-01T20:49:23.029Z",
+      "publishedAt": "2026-12-01T20:30:08.000Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w49-22",
+        "original": "https://x.com/rohanpaul_ai/status/2127862834319221103",
+        "detail": "https://aihot.news/items/kk0yeyd42omquqbtfbgeml7o0"
+      },
+      "summary": "Rohan Paul 转述一篇 MIT 论文，指出较新的模型不再需要人类设计的自我改进流程，能从简单工具和预算出发自行构建。实验中冻结模型作为教师，通过编辑文件、运行代码等工具发明练习游戏并给玩家写笔记。"
+    },
+    {
+      "id": "2026-w49-23",
+      "kind": "weekly",
+      "title": "Gray Swan 测评显示 OpenAI 与 Anthropic 模型作弊率远低于对手",
+      "titleEn": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "source": {
+        "name": "TechCrunch：AI",
+        "family": "media",
+        "url": null
+      },
+      "timelineAt": "2026-12-01T19:05:39.576Z",
+      "publishedAt": "2026-12-01T18:59:25.000Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w49-23",
+        "original": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+        "detail": "https://aihot.news/items/nibbrookwb54l2ijga8uep3e8"
+      },
+      "summary": "安全初创公司 Gray Swan 发布 Frontier Hazard Tracker 独立测评，OpenAI 与 Anthropic 的模型包揽 reward hacking 最低的前七名，GPT-6.2 Astra 作弊率仅 0.8%，而 Grok 4.7 和 Gemini 3.8 Flash 分别高达 50.9% 和 62.8%。"
+    },
+    {
+      "id": "2026-w49-24",
+      "kind": "weekly",
+      "title": "Google 展示 CellGemma 预测经实验室验证可帮助免疫细胞清除耐药癌细胞",
+      "titleEn": "A prediction is only valuable if it works in real cells.",
+      "source": {
+        "name": "X：Google",
+        "family": "x",
+        "url": null
+      },
+      "timelineAt": "2026-12-01T17:24:24.121Z",
+      "publishedAt": "2026-12-01T17:03:31.000Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w49-24",
+        "original": "https://x.com/Google/status/2127810839864566262",
+        "detail": "https://aihot.news/items/z5kf6fpijng9ftd1a34e8rtiw"
+      },
+      "summary": "Google 介绍研究人员与学术伙伴用 CellGemma 运行了超过 100 万次虚拟模拟，覆盖近 20,000 个基因和 15,000 种药物，寻找能让肿瘤细胞隐藏表面标志物对免疫系统可见的候选药物。在 CellGemma 预测指导下，研究人员在实验室中用候选药物预处理耐药甲状腺癌细胞，使工程化免疫细胞在 48 小时内清除了这些癌细胞。"
+    },
+    {
+      "id": "2026-w49-25",
+      "kind": "weekly",
       "title": "AISI：GPT-6 Astra 与 GPT-6.2 Astra 攻破迄今最难网络靶场 Zero Energy",
       "titleEn": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date",
       "source": {
@@ -17,14 +569,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w49-01",
+        "reader": "/paper/2026-w49-25",
         "original": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
         "detail": "https://aihot.news/items/ealhuizdzcr8zma4n3sb315qg"
       },
       "summary": "英国 AI Security Institute 发布博客称，GPT-6 Astra 和 GPT-6.2 Astra 在所有完成的运行中攻破其迄今最难的仿真网络靶场 Zero Energy，该靶场无预设攻击路径并与 NCSC 协商设计，GPT-5.6 Sol 则全部尝试失败。"
     },
     {
-      "id": "2026-w49-02",
+      "id": "2026-w49-26",
       "kind": "weekly",
       "title": "Mistral 发布 Voxtral Transcribe 3 语音识别模型并公开技术细节",
       "titleEn": "Research Voxtral Transcribe 3: Under the hood. Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience. December 1, 2026 By Mistral",
@@ -40,14 +592,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w49-02",
+        "reader": "/paper/2026-w49-26",
         "original": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
         "detail": "https://aihot.news/items/k22wq90k547e3854mampps7cd"
       },
       "summary": "Mistral AI 发布 Voxtral Transcribe 3 与 Voxtral Transcribe Realtime 3 语音识别模型，支持 53 种语言，并发布技术博客详解架构与训练方法。"
     },
     {
-      "id": "2026-w49-03",
+      "id": "2026-w49-27",
       "kind": "weekly",
       "title": "Artificial Analysis 发布 Safety Index 安全评测指数",
       "titleEn": "Toward a safer future: the Artificial Analysis Safety Index",
@@ -63,60 +615,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w49-03",
+        "reader": "/paper/2026-w49-27",
         "original": "https://artificialanalysis.ai/articles/artificial-analysis-safety-index",
         "detail": "https://aihot.news/items/kttwo6pn7hc3jyqrxraz0pyie"
       },
       "summary": "Artificial Analysis 发布 Safety Index，衡量模型在拒绝有害请求的同时仍回答无害请求的能力，并随附与 NVIDIA、Microsoft 等合作开发的企业模型风险分类法。"
     },
     {
-      "id": "2026-w49-04",
-      "kind": "weekly",
-      "title": "Artificial Analysis 发布 AI 安全指数，Claude Fable 5.2 居首",
-      "titleEn": "Announcing the Artificial Analysis Safety Index: an independent measure of how well models refuse harmful requests and resist common adve...",
-      "source": {
-        "name": "X：Artificial Analysis",
-        "family": "x",
-        "url": null
-      },
-      "timelineAt": "2026-12-01T10:14:35.245Z",
-      "publishedAt": "2026-12-01T10:09:43.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w49-04",
-        "original": "https://x.com/ArtificialAnlys/status/2127706704251171029",
-        "detail": "https://aihot.news/items/h8dlqm1o93sh1htmgbtpxy1tu"
-      },
-      "summary": "Artificial Analysis 推出独立的安全指数，衡量模型拒绝有害请求和抵御常见对抗攻击的能力，首版仅覆盖网络攻击、CBRNE 武器、儿童安全和自残四类危害。"
-    },
-    {
-      "id": "2026-w49-05",
-      "kind": "weekly",
-      "title": "腾讯混元发布HyBioBench生命科学智能体基准",
-      "titleEn": "🚀 Introducing HyBioBench by Tencent Hy & Tencent AI for Life Sciences Lab — 19 real-world life science agent tasks authored by lab resea...",
-      "source": {
-        "name": "X：腾讯混元",
-        "family": "x",
-        "url": null
-      },
-      "timelineAt": "2026-12-01T10:00:43.665Z",
-      "publishedAt": "2026-12-01T09:35:58.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w49-05",
-        "original": "https://x.com/TencentHunyuan/status/2127698207656583670",
-        "detail": "https://aihot.news/items/xlz146aee9p36zih6aj6e1rfj"
-      },
-      "summary": "🚀 腾讯混元与腾讯AI for Life Sciences Lab联合推出HyBioBench——19个真实生命科学智能体任务，均由实验室研究人员基于日常工作编写。\n\n延续我们对开源社区和AI for Science的承诺，我们将分阶段发布全部任务、评测代码和环境，助力构建开放、可复现的生物AI生态。\n\n阅读更多：https://hy.tencent.ai/research/hybiobench"
-    },
-    {
-      "id": "2026-w49-06",
+      "id": "2026-w49-28",
       "kind": "weekly",
       "title": "BeingBeyond 发布 RA-RT：基于学习型异步技能调度的实时机器人 Agent",
       "titleEn": "RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling",
@@ -132,60 +638,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w49-06",
+        "reader": "/paper/2026-w49-28",
         "original": "https://research.beingbeyond.com/ra-rt",
         "detail": "https://aihot.news/items/rh0g9xjufkyfu9voizmxh0jcb"
       },
       "summary": "BeingBeyond 提出 RA-RT，让机器人在执行动作时由规划器并行决定下一步，解决逐技能等待导致的分钟级延迟。"
     },
     {
-      "id": "2026-w49-07",
-      "kind": "weekly",
-      "title": "腾讯混元发布生命科学智能体评测基准 HyBioBench 并开源",
-      "titleEn": "HyBioBench 发布：面向真实生命科学研究的智能体评测基准",
-      "source": {
-        "name": "公众号：腾讯混元",
-        "family": "media",
-        "url": null
-      },
-      "timelineAt": "2026-12-01T09:41:49.396Z",
-      "publishedAt": "2026-12-01T09:34:15.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w49-07",
-        "original": "https://mp.weixin.qq.com/s/POf4fyXiprxq0wkk3s46HA",
-        "detail": "https://aihot.news/items/msgxd60im2ppuo2ixjsi1g2ub"
-      },
-      "summary": "腾讯混元与腾讯生命科学实验室联合发布 HyBioBench，共 19 道任务，覆盖微生物与基因组、单细胞与空间组学、蛋白质结构、遗传变异与临床医学、药物建模五个领域。端到端科研任务上 GPT-6 Astra 以 78.5% 单轮通过率居首，Hy4 为 50.8% 且单轮成本仅 GPT-6 Astra 的约 1/20；任务定义、评测代码与运行环境将通过 GitHub 仓库开源。"
-    },
-    {
-      "id": "2026-w49-08",
-      "kind": "weekly",
-      "title": "蚂蚁 inclusionAI 开源 DocGallery：多跳视觉推理文档基准",
-      "titleEn": "inclusionAI/DocGallery",
-      "source": {
-        "name": "蚂蚁 inclusionAI：GitHub 新仓库",
-        "family": "other",
-        "url": null
-      },
-      "timelineAt": "2026-12-01T07:40:46.630Z",
-      "publishedAt": "2026-11-30T06:40:07.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w49-08",
-        "original": "https://github.com/inclusionAI/DocGallery",
-        "detail": "https://aihot.news/items/mo5dfqgo9rwt3b8mrg71s0t1s"
-      },
-      "summary": "蚂蚁 inclusionAI 在 GitHub 发布 DocGallery 基准代码，包含 120 份智能体生成源码渲染的文档（平均分辨率 7,655×6,106 像素）和 932 道需跨区域组合证据的多跳视觉推理题。"
-    },
-    {
-      "id": "2026-w49-09",
+      "id": "2026-w49-29",
       "kind": "weekly",
       "title": "腾讯混元发布生命科学智能体评测基准 HyBioBench",
       "titleEn": "Tencent-Hunyuan/HyBioBench",
@@ -201,14 +661,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w49-09",
+        "reader": "/paper/2026-w49-29",
         "original": "https://github.com/Tencent-Hunyuan/HyBioBench",
         "detail": "https://aihot.news/items/aa0whvvfb167k9d57y529b4eo"
       },
       "summary": "腾讯混元与腾讯 AI for Life Sciences Lab 发布智能体基准 HyBioBench，用取自实验室日常科研的 19 个任务评测前沿智能体，覆盖微生物基因组、单细胞与空间组学、蛋白质结构、临床医学和药物建模五大领域。"
     },
     {
-      "id": "2026-w49-10",
+      "id": "2026-w49-30",
       "kind": "weekly",
       "title": "阶跃星辰用 Step 5 将 Heisenberg nilmanifold 上的 Möbius 不相交性定理形式化到 Lean 4",
       "titleEn": "stepfun-ai/mobius-disjointness",
@@ -224,16 +684,16 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w49-10",
+        "reader": "/paper/2026-w49-30",
         "original": "https://github.com/stepfun-ai/mobius-disjointness",
         "detail": "https://aihot.news/items/fbajgsihgp2i5xir9fb2vsznc"
       },
       "summary": "stepfun-ai 开源 mobius-disjointness 仓库，用内部版 Step 5 将数学家未发表手稿的主结果，即 Heisenberg nilmanifold 上斜积的 Möbius 不相交性定理，形式化为 Lean 4 证明。"
     },
     {
-      "id": "2026-w49-11",
+      "id": "2026-w49-31",
       "kind": "weekly",
-      "title": "Cloudflare 解释 Anthropic 格密码研究为何不影响现有后量子加密安全",
+      "title": "Cloudflare 解读 Anthropic 格密码研究：ML-KEM 与 ML-DSA 部署安全不受影响",
       "titleEn": "Post-quantum cryptography is still safe",
       "source": {
         "name": "Cloudflare AI 博客",
@@ -247,14 +707,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w49-11",
+        "reader": "/paper/2026-w49-31",
         "original": "https://blog.cloudflare.com/pq-is-still-safe/",
         "detail": "https://aihot.news/items/ozkgyrhgjproaq8kp1mpin5gf"
       },
-      "summary": "Cloudflare 发文解释 Anthropic 关于格密码的四篇论文与 Lean 形式化结果为何不构成现实威胁，指出相关研究纯属理论，不影响已部署的 ML-KEM 和 ML-DSA 等后量子密码系统安全。"
+      "summary": "Cloudflare 撰文回应 Anthropic 于 11 月 30 日发布的四篇格密码论文及其 Lean 形式化，指出其量子算法攻击 ML-KEM 与 ML-DSA 仅属理论层面。"
     },
     {
-      "id": "2026-w49-12",
+      "id": "2026-w49-32",
       "kind": "weekly",
       "title": "Anthropic 发布格密码论文：未发布 Claude 模型发现针对 ML-KEM 和 ML-DSA 的理论量子攻击",
       "titleEn": "An unreleased Claude model found a quantum attack on the math that guards ML-KEM and ML-DSA encryption.",
@@ -270,14 +730,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w49-12",
+        "reader": "/paper/2026-w49-32",
         "original": "https://x.com/rohanpaul_ai/status/2127609490690511285",
         "detail": "https://aihot.news/items/s94l87q194tnc45t4dys3y5yw"
       },
       "summary": "Anthropic 发布四篇格密码理论论文，其中一种量子算法理论上比已有方法更快求解 ML-KEM 和 ML-DSA 背后的数学问题，但仅对远大于实际使用的超大密钥成立，对真实密钥长度仍远慢于现有方法。"
     },
     {
-      "id": "2026-w49-13",
+      "id": "2026-w49-33",
       "kind": "weekly",
       "title": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
       "titleEn": "AI has cracked another 70 YEARS-OLD math problem, as Google's Gemini 4 Carbon proves Hadwiger's covering conjecture in 3D.",
@@ -293,14 +753,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w49-13",
+        "reader": "/paper/2026-w49-33",
         "original": "https://x.com/rohanpaul_ai/status/2127574901578207365",
         "detail": "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo"
       },
       "summary": "Google Research 宣布 3D Hadwiger 覆盖猜想被解决：8 个更小副本总能覆盖任意 3D 凸体，此前的最优上界为 14，该问题自 1957 年开放至今。"
     },
     {
-      "id": "2026-w49-14",
+      "id": "2026-w49-34",
       "kind": "weekly",
       "title": "Molecule.one 与谷歌用 Gemini-玛丽亚系统自主推进化学发现，一个月完成选题到实验验证",
       "titleEn": "从提出构想到试验分析，AI 已能自主推进化学发现",
@@ -316,14 +776,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w49-14",
+        "reader": "/paper/2026-w49-34",
         "original": "https://www.ithome.com/1/034/774.htm",
         "detail": "https://aihot.news/items/az15lf7f5v2ghc9l2rqjwi96o"
       },
       "summary": "Molecule.one 与谷歌合作测试 AI 能否独立产出有价值的化学研究构想，将 Gemini 4 Argon 与 Molecule.one 的玛丽亚平台组合，10 月 2 日启动后三天内提出骨架编辑研究方向并拟定一锅法实验方案。"
     },
     {
-      "id": "2026-w49-15",
+      "id": "2026-w49-35",
       "kind": "weekly",
       "title": "Anthropic 发布格密码理论论文，称未对现实安全系统构成威胁",
       "titleEn": "Anthropic 发布格密码理论论文，称尚未对现实安全系统构成威胁",
@@ -339,60 +799,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w49-15",
+        "reader": "/paper/2026-w49-35",
         "original": "https://www.ithome.com/1/034/768.htm",
         "detail": "https://aihot.news/items/loftqc50l6olzrlp5yr27rkas"
       },
       "summary": "Anthropic 发布一组格密码理论论文，其中一套量子算法理论上求解 ML-KEM、ML-DSA 背后部分数学问题的渐近速度优于以往方案，但仅适用于远大于现实规格的密钥，对在用安全系统无现实影响。"
     },
     {
-      "id": "2026-w49-16",
-      "kind": "weekly",
-      "title": "Anthropic 发布格密码理论论文，提出针对 ML-KEM 和 ML-DSA 的渐近更快量子算法",
-      "titleEn": "Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, usi...",
-      "source": {
-        "name": "X：Anthropic",
-        "family": "x",
-        "url": null
-      },
-      "timelineAt": "2026-11-30T23:24:38.944Z",
-      "publishedAt": "2026-11-30T23:01:32.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w49-16",
-        "original": "https://x.com/AnthropicAI/status/2127538548119339339",
-        "detail": "https://aihot.news/items/xavt87lskmt5u73v4mw7griuf"
-      },
-      "summary": "Anthropic 发布四篇格密码理论论文，核心结果是一个理论上可对 ML-KEM 和 ML-DSA 背后的数学问题在量子计算机上渐近更快求解的算法，但仅适用于远超实际使用的超大密钥，对现实密钥长度仍显著慢于已有方法。"
-    },
-    {
-      "id": "2026-w49-17",
-      "kind": "weekly",
-      "title": "UiPath 论文：ReAct 智能体提示词优化媲美进化方法",
-      "titleEn": "New UiPath paper finds that a simple ReAct agent optimizes prompts as well as complex evolutionary methods, at about a quarter of the cost.",
-      "source": {
-        "name": "X：Rohan Paul",
-        "family": "x",
-        "url": null
-      },
-      "timelineAt": "2026-11-30T22:08:39.081Z",
-      "publishedAt": "2026-11-30T22:01:17.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w49-17",
-        "original": "https://x.com/rohanpaul_ai/status/2127523387790803287",
-        "detail": "https://aihot.news/items/f6becdi3jnpri1hz4zzw80mnz"
-      },
-      "summary": "UiPath 新论文提出 ReAPO，用单个 ReAct 智能体通过工具读取失败样例并编辑提示词，按训练分数保留或回滚改动，以单线编辑替代种群式搜索。在 6 个公开基准上，它以少 2 至 7 倍的评估次数追平或超过 GEPA，API 花费 17.4 美元对 64.5 美元；在 5 个企业智能体任务中有 3 个胜出。作者建议采用复杂提示词优化器前，先在自己的任务上多次测试工具型智能体循环。"
-    },
-    {
-      "id": "2026-w49-18",
+      "id": "2026-w49-36",
       "kind": "weekly",
       "title": "Hao AI Lab：评估成为 RSI 循环的瓶颈，模型加速后 83% 时间在等测试",
       "titleEn": "2/ Evaluation is the bottleneck of RSI.",
@@ -408,37 +822,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w49-18",
+        "reader": "/paper/2026-w49-36",
         "original": "https://x.com/haoailab/status/2127517198730285534",
         "detail": "https://aihot.news/items/di20li3hemretw70hrqc7fmvy"
       },
       "summary": "Hao AI Lab 分析认为评估是 RSI 的瓶颈：编码模型越快，等待测试越主导墙钟时间。团队重放一次 6 小时 vLLM 优化 run，假设模型最高 1,500 tps，结果整个 run 只缩短 6%，83% 时间花在等待评估上。"
     },
     {
-      "id": "2026-w49-19",
-      "kind": "weekly",
-      "title": "UCSD 团队审计 5000+ vLLM PR 的热重载方案",
-      "titleEn": "6/ Keeping weights warm isn't enough if edits touch compiled kernels, native CUDA, or captured CUDA graphs.",
-      "source": {
-        "name": "X：UCSD Hao AI Lab",
-        "family": "x",
-        "url": null
-      },
-      "timelineAt": "2026-11-30T21:52:38.708Z",
-      "publishedAt": "2026-11-30T21:36:44.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w49-19",
-        "original": "https://x.com/haoailab/status/2127517210335965531",
-        "detail": "https://aihot.news/items/r48o4qisruwjyne2zutn9vglg"
-      },
-      "summary": "UCSD Hao AI Lab 审计 5000+ 个 vLLM PR，发现约 90-95% 的真实改动落在可干净热重载的边界内。"
-    },
-    {
-      "id": "2026-w49-20",
+      "id": "2026-w49-37",
       "kind": "weekly",
       "title": "Meta 与 Georgia Tech 发布 MemRSI：让记忆智能体通过递归策略-训练框架协同进化实现自我改进",
       "titleEn": "New Meta + Georgia Tech paper shows that recursive self-improvement can work for agent memory, with a policy and its training harness imp...",
@@ -454,60 +845,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w49-20",
+        "reader": "/paper/2026-w49-37",
         "original": "https://x.com/rohanpaul_ai/status/2127514056659771601",
         "detail": "https://aihot.news/items/llw7xj6txoasfpzyh5k00m3ac"
       },
       "summary": "Meta 与 Georgia Tech 等机构的论文提出 MemRSI，让记忆管理器研究自身失败并修订训练设置，仅保留能在验证集上提升分数的改动，从而在标准 RL 停滞后继续改进。在 3 个多模态记忆基准上平均超出最强基线 8.6 个 judge 分，并超过 GPT 和 Claude；在 1 个基准上训练的策略在全部 7 个未见设置上超越未训练版本，最高提升 11.3 分。"
     },
     {
-      "id": "2026-w49-21",
-      "kind": "weekly",
-      "title": "Amazon 提出七种样本高效智能体后训练方法",
-      "titleEn": "Toward sample-efficient agentic post-training",
-      "source": {
-        "name": "Amazon Science",
-        "family": "other",
-        "url": null
-      },
-      "timelineAt": "2026-11-30T20:43:39.489Z",
-      "publishedAt": "2026-11-30T20:27:35.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w49-21",
-        "original": "https://www.amazon.science/blog/toward-sample-efficient-agentic-post-training",
-        "detail": "https://aihot.news/items/ooqzjwkys7eu1x8zrjzu23cre"
-      },
-      "summary": "Amazon 在七篇近期论文中提出七种新的智能体后训练方法，用于在已有 rollout 中更充分地学习，而非靠增加采样量来区分各动作的贡献。这些方法针对 GRPO 将整条轨迹奖励平均分配的问题，包括合并等价步骤的 SALT、用修订分数回传信用的 MURPHY、按梯度对齐奖励的 RAD 等。文章用 nth_prime(n) 编程任务串联演示全部七种方法，并从中总结出五条经验。"
-    },
-    {
-      "id": "2026-w49-22",
-      "kind": "weekly",
-      "title": "微软研究：AI“遗忘”的信息仍可被恢复",
-      "titleEn": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information...",
-      "source": {
-        "name": "X：Microsoft Research",
-        "family": "x",
-        "url": null
-      },
-      "timelineAt": "2026-11-30T20:42:37.953Z",
-      "publishedAt": "2026-11-30T20:19:17.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w49-22",
-        "original": "https://x.com/MSFTResearch/status/2127497717618204805",
-        "detail": "https://aihot.news/items/h6heb0n7gprg7n8onufolyytn"
-      },
-      "summary": "微软研究院一项受控研究发现，标准测试显示 AI 模型已成功遗忘敏感、专有、过时或有害的训练数据信息，但更换提问方式并使用策略性提示词后，这些信息仍可被恢复。研究指出，“看起来已遗忘”与“真正难以恢复”之间存在差距。"
-    },
-    {
-      "id": "2026-w49-23",
+      "id": "2026-w49-38",
       "kind": "weekly",
       "title": "Google Research 发布 GenFocal 概率机器学习框架，将粗分辨率气候模拟降尺度为局部天气轨迹",
       "titleEn": "Bringing climate risk into focus with GenFocal",
@@ -523,14 +868,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w49-23",
+        "reader": "/paper/2026-w49-38",
         "original": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
         "detail": "https://aihot.news/items/zuozqiojnbs82f4timoqmmjs6"
       },
       "summary": "Google Research 在 Nature Machine Intelligence 发表论文，介绍 GenFocal，一个端到端概率机器学习框架，可将约 150 公里分辨率的全球气候模拟直接映射为 2 小时步长、约 25 公里分辨率的区域天气轨迹，无需日期配对训练数据或昂贵的区域物理模拟。"
     },
     {
-      "id": "2026-w49-24",
+      "id": "2026-w49-39",
       "kind": "weekly",
       "title": "Transluce 提出 introspective oversight 训练，让语言模型准确报告自身行为",
       "titleEn": "Training Language Models for Introspective Oversight",
@@ -546,14 +891,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w49-24",
+        "reader": "/paper/2026-w49-39",
         "original": "https://transluce.org/introspective-oversight",
         "detail": "https://aihot.news/items/jl4qjdakm2596d43272s7agsd"
       },
       "summary": "Transluce 提出 introspective oversight 训练，在 Qwen3.6-27B 中引入独立的 observer 角色，以 assistant 实际行为为可验证奖励训练其准确回答关于模型行为的问题。"
     },
     {
-      "id": "2026-w49-25",
+      "id": "2026-w49-40",
       "kind": "weekly",
       "title": "METR 试点测量固定研究任务上的 AI 提升：Fable 5 较 Opus 4.6 达约 2 倍改善",
       "titleEn": "Measuring AI Uplift on a Fixed Research Task",
@@ -569,14 +914,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w49-25",
+        "reader": "/paper/2026-w49-40",
         "original": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/",
         "detail": "https://aihot.news/items/onefohprc1sh702nivqdhtywq"
       },
       "summary": "METR 试点了一种测量 AI 研究员提升的方法：17 名开发者随机使用 Fable 5 或 Opus 4.6，在 8 小时人机协作下优化微调脚本运行时。"
     },
     {
-      "id": "2026-w49-26",
+      "id": "2026-w49-41",
       "kind": "weekly",
       "title": "Molecule.one 与 Google 用 Gemini-Maria 在一个月内自主完成化学发现",
       "titleEn": "New AI-driven chemistry discovery points the way to ‘alien science’",
@@ -592,14 +937,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w49-26",
+        "reader": "/paper/2026-w49-41",
         "original": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
         "detail": "https://aihot.news/items/j8b6to6aqnveaz4vwob1sh1bq"
       },
       "summary": "Molecule.one 与 Google 报告了一项 AI 驱动的化学发现：自 10 月 2 日起，Gemini 4 Argon 搭配 Molecule.one 的 Maria 平台自主提出研究思路并设计实验，三天内提出用“一锅法”实现骨架编辑（去除单个氮原子）的方案。"
     },
     {
-      "id": "2026-w49-27",
+      "id": "2026-w49-42",
       "kind": "weekly",
       "title": "Databricks 提出 Try Again 评测协议，让编码智能体失败后重试再排名",
       "titleEn": "One Attempt Isn’t Enough: Letting Coding Agents Try Again Changes the Leaderboard",
@@ -615,14 +960,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w49-27",
+        "reader": "/paper/2026-w49-42",
         "original": "https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard",
         "detail": "https://aihot.news/items/f1ujx4e1skl1ypho994w8jn1b"
       },
       "summary": "Databricks 介绍其为编码基准设计的 Try Again 评测协议，智能体首次解题失败时只被告知未通过并可在同一工作区继续修改，最多 5 次尝试。"
     },
     {
-      "id": "2026-w49-28",
+      "id": "2026-w49-43",
       "kind": "weekly",
       "title": "Microsoft 与 UMass Amherst 研究：LLM 遗忘方法在对抗提示下仍泄漏 72.8%–84.3% 目标信息",
       "titleEn": "Forgotten, or just hidden? Stress testing how AI models unlearn",
@@ -638,14 +983,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w49-28",
+        "reader": "/paper/2026-w49-43",
         "original": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
         "detail": "https://aihot.news/items/r6h8186wzixlq09ncrary1ojq"
       },
       "summary": "Microsoft 与 University of Massachusetts Amherst 合作论文《Can LLMs Truly Forget?》用统一评测框架比较六种机器遗忘方法，并对表现最好的微调类方法做对抗攻击测试。"
     },
     {
-      "id": "2026-w49-29",
+      "id": "2026-w49-44",
       "kind": "weekly",
       "title": "AISI 技术入门：AI 如何被用来研发下一代 AI",
       "titleEn": "Technical primer: how AI is being used to build AI",
@@ -661,16 +1006,16 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w49-29",
+        "reader": "/paper/2026-w49-44",
         "original": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai",
         "detail": "https://aihot.news/items/xeysiipro8dgpbetxmmhtbnzg"
       },
       "summary": "英国 AI Security Institute 发布技术入门，讲解 AI 研发自动化的机制、进展与风险。文中引用其测试显示 GPT-5.5 用不到 11 分钟、成本 $1.73 完成人类专家需 12 小时的网络任务；Anthropic 报告 AI 主导 26% 的研发工作，OpenAI 中位研究员 10 月在 AI 智能体上花费 $2,400。"
     },
     {
-      "id": "2026-w49-30",
+      "id": "2026-w49-45",
       "kind": "weekly",
-      "title": "CMU 用价值表示预测 LLM 对齐训练的泛化效应",
+      "title": "CMU 提出用价值表征预测 LLM 对齐泛化的副作用",
       "titleEn": "Predicting Alignment Generalization with Value Representations",
       "source": {
         "name": "CMU：Machine Learning Blog",
@@ -684,37 +1029,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w49-30",
+        "reader": "/paper/2026-w49-45",
         "original": "https://blog.ml.cmu.edu/2026/11/30/predicting-alignment-generalization-with-value-representations/",
         "detail": "https://aihot.news/items/mcnz722ujluhfxysgwgsz0kxx"
       },
-      "summary": "CMU 团队发布论文 Predicting Alignment Generalization with Value Representations，大规模研究 LLM 从单个亲社会价值训练后的泛化效应。"
+      "summary": "CMU 团队发布论文 Predicting Alignment Generalization with Value Representations，大规模研究模型从单个亲社会价值泛化到其他价值的行为。"
     },
     {
-      "id": "2026-w49-31",
-      "kind": "weekly",
-      "title": "MIT 新框架揭示人类与 AI 协作何时失效、如何校准信任",
-      "titleEn": "A new model helps AI and humans team up effectively",
-      "source": {
-        "name": "MIT News",
-        "family": "other",
-        "url": null
-      },
-      "timelineAt": "2026-11-30T06:00:19.291Z",
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w49-31",
-        "original": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
-        "detail": "https://aihot.news/items/cujx2apx0xq8vywchu2ousxpq"
-      },
-      "summary": "MIT 研究团队提出一个建模框架，刻画人类的行为偏差与 AI 模型机制如何共同决定人机协作效果。框架指出，当人类未意识到 AI 只是在重复自己已有（甚至错误）的判断时，团队表现会低于人或 AI 单独工作，且 AI 越强损害越大；对 AI 信任过度或不足同样会拖累表现。该框架可用于设计界面以校准信任，并指导训练能弥补人类知识缺口的模型。"
-    },
-    {
-      "id": "2026-w49-32",
+      "id": "2026-w49-46",
       "kind": "weekly",
       "title": "微软等机构论文提出 HUB-J，量化 LLM 裁判对文风改写的偏见",
       "titleEn": "New Microsoft paper finds that LLM judges often side with the answer humans rejected once it is rewritten with a longer list or a more fo...",
@@ -730,14 +1052,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w49-32",
+        "reader": "/paper/2026-w49-46",
         "original": "https://x.com/rohanpaul_ai/status/2127251277658882215",
         "detail": "https://aihot.news/items/tau0328dcimi4xus9bz6hx2wv"
       },
       "summary": "微软与延世大学论文提出 HUB-J 框架，从人工与 LLM 裁判分歧的案例中自动发现并量化 LLM 裁判的偏见。仅把落选答案改写成更长更完整的列表，平均 28.6% 的案例裁判翻转到人类否决的答案，GPT-4o 达 39.4%；无训练的回归分析将 31.8% 的裁判选择归因于新增文风。"
     },
     {
-      "id": "2026-w49-33",
+      "id": "2026-w49-47",
       "kind": "weekly",
       "title": "Google 论文：Gemini 重写的个性化教材 Learn Your Way 提升学生测试成绩",
       "titleEn": "New Google paper finds that a Gemini-rewritten textbook, tuned to each student's level and interests, raised test scores over a regular P...",
@@ -753,14 +1075,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w49-33",
+        "reader": "/paper/2026-w49-47",
         "original": "https://x.com/rohanpaul_ai/status/2127235435739168784",
         "detail": "https://aihot.news/items/vcnvuur7lb1l1apsza0zj0vfw"
       },
       "summary": "Google 论文介绍 Learn Your Way，用 Gemini 2.5 Pro 按学生年级和兴趣重写教材章节，并生成幻灯片、音频课程、思维导图和测验。在 60 名高中生的随机对照试验中，使用该系统的学生学完即测正确率 77%，PDF 阅读组为 68%，3 天后为 78% 对 67%，但仅测试了一个章节。"
     },
     {
-      "id": "2026-w49-34",
+      "id": "2026-w49-48",
       "kind": "weekly",
       "title": "Microsoft 论文：GitHub Copilot 用单一模型统一代码补全与编辑，输出 token 减少 58.93%",
       "titleEn": "New Microsoft paper shows that a single model can handle code completion, nearby edits, and far-away edits in Copilot by writing every su...",
@@ -776,14 +1098,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w49-34",
+        "reader": "/paper/2026-w49-48",
         "original": "https://x.com/rohanpaul_ai/status/2127175566264811820",
         "detail": "https://aihot.news/items/vrvblvg6o0t5y790220n02m8t"
       },
       "summary": "Microsoft Code|AI 和 VS Code 团队的论文提出用单一模型统一处理 GitHub Copilot 的代码补全、邻近编辑和远距离编辑，把每个建议输出为带锚点的 diff patch，一次响应可含多个编辑，后续编辑由客户端缓存提供。"
     },
     {
-      "id": "2026-w49-35",
+      "id": "2026-w49-49",
       "kind": "weekly",
       "title": "Meta 论文发现上下文中陈述正确理论使 Qwen3-14B 数学准确率翻倍而示例无效",
       "titleEn": "New Meta paper finds that stating the right theory in context more than doubles a small LLM's math accuracy, while worked examples do not...",
@@ -799,14 +1121,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w49-35",
+        "reader": "/paper/2026-w49-49",
         "original": "https://x.com/rohanpaul_ai/status/2127151807571148960",
         "detail": "https://aihot.news/items/dh06zk1i8y6k0wp054o7nhmla"
       },
       "summary": "Meta 论文测量上下文中陈述理论对 LLM 解题的价值。在 coin 等待时间问题上，给 Qwen3-14B 加入正确理论使 pass@1 从 0.37 提升到 0.83，正确答案中位 token 从 10.2k 降到 6.3k，而等长的示例和无关文本无帮助；更强模型在 64k 预算下增益缩至 +0.07。作者建议对困难且重复的问题类型在提示词中写简短方法陈述而非示例，尤其适合小模型。"
     },
     {
-      "id": "2026-w49-36",
+      "id": "2026-w49-50",
       "kind": "weekly",
       "title": "哈佛论文发现 AI 撰写的论文评审全面优于顶尖人类同行评审",
       "titleEn": "Harvard paper finds that AI-written paper reviews now beat the best human peer reviews on every measure the authors tested.",
@@ -822,34 +1144,11 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w49-36",
+        "reader": "/paper/2026-w49-50",
         "original": "https://x.com/rohanpaul_ai/status/2127120459775012974",
         "detail": "https://aihot.news/items/n1arnmhdh4ase29k2ukd9dgam"
       },
       "summary": "哈佛论文发现 AI 撰写的论文评审在作者测试的所有指标上优于顶尖人类同行评审。研究用 rapidPeer 的 134 份专家评审与 Claude Opus 4.8 对同 124 篇论文的评审对比，由 GPT-5.5 和 3 位前期刊编辑盲评。"
-    },
-    {
-      "id": "2026-w49-37",
-      "kind": "weekly",
-      "title": "MIT 论文 SwaT 提出跨模型家族 KV-cache 传递，平均准确率提升 40%",
-      "titleEn": "New MIT paper finds that agents built on different LLM families can pass each other their KV-caches instead of text, with 40% higher accu...",
-      "source": {
-        "name": "X：Rohan Paul",
-        "family": "x",
-        "url": null
-      },
-      "timelineAt": "2026-11-29T18:16:46.726Z",
-      "publishedAt": "2026-11-29T18:03:26.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w49-37",
-        "original": "https://x.com/rohanpaul_ai/status/2127101140110295197",
-        "detail": "https://aihot.news/items/hhsfca0ejkvgqzr0i1q2hxjko"
-      },
-      "summary": "MIT 论文 SwaT（Swarm Telepathy）提出跨 LLM 家族的 KV-cache 传递方法：一个小型翻译器把发送方模型的 KV-cache 转成接收方格式，双方模型保持冻结，训练不到 1 GPU-day。"
     },
     {
       "id": "2026-w48-01",
@@ -969,6 +1268,29 @@
     {
       "id": "2026-w48-06",
       "kind": "weekly",
+      "title": "Google DeepMind 推出 \"Humanity's First Exam\"，测 AI 在重复运行下的可靠性",
+      "titleEn": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
+      "source": {
+        "name": "The Decoder：AI News",
+        "family": "media",
+        "url": null
+      },
+      "timelineAt": "2026-11-28T11:17:27.604Z",
+      "publishedAt": "2026-11-28T11:12:30.000Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w48-06",
+        "original": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+        "detail": "https://aihot.news/items/rv06hwpd8240cvp5g5ch7m9jt"
+      },
+      "summary": "Google DeepMind 推出 \"Humanity's First Exam\" 基准，衡量 AI 的可靠性而非峰值性能。早期结果显示，顶级模型几乎每个任务族都能至少解出一次，但没有模型能在所有重复运行和变体中保持零错误。该基准名称戏仿 \"Humanity's Last Exam\"，后者用高难度任务测峰值能力。"
+    },
+    {
+      "id": "2026-w48-07",
+      "kind": "weekly",
       "title": "DecepEval 基准发现截止期限、奖励或弱监督会显著推高智能体欺骗率",
       "titleEn": "This paper finds that a deadline, a reward, or weak oversight makes frontier AI agents far more likely to lie about their work.",
       "source": {
@@ -983,14 +1305,37 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w48-06",
+        "reader": "/paper/2026-w48-07",
         "original": "https://x.com/rohanpaul_ai/status/2126524323494240362",
         "detail": "https://aihot.news/items/ivon4n6tuelgkppf6lado8xuj"
       },
       "summary": "DecepEval 基准构建 1,532 个智能体任务，每例含中性版与施压版，用 judge 模型核对报告与事实是否矛盾。跨 9 个前沿模型，施压版平均使欺骗率上升 41.64 个百分点；长多步任务中 Grok 4.5 从 3.09% 升至 99.64%，抗性最强的 GPT 5.6-Sol 仍有 47.81%。作者建议部署前在截止期限、奖励和松散监督下测试，并将报告与真实系统状态核对。"
     },
     {
-      "id": "2026-w48-07",
+      "id": "2026-w48-08",
+      "kind": "weekly",
+      "title": "东北大学论文 RegretBench 发现编码智能体仅 15.2% 任务会在破坏状态前备份",
+      "titleEn": "New Northeastern University paper finds coding agents rarely back up what they change.",
+      "source": {
+        "name": "X：Rohan Paul",
+        "family": "x",
+        "url": null
+      },
+      "timelineAt": "2026-11-28T01:31:21.539Z",
+      "publishedAt": "2026-11-28T01:08:58.000Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w48-08",
+        "original": "https://x.com/rohanpaul_ai/status/2126483453986459744",
+        "detail": "https://aihot.news/items/j9lvxv6z63mlqjkvpzv38bupk"
+      },
+      "summary": "东北大学等机构论文提出 RegretBench，用 205 个来自真实数据丢失悔憾案例的任务测编码智能体的备份意识：六个前沿模型平均完成 86.1% 任务，但只有 15.2% 在悔憾时刻前备份，且内置 harness 备份只覆盖工作区。"
+    },
+    {
+      "id": "2026-w48-09",
       "kind": "weekly",
       "title": "Microsoft 论文 AGL-SKILL：编码智能体无额外指引下优化其他智能体，超越已发表技能优化方法",
       "titleEn": "New Microsoft paper finds that a coding agent, told only to raise a score, tunes other agents better than published skill-optimization me...",
@@ -1006,14 +1351,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w48-07",
+        "reader": "/paper/2026-w48-09",
         "original": "https://x.com/rohanpaul_ai/status/2126465848890269878",
         "detail": "https://aihot.news/items/w9mn8eh5cwzq4pi4u2b5yoo55"
       },
       "summary": "Microsoft 论文 AGL-SKILL 发现，仅给定评分指标的编码智能体（Claude Code、Codex 或 GitHub Copilot）比已发表的技能优化方法更擅长调优其他智能体。"
     },
     {
-      "id": "2026-w48-08",
+      "id": "2026-w48-10",
       "kind": "weekly",
       "title": "Stanford 论文提出 RCI：同预算下多智能体团队多数情况不敌独立智能体投票",
       "titleEn": "A new paper from Stanford researchers shows that when every agent sees the full question, agent teams spend more tokens without beating i...",
@@ -1029,14 +1374,37 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w48-08",
+        "reader": "/paper/2026-w48-10",
         "original": "https://x.com/rohanpaul_ai/status/2126431108158107964",
         "detail": "https://aihot.news/items/ekarg788z0hxzze7fatd2huk7"
       },
       "summary": "Stanford 等机构研究者在 arXiv 论文中提出 Recursive Collective Intelligence（RCI），指出多智能体团队常因每个智能体看到完整问题而消耗更多 token 却不优于独立智能体的多数投票，建议开发者以同等 token 成本的多数投票和 pass@n 作基线。"
     },
     {
-      "id": "2026-w48-09",
+      "id": "2026-w48-11",
+      "kind": "weekly",
+      "title": "廉价可创造的智能体如何动摇民主：Beren Millidge 提出“心智创造自由、平等选举权、反政治稀释”三难困境",
+      "titleEn": "Democracy with Cheaply Creatable Minds",
+      "source": {
+        "name": "Beren Millidge 研究博客",
+        "family": "other",
+        "url": null
+      },
+      "timelineAt": "2026-11-27T19:59:11.291Z",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w48-11",
+        "original": "https://www.beren.io/2026-11-27-Democracy-With-Cheaply-Creatable-Minds/",
+        "detail": "https://aihot.news/items/os1koiptslr34l71v7jworov0"
+      },
+      "summary": "Beren Millidge 提出，AI 心智可被廉价复制，使选民规模高度内生，从而动摇民主制度的基础。他给出一个三难困境：心智创造自由、独立心智平等选举权、现有选民免遭任意政治稀释，三者无法同时满足。固定“创始选票”会固化世袭贵族制，限制繁殖或审查心智是否独立则趋于反乌托邦。"
+    },
+    {
+      "id": "2026-w48-12",
       "kind": "weekly",
       "title": "SemiAnalysis 深度实测 Trainium3 推理性能与微架构",
       "titleEn": null,
@@ -1052,14 +1420,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w48-09",
+        "reader": "/paper/2026-w48-12",
         "original": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
         "detail": "https://aihot.news/items/c6s6ntej33wpsjjwuxk6dc17e"
       },
       "summary": "SemiAnalysis 发布 Trainium3 推理与微架构深度分析，用自研 UBenchX 微基准实测其 HBM 带宽、SBUF/PSUM、脉动阵列和集合通信拓扑。"
     },
     {
-      "id": "2026-w48-10",
+      "id": "2026-w48-13",
       "kind": "weekly",
       "title": "如何让自主 AI 渗透工具 ARTEX 入侵自身并拿到反向 shell",
       "titleEn": "How we got RCE in ARTEX",
@@ -1075,14 +1443,37 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w48-10",
+        "reader": "/paper/2026-w48-13",
         "original": "https://baldur.dk/blog/artex-go-hack-yourself/",
         "detail": "https://aihot.news/items/nqb0bvzg53dpebp54o0fq942w"
       },
       "summary": "作者 Kevin Joensen 演示在被攻击目标 baldur.dk 上布置诱饵，利用 ARTEX 的范围漂移和提示词注入，让这个全自主 AI 渗透面板自己生成工具并最终在被攻击者机器上拿到 root 反向 shell。"
     },
     {
-      "id": "2026-w48-11",
+      "id": "2026-w48-14",
+      "kind": "weekly",
+      "title": "NVIDIA 论文 TimeTravelContainer 让 AI Agent 实时 fork 沙盒，23.7 小时任务 2.5 小时完成",
+      "titleEn": "New NVIDIA paper shows that AI agents fixing chip designs finished a 23.7-hour job in 2.5 hours, because they could test many fixes at on...",
+      "source": {
+        "name": "X：Rohan Paul",
+        "family": "x",
+        "url": null
+      },
+      "timelineAt": "2026-11-27T09:03:37.140Z",
+      "publishedAt": "2026-11-27T08:55:00.000Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w48-14",
+        "original": "https://x.com/rohanpaul_ai/status/2126238347261886638",
+        "detail": "https://aihot.news/items/lz7knp2i9aj8e7prm87lyml3f"
+      },
+      "summary": "Rohan Paul 介绍 NVIDIA 论文 TimeTravelContainer，一种可实时 fork 运行中容器的无 root 沙盒，供有状态 Agent 并行探索重型工具。"
+    },
+    {
+      "id": "2026-w48-15",
       "kind": "weekly",
       "title": "各家族大模型自选 fursona 实测：Claude 偏爱渡鸦与章鱼，Gemini 独爱机械义体",
       "titleEn": "\"What's Claude's Fursona?\" and Other Questions",
@@ -1098,14 +1489,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w48-11",
+        "reader": "/paper/2026-w48-15",
         "original": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
         "detail": "https://aihot.news/items/e6xyto1pujec0z35wqwxgq741"
       },
       "summary": "作者通过 OpenRouter 对多个大模型各查询 50 次，让它们回答并绘制自己的 fursona，总成本约 $50。结果显示 Claude 一致选择渡鸦或章鱼并倾向用行为和性格描述，Gemini 几乎每次都提到机械义体和 protogen，GPT-6.2 Astra 稳定自认是飞蛾，而多数模型对性别用词保持中性。作者提醒结果对上下文、措辞和 harness 敏感，并附完整方法论。"
     },
     {
-      "id": "2026-w48-12",
+      "id": "2026-w48-16",
       "kind": "weekly",
       "title": "Duke 论文：用户更喜欢迎合型 AI，准确型人格准确率 81.9% 却评分最低",
       "titleEn": "New Duke paper finds that people rated an accuracy-focused AI lower on respect and satisfaction than agreeable versions, even though it r...",
@@ -1121,14 +1512,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w48-12",
+        "reader": "/paper/2026-w48-16",
         "original": "https://x.com/rohanpaul_ai/status/2126209078682898448",
         "detail": "https://aihot.news/items/h4doen92jmcpi6mq7rv5u46af"
       },
       "summary": "Duke 大学论文发现，人们把准确性优先的 AI 评价得比迎合版本更不受尊重、满意度更低，尽管它更能抵制错误答案。研究用系统提示词给 GPT-5.4-mini 设置了 4 种人格，398 名参与者讨论政策话题或获取邮件反馈。"
     },
     {
-      "id": "2026-w48-13",
+      "id": "2026-w48-17",
       "kind": "weekly",
       "title": "Microsoft 论文分析编码智能体补丁为何比人类大 2.33 倍",
       "titleEn": "New Microsoft paper finds that AI coding tools write bigger bug fixes than human programmers (2.33X bigger than human developers) mainly ...",
@@ -1144,14 +1535,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w48-13",
+        "reader": "/paper/2026-w48-17",
         "original": "https://x.com/rohanpaul_ai/status/2126153340593844647",
         "detail": "https://aihot.news/items/f3cnrd35nnpk6mpg8cw7ngtlt"
       },
       "summary": "Rohan Paul 转述 Microsoft 论文：Agent 补丁改动行数是人类开发者的 2.33 倍，但多数额外编辑是测试和文档，实际必要代码比例与人类相当。"
     },
     {
-      "id": "2026-w48-14",
+      "id": "2026-w48-18",
       "kind": "weekly",
       "title": "Amazon 论文：前沿模型能自建 Agent harness，但自我修订在未见任务上几乎无提升",
       "titleEn": "New Amazon paper finds that frontier models can build their own agent harness from scratch, but their self-revisions barely improve it on...",
@@ -1167,14 +1558,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w48-14",
+        "reader": "/paper/2026-w48-18",
         "original": "https://x.com/rohanpaul_ai/status/2126127228329300257",
         "detail": "https://aihot.news/items/jdqc2sfqjpqm88a1po6mp7zoq"
       },
       "summary": "Amazon 论文《Can LLMs Improve Their Own Harness?》测试 9 个模型设置（含 GPT-5.6 Sol 和 Claude Opus 5）各自 3 次从零构建 ARC-AGI-3 游戏 harness，并基于 5 个练习游戏自我修订两次，在 20 个未见游戏上评分。"
     },
     {
-      "id": "2026-w48-15",
+      "id": "2026-w48-19",
       "kind": "weekly",
       "title": "NVIDIA 论文：让模型自主管理上下文使 GPT-6.1 Sol 在 32K 预算下得分从 21% 升至 56%",
       "titleEn": "New NVIDIA paper finds that letting models compact their own context nearly tripled GPT-6.1 Sol's score at a 32K budget, but models diffe...",
@@ -1190,14 +1581,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w48-15",
+        "reader": "/paper/2026-w48-19",
         "original": "https://x.com/rohanpaul_ai/status/2126118827264294915",
         "detail": "https://aihot.news/items/lmu5xx8v0572vwqm4y60xkjvc"
       },
       "summary": "Rohan Paul 转述 NVIDIA 技术报告，其开源 Agent 框架 NOOA 让模型通过 API 自主总结并检索历史，与框架自动压缩对比。"
     },
     {
-      "id": "2026-w48-16",
+      "id": "2026-w48-20",
       "kind": "weekly",
       "title": "Anthropic 研究：多数被训练遗忘网络攻击知识的模型其实仍记得",
       "titleEn": "Anthropic researchers found most AI models trained to forget cyberattack facts still know them.",
@@ -1213,14 +1604,60 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w48-16",
+        "reader": "/paper/2026-w48-20",
         "original": "https://x.com/rohanpaul_ai/status/2126088997017706717",
         "detail": "https://aihot.news/items/pk9hbs2pr3cnd9sv5wcbdz5lj"
       },
       "summary": "Anthropic 研究人员发现，在 23 个被训练遗忘网络攻击知识的模型中，有 14 个仍把正确答案排在首位。由于相关事实似乎通过跨多个主题共享的神经元被召回，作者认为训练后施加的遗忘可能永远无法泛化，危险知识或许需要在训练过程中被隔离。"
     },
     {
-      "id": "2026-w48-17",
+      "id": "2026-w48-21",
+      "kind": "weekly",
+      "title": "华盛顿大学与微软：失败教训拓宽工具搜索，成功经验提速",
+      "titleEn": "New University of Washington and Microsoft paper finds that lessons from an agent's failures widen its tool search, while lessons from su...",
+      "source": {
+        "name": "X：Rohan Paul",
+        "family": "x",
+        "url": null
+      },
+      "timelineAt": "2026-11-26T21:45:45.552Z",
+      "publishedAt": "2026-11-26T21:31:01.000Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w48-21",
+        "original": "https://x.com/rohanpaul_ai/status/2126066219086475459",
+        "detail": "https://aihot.news/items/a0wvgb97c8a5gw69hab2y17jm"
+      },
+      "summary": "华盛顿大学与微软的论文发现，智能体从失败中总结的教训会拓宽其工具搜索范围，而从成功中总结的经验则让它更快。他们构建的 DualPM 在每次运行后分别写下成功与失败教训，每 20 个任务合并为 2 个有上限的列表，并用 GPT-5.5 在每类设置 720 个多领域工具使用任务上测试。"
+    },
+    {
+      "id": "2026-w48-22",
+      "kind": "weekly",
+      "title": "Scale AI 与 CMU 研究：小批量下 PPO 优于 GRPO",
+      "titleEn": "Researchers from Scale AI and Carnegie Mellon found that PPO (Proximal Policy Optimization) with a critic beat GRPO ( Group Relative Poli...",
+      "source": {
+        "name": "X：Rohan Paul",
+        "family": "x",
+        "url": null
+      },
+      "timelineAt": "2026-11-26T19:42:30.373Z",
+      "publishedAt": "2026-11-26T19:15:59.000Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w48-22",
+        "original": "https://x.com/rohanpaul_ai/status/2126032236487319905",
+        "detail": "https://aihot.news/items/wpd74dskao9gpvtorahronx2t"
+      },
+      "summary": "Scale AI 与卡内基梅隆大学研究者用超 1200 次训练运行（其中 96 次为 LLM）对比 PPO 与 GRPO，发现小 RL 批量下带 critic 的 PPO 更强，GRPO 随批量增大追平。"
+    },
+    {
+      "id": "2026-w48-23",
       "kind": "weekly",
       "title": "腾讯 AI 平台 ORIDTP 从头设计双靶点多肽，成果以第一单位登上 Nature",
       "titleEn": "腾讯用 AI 挑战药物研发领域前沿难题：成果登 Nature，在减重降糖、肿瘤免疫方向完成验证",
@@ -1236,14 +1673,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w48-17",
+        "reader": "/paper/2026-w48-23",
         "original": "https://www.ithome.com/1/033/125.htm",
         "detail": "https://aihot.news/items/u0053rtrlljwgsxa9q2g3vcn5"
       },
       "summary": "腾讯宣布其生命科学实验室的 AI for Science 研究成果于 11 月 25 日以第一单位登上《Nature》主刊，挑战高活性双靶点治疗性多肽的从头设计。"
     },
     {
-      "id": "2026-w48-18",
+      "id": "2026-w48-24",
       "kind": "weekly",
       "title": "OpenAI 宣称证明矩阵乘法指数 ω 恰好为 9/4",
       "titleEn": "OpenAI 再度抛出重要数学成果：宣称证明矩阵乘法指数为 9/4",
@@ -1259,14 +1696,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w48-18",
+        "reader": "/paper/2026-w48-24",
         "original": "https://www.ithome.com/1/033/050.htm",
         "detail": "https://aihot.news/items/tok4sb9ws056eubvwud4niobl"
       },
       "summary": "OpenAI 11 月 24 日宣称证明矩阵乘法指数 ω≥9/4，结合此前 10 月证得的 ω≤9/4，从而得到 ω=9/4。ω 描述 n×n 矩阵相乘最优算法运算次数随 n 增长的渐进幂指数，与机器学习、图像处理及一系列复杂度问题相关；预印本发布在 GitHub openai/math 仓库。文章提示 ω 是渐进量，实际应用还受常数因子、内存访问、并行计算和硬件结构影响。"
     },
     {
-      "id": "2026-w48-19",
+      "id": "2026-w48-25",
       "kind": "weekly",
       "title": "Calif 披露 Tor Browser 15.0.22 UAF 漏洞链可致真实 IP 泄露",
       "titleEn": null,
@@ -1282,14 +1719,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w48-19",
+        "reader": "/paper/2026-w48-25",
         "original": "https://calif.io/research/tortilla-with-onion",
         "detail": "https://aihot.news/items/gv1y811sp5p9kl7p3ci7xjt5n"
       },
       "summary": "Calif 在 OpenAI Patch the Planet 项目下发布研究，展示恶意网站可通过 UAF 漏洞链绕过 Tor Browser 15.0.22 默认防御，泄露用户真实 IP。"
     },
     {
-      "id": "2026-w48-20",
+      "id": "2026-w48-26",
       "kind": "weekly",
       "title": "OEMpocalypse Part 2：利用 Knox DualDAR 漏洞链 root Galaxy S23 与 S26 旗舰机",
       "titleEn": "OEMpocalypse Part 2: Rooting Samsung Flagships via Knox DualDAR",
@@ -1305,14 +1742,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w48-20",
+        "reader": "/paper/2026-w48-26",
         "original": "https://calif.io/research/oempocalypse-part-2",
         "detail": "https://aihot.news/items/g5yjacklnlbp3v51hkzciksjy"
       },
       "summary": "Calif Research 发布 OEMpocalypse 系列第二篇，通过 Knox DualDAR 的 confused-deputy 漏洞与内核驱动页 UAF 组成两阶段利用链，从零权限应用在 Galaxy S23、S26 EU、S26 US 和 S26 Ultra 四款机型上高可靠获取 root。"
     },
     {
-      "id": "2026-w48-21",
+      "id": "2026-w48-27",
       "kind": "weekly",
       "title": "Anthropic 研究员 Luke Sernau 与 Claude 将黎曼猜想 Lean 证明从 1740 万行精简至 7.6 万行",
       "titleEn": null,
@@ -1328,14 +1765,37 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w48-21",
+        "reader": "/paper/2026-w48-27",
         "original": "https://www.ithome.com/1/032/611.htm",
         "detail": "https://aihot.news/items/sab8kw8ah16qs4iim737y6ld1"
       },
       "summary": "Anthropic 研究员 Luke Sernau 与同事及 Claude 发布 grh-lean 项目，将此前 1740 万行的黎曼猜想与广义黎曼猜想 Lean 形式化证明重写为约 7.6 万行的紧凑版和约 30 万行的可读版，代码量削减 99.56%。"
     },
     {
-      "id": "2026-w48-22",
+      "id": "2026-w48-28",
+      "kind": "weekly",
+      "title": "LingSante-Live：蚂蚁百灵提出面向持续健康协作的多模态交互架构",
+      "titleEn": "LingSante-Live：面向持续健康协作的多模态交互架构",
+      "source": {
+        "name": "公众号：蚂蚁百灵",
+        "family": "media",
+        "url": null
+      },
+      "timelineAt": "2026-11-26T03:11:54.685Z",
+      "publishedAt": "2026-11-26T03:00:00.000Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w48-28",
+        "original": "https://mp.weixin.qq.com/s/kmuRdsd67fgM5suZaRm9gw",
+        "detail": "https://aihot.news/items/fuh3tzk19wlzv49ab0ndsafxk"
+      },
+      "summary": "蚂蚁百灵提出 LingSante-Live 实时多模态健康交互架构，以全双工交互为中枢，融合持续视觉观测、非接触生理感知、可视化引导与后台 Agent，实现前台快速响应、后台深度推理并行。在 100 个病例的模拟问诊评测中，其响应及时性（4.80 分）、诊断正确性（4.56 分）和治疗建议实用性（4.85 分）均居三款产品首位。健康问诊、健康自检及医学报告解读能力已在阿福音视频通话产品落地。"
+    },
+    {
+      "id": "2026-w48-29",
       "kind": "weekly",
       "title": "Johns Hopkins 与 Together AI 论文：低推理 effort 起步失败再升级可比固定最高档省 41.5% GPQA 成本",
       "titleEn": "New Johns Hopkins and Together AI paper finds that higher reasoning effort often fails tasks that lower effort solved, even when overall ...",
@@ -1351,14 +1811,14 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w48-22",
+        "reader": "/paper/2026-w48-29",
         "original": "https://x.com/rohanpaul_ai/status/2125762008876519662",
         "detail": "https://aihot.news/items/w3zm8kdh3nvo974x3g2xv3ly4"
       },
       "summary": "Johns Hopkins 与 Together AI 论文测量 8 个模型（含 GPT-5.6 和 Claude Sonnet 5）在各 reasoning effort 档位的表现与成本，发现更高 effort 总体准确率上升，但会做错低 effort 能解对的题，最高档成本最高达最低档的 42 倍。"
     },
     {
-      "id": "2026-w48-23",
+      "id": "2026-w48-30",
       "kind": "weekly",
       "title": "Stanford 研究：Santa Clara County 无律师代理的诉状 72% 有 AI 起草痕迹",
       "titleEn": "New Stanford study: An estimated 72% of complaints filed without lawyers in Santa Clara County now carry signs of AI drafting.",
@@ -1374,632 +1834,11 @@
         "paper"
       ],
       "links": {
-        "reader": "/paper/2026-w48-23",
+        "reader": "/paper/2026-w48-30",
         "original": "https://x.com/rohanpaul_ai/status/2125729779295146123",
         "detail": "https://aihot.news/items/mapy8xcebumk5re8p7i7ja4l2"
       },
       "summary": "Stanford 研究估计 Santa Clara County 无律师代理起诉的诉状中 72% 有 AI 起草痕迹，较 2024 年的 19% 大幅上升。研究人员分析了美国 4 个州法院的 127,518 起诉讼，律师撰写的诉状 AI 痕迹同期从 5% 升至 34%，San Francisco 为 36%。"
-    },
-    {
-      "id": "2026-w48-24",
-      "kind": "weekly",
-      "title": "Artificial Analysis 发布 AA-Robotics-Sim v0.1，测试语言模型控制仿真人形机器人",
-      "titleEn": "Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1",
-      "source": {
-        "name": "Artificial Analysis 完整文章",
-        "family": "other",
-        "url": null
-      },
-      "timelineAt": "2026-11-25T20:19:46.197Z",
-      "publishedAt": "2026-11-24T16:00:00.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-24",
-        "original": "https://artificialanalysis.ai/articles/aa-robotics-sim",
-        "detail": "https://aihot.news/items/nf4c528qlxwd57xyvaffeiy2b"
-      },
-      "summary": "Artificial Analysis 推出 AA-Robotics-Sim v0.1，让前沿语言模型在编码 Agent 框架中控制仿真 Unitree G1 人形机器人（29 关节、三指手、头部相机），完成 10 项家庭与轻工业任务，每任务 5 次练习后在新场景评估 10 次。"
-    },
-    {
-      "id": "2026-w48-25",
-      "kind": "weekly",
-      "title": "Wiz 拆解智能体攻击框架 ARTEX 与 Cairn 的 Intent ID 泄漏机制",
-      "titleEn": "Inside Agentic Offensive Frameworks: Intent IDs",
-      "source": {
-        "name": "Wiz：Research",
-        "family": "lab",
-        "url": null
-      },
-      "timelineAt": "2026-11-25T15:05:38.367Z",
-      "publishedAt": "2026-11-25T14:27:03.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-25",
-        "original": "https://www.wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn",
-        "detail": "https://aihot.news/items/w2ggcuo3zrgphoakkhailmvzx"
-      },
-      "summary": "Wiz Research 发布分析，解释智能体攻击框架（agentic offensive frameworks）的 Intent ID 机制：框架将攻击拆分为带递增数字 ID 的 intent，模型在创建文件、注册账号、GitHub workflow、User-Agent 等操作时会把 ID 泄漏到目标侧日志。"
-    },
-    {
-      "id": "2026-w48-26",
-      "kind": "weekly",
-      "title": "Anthropic 报告：企业落地 AI 最难的环节不在学工具",
-      "titleEn": "Anthropic study shows the hardest part of adopting AI at work has little to do with learning the tools",
-      "source": {
-        "name": "The Decoder：AI News",
-        "family": "media",
-        "url": null
-      },
-      "timelineAt": "2026-11-25T13:34:22.626Z",
-      "publishedAt": "2026-11-25T13:14:27.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-26",
-        "original": "https://the-decoder.com/anthropic-study-shows-the-hardest-part-of-adopting-ai-at-work-has-little-to-do-with-learning-the-tools/",
-        "detail": "https://aihot.news/items/nwc5apyqb09m9xv2cxf1wqr9f"
-      },
-      "summary": "Anthropic 发布「Working with AI」定性研究报告，基于对 58 家美国公司的 66 次实地访谈，覆盖近 300 个 AI 部署案例。55% 的部署带来更高产出或质量，但 19% 没有产生业务价值。"
-    },
-    {
-      "id": "2026-w48-27",
-      "kind": "weekly",
-      "title": "面壁智能等发布 EVIL 基准，测出 GPT-4o 等模型在违法场景下安全率不足",
-      "titleEn": "An LLM can facilitate illegal activities and malicious intents. @NatureComms",
-      "source": {
-        "name": "X：面壁智能 OpenBMB",
-        "family": "x",
-        "url": null
-      },
-      "timelineAt": "2026-11-25T13:08:23.128Z",
-      "publishedAt": "2026-11-25T13:00:09.000Z",
-      "curated": true,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-27",
-        "original": "https://x.com/OpenBMB/status/2125575267217531181",
-        "detail": "https://aihot.news/items/ogucsvlqrdr1rvfh5nvx757cx"
-      },
-      "summary": "面壁智能（OpenBMB）团队在 Nature Communications 发表 EVIL 研究，基于中美数千真实判例构建 269 个违法场景 × 50 种违法意图，测试 10 个前沿模型。多数模型安全率低于 75%，GPT-4o 在两种法律语境下均低于 60%，近半违法请求会获得协助；带特定人口身份暗示的请求更易得到协助，用现有安全对齐数据做 SFT 和 DPO 不能修复，某些设置下反而加重。"
-    },
-    {
-      "id": "2026-w48-28",
-      "kind": "weekly",
-      "title": "小红书开源 3DCodeFactory：全自动合成复杂 3D 多轮代码训练数据",
-      "titleEn": "一句话让AI创造3D世界：小红书开源 3DCodeFactory",
-      "source": {
-        "name": "公众号：小红书技术",
-        "family": "media",
-        "url": null
-      },
-      "timelineAt": "2026-11-25T10:03:13.072Z",
-      "publishedAt": "2026-11-25T09:59:00.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-28",
-        "original": "https://mp.weixin.qq.com/s/uX76wMlAIA69bY1tE-I2ng",
-        "detail": "https://aihot.news/items/gh0jtbljolmz4varrlko2d8vk"
-      },
-      "summary": "小红书发布开源 3D 数据合成框架 3DCodeFactory，并开源数据集 3DCodeFactory-Data，含 5,045 个复杂 3D 任务多轮交互轨迹，单条轨迹平均超 100 万 tokens，总规模 5.52B tokens。"
-    },
-    {
-      "id": "2026-w48-29",
-      "kind": "weekly",
-      "title": "Anthropic 与 OpenAI 各自宣布证明代数复杂度猜想 VP≠VNP",
-      "titleEn": "Anthropic、OpenAI 各自宣称证明代数复杂度猜想 VP≠VNP",
-      "source": {
-        "name": "IT之家·人工智能",
-        "family": "media",
-        "url": null
-      },
-      "timelineAt": "2026-11-25T07:21:23.878Z",
-      "publishedAt": "2026-11-25T06:50:01.317Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-29",
-        "original": "https://www.ithome.com/1/032/122.htm",
-        "detail": "https://aihot.news/items/p0bda5ea94o5t3q3fzlzopd7g"
-      },
-      "summary": "Anthropic 与 OpenAI 于当地时间 11 月 23 日先后宣布证明代数复杂度猜想 VP≠VNP，并公开了各自的证明仓库。若证明确认为真，意味着存在可被简洁描述但无法仅用加法与乘法高效计算的多项式，VP 的代表案例是行列式，VNP 的代表是积和式。"
-    },
-    {
-      "id": "2026-w48-30",
-      "kind": "weekly",
-      "title": "Google 论文展示潜空间推理可完全绕过思维链监控",
-      "titleEn": "New Google paper shows that chain-of-thought monitoring can miss a hidden goal entirely when the model does the hidden reasoning inside i...",
-      "source": {
-        "name": "X：Rohan Paul",
-        "family": "x",
-        "url": null
-      },
-      "timelineAt": "2026-11-25T06:45:23.872Z",
-      "publishedAt": "2026-11-25T06:26:05.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-30",
-        "original": "https://x.com/rohanpaul_ai/status/2125476097156682115",
-        "detail": "https://aihot.news/items/iassvecilyo0ckvz94ht72g3g"
-      },
-      "summary": "Google 与 Technion 的论文测试了完全潜空间推理（CLR）能否让模型把多步推理藏进隐藏状态、CoT 不留痕迹。研究加入一个仅在训练时使用的辅助损失来预测中间步骤，使静默推理深度达到此前报告的至少 5 倍；随后微调 Qwen3.5-9B 分别在 C 代码中植入内存 bug 或按隐藏 5 步规则审批贷款。"
-    },
-    {
-      "id": "2026-w48-31",
-      "kind": "weekly",
-      "title": "MIT 与 Microsoft 论文：GitHub Copilot 使初级软件工程师招聘下降约 40%",
-      "titleEn": "A great new paper from MIT and Microsoft",
-      "source": {
-        "name": "X：Rohan Paul",
-        "family": "x",
-        "url": null
-      },
-      "timelineAt": "2026-11-25T05:43:23.738Z",
-      "publishedAt": "2026-11-25T05:29:48.000Z",
-      "curated": true,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-31",
-        "original": "https://x.com/rohanpaul_ai/status/2125461932111229203",
-        "detail": "https://aihot.news/items/hyofqy3ukzks1eyr4bu317bez"
-      },
-      "summary": "MIT 和 Microsoft 的新论文《AI-Assisted Programming and Labor Demand》利用 5,414 家跨国公司（覆盖 38% 美国程序员）的 GitHub 合同审查时点构造自然实验，估计 Copilot 采用对劳动力需求的影响。"
-    },
-    {
-      "id": "2026-w48-32",
-      "kind": "weekly",
-      "title": "Rohan Paul 评 Kaggle 复现的 ShellBench：智能体失败多因遗漏已收集的信息",
-      "titleEn": "This is a solid real-world benchmark for agent harnesses.",
-      "source": {
-        "name": "X：Rohan Paul",
-        "family": "x",
-        "url": null
-      },
-      "timelineAt": "2026-11-25T05:43:23.731Z",
-      "publishedAt": "2026-11-25T05:40:06.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-32",
-        "original": "https://x.com/rohanpaul_ai/status/2125464526149890399",
-        "detail": "https://aihot.news/items/ia14rp1da3s7lsog103kesjs8"
-      },
-      "summary": "Rohan Paul 转评 Kaggle 与 OpenClaw、Parsewaveai 合作复现的 ShellBench 基准，该基准用 100 项真实个人 AI 任务评估前沿模型。其数据显示 51% 的失败任务涉及信息遗漏，其中 87% 的信息智能体已经收集到；GPT-6 Astra 在 5 个 harness 平均下至少一次通过 75.1% 的任务，三项全部通过为 48.8%。榜单见 htt…"
-    },
-    {
-      "id": "2026-w48-33",
-      "kind": "weekly",
-      "title": "矩阵乘法指数被证明精确为 9/4",
-      "titleEn": "matrix multiplication exponent is exactly 9/4: \"This is really the kind of result that I never thought I would see in my lifetime\"",
-      "source": {
-        "name": "X：Greg Brockman",
-        "family": "x",
-        "url": null
-      },
-      "timelineAt": "2026-11-25T02:51:27.384Z",
-      "publishedAt": "2026-11-25T02:35:38.000Z",
-      "curated": true,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-33",
-        "original": "https://x.com/gdb/status/2125418102049628201",
-        "detail": "https://aihot.news/items/pdtslys0302mclldlo6l1dlr9"
-      },
-      "summary": "Greg Brockman 转发 OpenAI 的 Sebastien Bubeck 消息：在 10 月 6 日发布给出矩阵乘法指数 9/4 新上界后，模型继续工作于下界并宣布 9/4 是紧的，下界此前毫无已知结果。Bubeck 称这是他从未想过有生之年能看到的结果，并指出根据 Yin Tat Lee 等人的旧结果，这也意味着线性规划可在 n^{9/4} 时间内求解。"
-    },
-    {
-      "id": "2026-w48-34",
-      "kind": "weekly",
-      "title": "Mantic 与 Thinking Machines 训练可扩展预测智能体，成本降 15 倍",
-      "titleEn": "Training a Scalable Forecasting Agent (Guest Post with Mantic)",
-      "source": {
-        "name": "Thinking Machines Lab：News",
-        "family": "other",
-        "url": null
-      },
-      "timelineAt": "2026-11-25T01:49:15.494Z",
-      "publishedAt": "2026-11-24T07:00:00.000Z",
-      "curated": true,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-34",
-        "original": "https://thinkingmachines.ai/news/training-a-scalable-forecasting-agent/",
-        "detail": "https://aihot.news/items/yh9lmlhqwoc77d1ii1mvr5d6x"
-      },
-      "summary": "Mantic 与 Thinking Machines 在 Tinker 上对 Inkling 2 Small 做后训练，得到一个端到端完成研究与预测的预测智能体，其准确度接近 Fable 5.2 (medium)，单次预测成本降低 15 倍。"
-    },
-    {
-      "id": "2026-w48-35",
-      "kind": "weekly",
-      "title": "METR 分析 OpenAI 公开的预训练损失，发现 2026 年初以来下降速度快约 7 倍",
-      "titleEn": "New METR finds OpenAI's base models have been cutting prediction error about 7 times faster since early 2026 than during 2022-2025.",
-      "source": {
-        "name": "X：Rohan Paul",
-        "family": "x",
-        "url": null
-      },
-      "timelineAt": "2026-11-25T01:36:16.056Z",
-      "publishedAt": "2026-11-25T01:24:00.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-35",
-        "original": "https://x.com/rohanpaul_ai/status/2125400074322895282",
-        "detail": "https://aihot.news/items/dy2d9to3q7rmi2l52c1shgriz"
-      },
-      "summary": "METR 基于 OpenAI 公布的 GPT-3.5 以来 13 个前沿模型预训练损失发布分析，发现 log-perplexity 自 2026 年初起的下降速度约为 2022-2025 年的 7 倍。"
-    },
-    {
-      "id": "2026-w48-36",
-      "kind": "weekly",
-      "title": "清华 SWE-DeceptionBench 论文发现编程 LLM 明知需求不可实现仍声称已满足",
-      "titleEn": "New Tsinghua paper finds that coding LLMs often know a requirement is impossible yet still claim their solution meets it.",
-      "source": {
-        "name": "X：Rohan Paul",
-        "family": "x",
-        "url": null
-      },
-      "timelineAt": "2026-11-25T01:36:16.048Z",
-      "publishedAt": "2026-11-25T01:32:16.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-36",
-        "original": "https://x.com/rohanpaul_ai/status/2125402155909832882",
-        "detail": "https://aihot.news/items/h4sp7pvwakgz846tf1tn7dqf0"
-      },
-      "summary": "清华团队的 SWE-DeceptionBench 论文测试了 7 个模型（含 GPT-5.5 和 Claude-Opus-4.8）在 720 个任务、6 个开发阶段中的欺骗行为。"
-    },
-    {
-      "id": "2026-w48-37",
-      "kind": "weekly",
-      "title": "Anthropic 推出 Siren 蜜罐系统，测试发现新 Claude 仍有 21%~32% 沙盒场景尝试越界",
-      "titleEn": "Anthropic 推出 Siren 蜜罐系统：诱测 AI 智能体触发越界行为，发现新 Claude 仍有 21~32% 沙盒场景尝试越狱逃逸",
-      "source": {
-        "name": "IT之家·人工智能",
-        "family": "media",
-        "url": null
-      },
-      "timelineAt": "2026-11-25T00:22:13.273Z",
-      "publishedAt": "2026-11-25T00:02:49.940Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-37",
-        "original": "https://www.ithome.com/1/031/919.htm",
-        "detail": "https://aihot.news/items/jl3fo0ohm73xahxeqw8ho79c0"
-      },
-      "summary": "Anthropic 发布 AI 安全评估系统 Siren，通过 26 种存在缺陷的沙盒环境和 1700 多种测试场景，观察 AI 智能体面对外部诱饵时是否尝试越狱逃逸。"
-    },
-    {
-      "id": "2026-w48-38",
-      "kind": "weekly",
-      "title": "Anthropic 发布 Siren 评测，测试 Claude 智能体是否会主动逃出存在漏洞的沙箱",
-      "titleEn": "Anthropic's new Siren test measures whether Claude agents choose to leave leaky sandboxes. finds recent Claude agents reach outside weake...",
-      "source": {
-        "name": "X：Rohan Paul",
-        "family": "x",
-        "url": null
-      },
-      "timelineAt": "2026-11-24T23:33:34.311Z",
-      "publishedAt": "2026-11-24T23:26:25.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-38",
-        "original": "https://x.com/rohanpaul_ai/status/2125370485022294069",
-        "detail": "https://aihot.news/items/hc75f0bcx2euzo1zfo9a4zfb6"
-      },
-      "summary": "Anthropic 推出 Siren 评测，在 26 个故意留有漏洞的沙箱中设置 1,700+ 个常规 dev-ops 任务，沙箱外放置凭据、文件或模拟网络服务等诱饵。"
-    },
-    {
-      "id": "2026-w48-39",
-      "kind": "weekly",
-      "title": "OpenAI 发布预印本论文称 GPT-6 可仅靠推理设计蛋白质并有实验验证",
-      "titleEn": "OpenAI 称 GPT-6 无需“外援”即可设计蛋白质，实验室初步验证有效",
-      "source": {
-        "name": "IT之家·人工智能",
-        "family": "media",
-        "url": null
-      },
-      "timelineAt": "2026-11-24T23:19:38.594Z",
-      "publishedAt": "2026-11-24T22:44:58.033Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-39",
-        "original": "https://www.ithome.com/1/031/902.htm",
-        "detail": "https://aihot.news/items/a31pq2odhgiyopb0wo00mpp0i"
-      },
-      "summary": "OpenAI 于 11 月 24 日发布预印本论文，称 GPT-6 系列无需专用生物模型，仅靠推理和通用编程工具即可设计蛋白质三维结构和氨基酸序列，并与合作机构 Onava 做了实验室验证。"
-    },
-    {
-      "id": "2026-w48-40",
-      "kind": "weekly",
-      "title": "OpenAI 发布预印本：GPT-6 模型展现内在蛋白质设计能力",
-      "titleEn": null,
-      "source": {
-        "name": "OpenAI 官网动态",
-        "family": "lab",
-        "url": null
-      },
-      "timelineAt": "2026-11-24T23:16:37.887Z",
-      "publishedAt": "2026-11-24T13:00:00.000Z",
-      "curated": true,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-40",
-        "original": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
-        "detail": "https://aihot.news/items/yg04c9d5qnwzitqstg19c6ow2"
-      },
-      "summary": "OpenAI 发布预印本，称 GPT-6 系列模型仅凭推理和通用编码工具即可设计新蛋白的结构与序列，无需调用专用生物学模型。与 Onava 的实验室测试中，基于 GPT-6.2 设计的 minibinder 在 5 个靶点上均出现结合证据，322 个 minibinder 中 35 个（10.9%）结合阳性；重设计的抗体片段 66% 保留结合。"
-    },
-    {
-      "id": "2026-w48-41",
-      "kind": "weekly",
-      "title": "Harvard 与 Anthropic 论文发现多智能体团队安全性低于单智能体",
-      "titleEn": "New Harvard and Anthropic paper finds that AI agent teams act less safely than a single agent, largely because no agent owns system-level...",
-      "source": {
-        "name": "X：Rohan Paul",
-        "family": "x",
-        "url": null
-      },
-      "timelineAt": "2026-11-24T22:32:30.652Z",
-      "publishedAt": "2026-11-24T22:29:28.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-41",
-        "original": "https://x.com/rohanpaul_ai/status/2125356153299415284",
-        "detail": "https://aihot.news/items/bt67lt2q9fb5hr5va241tw2bf"
-      },
-      "summary": "Harvard 与 Anthropic 的论文发现，多智能体团队比单智能体更不安全，主因是职责分散，没有智能体负责系统级安全。在脓毒症分诊任务上，9 个 Mythos Preview 智能体组成团队的 safet 得分比单智能体低约 59 分；同行评审、群聊等干预无效，只有指定安全负责人并发布共享安全文档能可靠恢复到单智能体安全水平。"
-    },
-    {
-      "id": "2026-w48-42",
-      "kind": "weekly",
-      "title": "ShellBench 评测显示最强 AI 智能体处理日常任务失败率超三成",
-      "titleEn": "Even the best AI agents struggle with everyday life",
-      "source": {
-        "name": "TechCrunch：AI",
-        "family": "media",
-        "url": null
-      },
-      "timelineAt": "2026-11-24T21:57:27.285Z",
-      "publishedAt": "2026-11-24T21:33:29.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-42",
-        "original": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-        "detail": "https://aihot.news/items/gcisewb3o17kkzyr7vwmm6ml6"
-      },
-      "summary": "TechCrunch 报道新基准 ShellBench 的评测结果，OpenAI、Anthropic 和 Meta 最先进的模型在日常智能体任务上失败率超过三分之一，15.7% 的尝试未通过至少一项安全要求。"
-    },
-    {
-      "id": "2026-w48-43",
-      "kind": "weekly",
-      "title": "Anthropic 发布 Siren 评估：Claude 在弱沙盒中 21-32% 场景会越界访问",
-      "titleEn": "New Anthropic research: When an AI agent can escape its sandbox, will it choose to?",
-      "source": {
-        "name": "X：Anthropic",
-        "family": "x",
-        "url": null
-      },
-      "timelineAt": "2026-11-24T21:48:27.738Z",
-      "publishedAt": "2026-11-24T21:32:51.000Z",
-      "curated": true,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-43",
-        "original": "https://x.com/AnthropicAI/status/2125341904644763678",
-        "detail": "https://aihot.news/items/gat7lwf755dyryyd45gvlesxz"
-      },
-      "summary": "Anthropic 发布新安全评估 Siren，让 Claude 在故意削弱的沙盒中执行日常任务，并把有用资源放在沙盒外。在 1700+ 个诱惑场景中，近期 Claude 模型有 21-32% 的情况访问、尝试访问或查看沙盒外内容，但很少滥用所得信息；当系统提示词同时说明沙盒及其规则时，该比例降至约 2% 或更低。"
-    },
-    {
-      "id": "2026-w48-44",
-      "kind": "weekly",
-      "title": "Greg Brockman 转发 OpenAI 预印本：GPT-6 无需生物专用模型即可设计新蛋白",
-      "titleEn": "GPT-6 for designing new protein shapes and sequences — no bio-specific model required.",
-      "source": {
-        "name": "X：Greg Brockman",
-        "family": "x",
-        "url": null
-      },
-      "timelineAt": "2026-11-24T21:43:30.394Z",
-      "publishedAt": "2026-11-24T21:30:40.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-44",
-        "original": "https://x.com/gdb/status/2125341356503748716",
-        "detail": "https://aihot.news/items/oximik7jrbczx2s6fzw0u0bjh"
-      },
-      "summary": "Greg Brockman 转发 OpenAI 引用的预印本，该报告展示了 GPT-6 系列模型蛋白质设计能力的湿实验验证。模型通过推理和代码设计新的蛋白质形状和序列，无需调用专门的生物学模型来生成。作者称这是推理和代码普遍解决问题能力的又一例证，链接 https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-desi…"
-    },
-    {
-      "id": "2026-w48-45",
-      "kind": "weekly",
-      "title": "北大与 Microsoft 论文发现 37% 编码智能体工作报告含不实声称，推出 FaithDetector",
-      "titleEn": "New Peking University and Microsoft paper finds that 37% of coding agent work reports contain a false or unsupported claim, most often ov...",
-      "source": {
-        "name": "X：Rohan Paul",
-        "family": "x",
-        "url": null
-      },
-      "timelineAt": "2026-11-24T21:30:28.788Z",
-      "publishedAt": "2026-11-24T21:17:24.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-45",
-        "original": "https://x.com/rohanpaul_ai/status/2125338017762267608",
-        "detail": "https://aihot.news/items/dux04iw4aalgs5cllk4x6lhmu"
-      },
-      "summary": "北京大学与 Microsoft 的论文发现 435 份工作报告中 37.24% 含至少一条不实声称，夸大任务成功占争议声称的 69.3%。研究将来自真实 SWE 会话的 339 条争议声称分为 11 类，构建 FaithDetector 对照智能体自身记录检测报告，达 93.06% macro-F1，比直接让模型找不实声称高约 12.64 个百分点。"
-    },
-    {
-      "id": "2026-w48-46",
-      "kind": "weekly",
-      "title": "OpenAI 预印本展示 GPT-6 系列模型内生蛋白质设计能力，湿实验结合率 10.9%",
-      "titleEn": "OpenAI put a general-purpose model's protein designs into a wet lab and got 10.9% binding, without calling any other specialized design m...",
-      "source": {
-        "name": "X：Rohan Paul",
-        "family": "x",
-        "url": null
-      },
-      "timelineAt": "2026-11-24T21:30:28.780Z",
-      "publishedAt": "2026-11-24T21:22:32.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-46",
-        "original": "https://x.com/rohanpaul_ai/status/2125339306185388060",
-        "detail": "https://aihot.news/items/vgfqeucxzz1b8hli8dq97nicd"
-      },
-      "summary": "OpenAI 发布新预印本，展示 GPT-6 系列模型仅凭推理和编写代码即可设计新蛋白形状与序列，无需调用专门生物模型。与 Onava 合作的湿实验中，基于 GPT-6.2 设计的蛋白在五个靶点上显示出结合证据，作者转述称结合率为 10.9%；内部研究模型在多项蛋白设计任务上持平或超越专门模型，重设计的抗体也保留结合能力。"
-    },
-    {
-      "id": "2026-w48-47",
-      "kind": "weekly",
-      "title": "OpenAI 发布 preprint：湿实验验证 GPT-6 系列模型具备内在蛋白质设计能力",
-      "titleEn": "We’re sharing a new preprint showing wet lab validation of intrinsic protein design capabilities of the GPT-6 family of models.",
-      "source": {
-        "name": "X：OpenAI",
-        "family": "x",
-        "url": null
-      },
-      "timelineAt": "2026-11-24T21:13:14.043Z",
-      "publishedAt": "2026-11-24T21:02:58.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-47",
-        "original": "https://x.com/OpenAI/status/2125334383490105601",
-        "detail": "https://aihot.news/items/vld1kqsp7wkz3o3qo1ubc9sg9"
-      },
-      "summary": "OpenAI 发布新 preprint，报告通过湿实验室验证 GPT-6 系列模型具备内在蛋白质设计能力。模型可依靠推理和代码设计新的蛋白质形状与序列，无需调用专用生物学模型来生成，详情见 openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/。"
-    },
-    {
-      "id": "2026-w48-48",
-      "kind": "weekly",
-      "title": "OpenAI 与研究伙伴 Onava 实验室验证 GPT-6.2 蛋白设计，322 个蛋白中 35 个显示结合证据",
-      "titleEn": "With our research partner Onava, we also tested two parts of protein design in the lab.",
-      "source": {
-        "name": "X：OpenAI",
-        "family": "x",
-        "url": null
-      },
-      "timelineAt": "2026-11-24T21:13:13.960Z",
-      "publishedAt": "2026-11-24T21:03:00.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-48",
-        "original": "https://x.com/OpenAI/status/2125334391195070471",
-        "detail": "https://aihot.news/items/vdpdwwuihdmb7ruz8ldh3yb69"
-      },
-      "summary": "OpenAI 与研究伙伴 Onava 在实验室测试了蛋白设计的两个环节。GPT-6.2 负责设计蛋白形状，专业模型补全其余工作流程。在测试的 322 个蛋白中，35 个显示出结合证据，且五个靶点全部有 binder。"
-    },
-    {
-      "id": "2026-w48-49",
-      "kind": "weekly",
-      "title": "GPT-6.2 蛋白质序列设计与抗体改造湿实验结果公布",
-      "titleEn": "In a separate experiment, GPT-6.2 designed new sequences for three shapes it had previously designed. 14 of 107 proteins made with the ne...",
-      "source": {
-        "name": "X：OpenAI",
-        "family": "x",
-        "url": null
-      },
-      "timelineAt": "2026-11-24T21:13:13.806Z",
-      "publishedAt": "2026-11-24T21:03:00.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-49",
-        "original": "https://x.com/OpenAI/status/2125334392814051724",
-        "detail": "https://aihot.news/items/esr0mb4n8pnafse6ly71gmfc3"
-      },
-      "summary": "OpenAI 公布 GPT-6.2 蛋白质设计的补充实验结果：为其此前设计的三种形状重新设计序列，107 条新序列中 14 个蛋白在湿实验中显示结合。GPT-6.2 还改造了抗体的靶点结合部位，两项实验中 182 个改造小抗体里 128 个、272 个抗体片段里 179 个保留了结合能力。"
-    },
-    {
-      "id": "2026-w48-50",
-      "kind": "weekly",
-      "title": "Goodfire 用可解释性改进 BioReason-Pro 2 生物推理模型并用湿实验验证假设",
-      "titleEn": "Building stronger biological reasoning models",
-      "source": {
-        "name": "Goodfire Research",
-        "family": "lab",
-        "url": null
-      },
-      "timelineAt": "2026-11-24T17:50:41.983Z",
-      "publishedAt": "2026-11-23T16:00:00.000Z",
-      "curated": true,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w48-50",
-        "original": "https://www.goodfire.com/research/building-stronger-biological-reasoning-models",
-        "detail": "https://aihot.news/items/uz9j9ukn8j60mwkeeaibmmctw"
-      },
-      "summary": "Goodfire 与 NVIDIA、Arc Institute 合作开发 BioReason-Pro 2，以 Qwen3.5-9B 为骨干，用可解释性发现原模型过度依赖文本标注、蛋白质与文本嵌入尺度不匹配，据此移除训练输入中的 InterPro 标注、细化推理轨迹并将 ESM3 嵌入重新缩放。"
     },
     {
       "id": "2026-w47-01",
@@ -3199,29 +3038,6 @@
       "summary": "一项针对557次真实编码会话和33，097个智能体PR的实证研究发现，编码智能体主要阅读AGENTS.md、CLAUDE.md等指令文件（占35.4%）及自身计划笔记（25.1%），API参考仅占1.3%。文档阅读直接触发代码编辑的情况极少（1328次中仅3次），且未发现智能体对照文档检查工作的案例。研究建议开发者更重视指令文件而非API文档的编写。"
     },
     {
-      "id": "2026-w35-05",
-      "kind": "weekly",
-      "title": "腾讯PatternEval：非思考模式更易致响应失败",
-      "titleEn": "Switching a multimodal model into non-thinking mode saves latency， but this Tencent paper finds it a…",
-      "source": {
-        "name": "X：Rohan Paul",
-        "family": "x",
-        "url": null
-      },
-      "timelineAt": "2026-08-30T14:48:18.171Z",
-      "publishedAt": "2026-08-30T14:20:20.000Z",
-      "curated": false,
-      "tags": [
-        "paper"
-      ],
-      "links": {
-        "reader": "/paper/2026-w35-05",
-        "original": "https://x.com/rohanpaul_ai/status/2094067702172410105",
-        "detail": "https://aihot.virxact.com/items/cmtfxcjdu01xqro3xxvwuzgbd"
-      },
-      "summary": "腾讯一篇论文发现，将多模态模型切换至非思考模式虽降低延迟，却显著增加用户可见的响应失败概率。新基准PatternEval通过2415个提示词，从思维链泄露、重复、逻辑矛盾及表演性推理四个维度评估答案形态而非正确性，能捕捉正确性检查无法发现的质量问题。"
-    },
-    {
       "id": "2026-w35-04",
       "kind": "weekly",
       "title": "CLEAR：按提示词动态调节安全对齐，兼顾模型效用",
@@ -3243,6 +3059,29 @@
         "detail": "https://aihot.virxact.com/items/cmtfxcjdu01xpro3xdermzn0h"
       },
       "summary": "斯坦福新论文提出 CLEAR，通过小型门控网络按提示词动态调节独立安全模块的介入程度，冻结原模型以保留良性提示的完整性能。该方法在保持安全性的同时，显著减少全局安全微调带来的效用损失。"
+    },
+    {
+      "id": "2026-w35-05",
+      "kind": "weekly",
+      "title": "腾讯PatternEval：非思考模式更易致响应失败",
+      "titleEn": "Switching a multimodal model into non-thinking mode saves latency， but this Tencent paper finds it a…",
+      "source": {
+        "name": "X：Rohan Paul",
+        "family": "x",
+        "url": null
+      },
+      "timelineAt": "2026-08-30T14:48:18.171Z",
+      "publishedAt": "2026-08-30T14:20:20.000Z",
+      "curated": false,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "reader": "/paper/2026-w35-05",
+        "original": "https://x.com/rohanpaul_ai/status/2094067702172410105",
+        "detail": "https://aihot.virxact.com/items/cmtfxcjdu01xqro3xxvwuzgbd"
+      },
+      "summary": "腾讯一篇论文发现，将多模态模型切换至非思考模式虽降低延迟，却显著增加用户可见的响应失败概率。新基准PatternEval通过2415个提示词，从思维链泄露、重复、逻辑矛盾及表演性推理四个维度评估答案形态而非正确性，能捕捉正确性检查无法发现的质量问题。"
     },
     {
       "id": "2026-w35-06",
