@@ -1,0 +1,72 @@
+{
+  "abstract": "ETH Zurich 提出 marimo-lens 工具，为 marimo notebook 中每个输出建立可追溯的因果链，将其关联至生成该输出的代码单元及前置请求历史；该机制使编码 Agent 能理解改动上下文，显著降低重复或冲突性撤销行为，将队友间无效撤销比例从96%降至15%。",
+  "keyPoints": [
+    "首次系统揭示编码 Agent 在协作中高频撤销队友决策（96%）的问题",
+    "提出输出级可追溯性框架 marimo-lens，实现输出→代码单元→请求历史的三重链接",
+    "通过暴露历史上下文，使 Agent 能基于意图而非仅结果做增量修改",
+    "在 marimo notebook 环境中端到端集成，无需修改底层执行引擎",
+    "实证显示撤销率大幅下降至15%，验证历史感知对协作鲁棒性的关键作用"
+  ],
+  "method": {
+    "problem": "编码 Agent 在多 Agent 协作中缺乏对输出生成背景的理解，导致盲目覆盖或撤销队友工作",
+    "approach": "构建轻量级、输出感知的历史溯源机制，在 notebook 运行时动态绑定输出与其计算路径和交互历史",
+    "design": [
+      "输出锚定：为每个 cell 输出分配唯一 ID 并记录其依赖的代码单元快照",
+      "请求链路追踪：捕获用户/Agent 对该输出发起的每次修改请求及其语义意图",
+      "历史嵌入接口：提供标准化 API，供下游 Agent 查询任意输出的完整生成上下文",
+      "无侵入集成：以插件形式嵌入 marimo，不改变原有执行模型与状态管理"
+    ],
+    "setup": "基于 marimo notebook 平台，在多 Agent 协同编辑任务中评估撤销行为频率与修正合理性"
+  },
+  "conclusion": {
+    "findings": "提供历史上下文可使编码 Agent 显著减少非必要撤销，证明输出可解释性是协作智能的关键前提",
+    "impact": "为 notebook 智能化、AI 编程协作系统设计提供了可追溯性新范式，推动从‘结果导向’向‘意图导向’演进",
+    "limitations": "实验局限于 marimo 环境与特定协作场景；未覆盖跨 notebook 或异构工具链的溯源"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "marimo-lens",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "高撤销率问题",
+        "note": "编码 Agent 协作中96%的改动被后续撤销，主因缺乏上下文理解",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "输出溯源机制",
+        "note": "为每个输出绑定代码单元快照与请求历史链，支持实时查询",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "marimo-lens…",
+        "note": "轻量、可插拔的 notebook 插件，实现输出级可追溯性",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "撤销率降至15%",
+        "note": "实证表明历史感知显著提升协作稳定性与修改合理性",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "协作编程新范式",
+        "note": "推动 AI 编程从黑盒执行转向意图感知与可解释协同",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

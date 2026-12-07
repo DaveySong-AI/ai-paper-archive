@@ -1,0 +1,72 @@
+{
+  "abstract": "NVIDIA发布Nemotron 3.5 Embed多模态嵌入模型，支持文本与文档图像联合嵌入，专为agentic search优化。实验表明，8B reranker可提升检索准确率约2.1%，降低单次查询token成本约14%；1B embedder+1B reranker组合性能优于单独8B embedder。",
+  "keyPoints": [
+    "首款面向agentic search优化的多模态嵌入模型，统一处理文本与文档图像",
+    "引入轻量级reranker协同架构，显著提升检索精度与推理效率",
+    "验证了‘小embedder+小reranker’组合优于单一超大embedder的范式",
+    "聚焦实际智能体场景下的token成本与准确率双目标优化",
+    "强调部署友好性，支持低延迟、高吞吐的文档理解与检索任务"
+  ],
+  "method": {
+    "problem": "如何在agentic search中高效联合检索文本与文档图像，兼顾准确率与token成本",
+    "approach": "设计多模态嵌入模型Nemotron 3.5 Embed，结合轻量级reranker构建两级检索流水线",
+    "design": [
+      "统一文本-图像嵌入空间建模，支持跨模态相似度计算",
+      "采用分层检索架构：embedder粗筛 + reranker精排",
+      "参数量分级配置（1B/8B）以平衡性能与开销",
+      "针对文档图像优化视觉编码器，保留结构化布局信息"
+    ],
+    "setup": "agentic search基准测试，含文本查询与扫描文档图像混合数据集"
+  },
+  "conclusion": {
+    "findings": "1B embedder+1B reranker组合在准确率与token成本上均优于8B embedder单模型方案",
+    "impact": "推动多模态检索向轻量化、协同化、agent-ready方向演进，为RAG与智能体系统提供新范式",
+    "limitations": "未公开模型架构细节与训练数据构成；跨域泛化能力需进一步验证"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Nemotron 3.…",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "多模态检索瓶颈",
+        "note": "文本与文档图像联合检索效率低、token成本高",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "两级协同架构",
+        "note": "Embedder粗筛+Reranker精排，支持1B/8B灵活组合",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "轻量高效范式",
+        "note": "证明小模型协同优于单一超大embedder，降低部署门槛",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "性能显著提升",
+        "note": "准确率↑2.1%，token成本↓14%；详见原文实验部分",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "Agent-ready…",
+        "note": "为RAG、智能体搜索等场景提供低开销、高精度多模态基础模型",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

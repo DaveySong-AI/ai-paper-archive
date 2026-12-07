@@ -1,0 +1,72 @@
+{
+  "abstract": "alphaXiv 团队发布 NeurIPS 2026 Top 100 论文预览，聚焦递归语言模型、多教师自蒸馏与高效推理三大方向。代表性工作包括支持代码辅助长上下文处理的 Recursive Language Models、改进知识迁移效率的 MiMo-V2.6，以及通过因果编码器-解码器结构与精简 KV cache 实现加速的 DeepSeek-V4.1-Flash。",
+  "keyPoints": [
+    "提出递归语言模型（Recursive Language Models），利用代码执行验证长输入逻辑一致性",
+    "MiMo-V2.6 实现多教师协同自蒸馏，提升小模型泛化与推理效率",
+    "DeepSeek-V4.1-Flash 引入因果编码器-解码器架构，显著降低 KV cache 内存占用",
+    "Top 100 论文整体反映大模型轻量化、可验证性与推理效率的协同演进趋势",
+    "方法论上强调模型行为可解释性与系统级优化的结合"
+  ],
+  "method": {
+    "problem": "如何在保持模型能力前提下，提升长上下文处理可靠性、知识压缩效率与推理速度",
+    "approach": "融合程序合成、多源知识蒸馏与架构级缓存优化的系统性方法",
+    "design": [
+      "递归调用+代码沙箱验证输入语义完整性",
+      "多教师异构模型联合蒸馏损失设计",
+      "因果编码器分离理解与生成路径",
+      "KV cache 动态剪枝与分块重计算"
+    ],
+    "setup": "详见原文"
+  },
+  "conclusion": {
+    "findings": "递归机制、多教师蒸馏与架构感知缓存优化是当前大模型高效化的核心路径",
+    "impact": "为可信AI与边缘部署提供新范式，推动从‘参数规模’向‘行为可控性’范式迁移",
+    "limitations": "实验评估细节与跨任务泛化性分析未公开"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "NeurIPS2026…",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "高效可信推理",
+        "note": "兼顾长上下文可靠性、低延迟与小模型能力保持",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "递归+蒸馏+架构优化",
+        "note": "三类技术路径协同解决推理瓶颈",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "RLM/MiMo-V2…",
+        "note": "分别代表递归验证、多教师蒸馏、KV精简三大创新方向",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "Top 100 趋势聚合",
+        "note": "反映大模型研究从规模驱动转向系统级效能驱动",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "范式迁移信号",
+        "note": "推动可验证AI与终端侧大模型落地成为新焦点",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}
