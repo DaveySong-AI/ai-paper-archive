@@ -1,0 +1,72 @@
+{
+  "abstract": "Vectoral 团队部署仿 LiteLLM、vLLM 和 Ollama 的未鉴权 LLM 诱饵服务器，四周捕获 426,832 次请求，源自 11,312 个 IP；76.5% 为探测类请求（如模型列表、健康检查），7.5% 主动搜寻敏感文件（如 .env、云凭据），并观察到读取系统文件、替换底层模型等高危行为。",
+  "keyPoints": [
+    "LLM 服务因默认未鉴权配置成为高频攻击目标",
+    "探测行为在诱饵上线 5 小时内即爆发，体现自动化扫描强度",
+    "攻击者普遍尝试窃取环境变量与云凭据等机密信息",
+    "存在越权读取 /etc/shadow 等系统文件及篡改模型的高级利用",
+    "LiteLLM/vLLM/Ollama 等主流框架的默认开放配置构成共性风险"
+  ],
+  "method": {
+    "problem": "评估真实世界中未鉴权 LLM 服务面临的主动攻击模式与规模",
+    "approach": "部署多框架仿真实例作为蜜罐，被动记录全部入站请求并分类分析",
+    "design": [
+      "模拟 LiteLLM、vLLM、Ollama 三类主流 LLM 服务的未鉴权 API 行为",
+      "统一记录请求源 IP、路径、方法、User-Agent 及响应状态",
+      "人工+规则对请求意图进行语义分类（探测/凭证窃取/漏洞利用）",
+      "统计时间分布、IP 聚类与攻击载荷特征"
+    ],
+    "setup": "为期 4 周的公开互联网暴露实验，无流量过滤或主动响应"
+  },
+  "conclusion": {
+    "findings": "LLM 服务正遭受大规模、自动化、高针对性的初始访问扫描与凭证狩猎；未鉴权部署是当前最突出的暴露面。",
+    "impact": "为 DevOps 与 AI 工程师提供实证依据，推动 LLM 服务默认启用认证、最小权限网络策略与敏感路径防护。",
+    "limitations": "蜜罐无法捕获已成功入侵的隐蔽横向移动行为；未覆盖所有 LLM 框架变体"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "LLM Honeypot",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "未鉴权LLM暴露风险",
+        "note": "主流框架默认开放API导致攻击面扩大，缺乏基础访问控制",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "多框架蜜罐部署",
+        "note": "仿真LiteLLM/vLLM/Ollama行为，全量记录请求并语义分类",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "实测攻击图谱",
+        "note": "量化探测占比、识别凭证狩猎与系统提权等典型攻击链",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "4周42万+请求",
+        "note": "11,312个IP发起，76.5%为探测，7.5%搜寻.env等敏感文件",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "推动安全基线建设",
+        "note": "呼吁默认启用认证、禁用调试端点、隔离模型存储路径",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

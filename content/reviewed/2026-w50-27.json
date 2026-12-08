@@ -1,0 +1,72 @@
+{
+  "abstract": "NVIDIA发布Nemotron 3.5 Embed多模态嵌入模型，支持文本与文档图像联合嵌入，面向agentic search场景优化。实验表明，8B reranker可提升检索准确率约2.1个百分点，并降低单次查询智能体token成本约14%；1B embedder+1B reranker组合性能优于单独8B embedder。",
+  "keyPoints": [
+    "首款面向文档理解与检索优化的NVIDIA多模态嵌入模型",
+    "支持文本与文档图像（如PDF扫描页）统一嵌入表示",
+    "在agentic search中验证嵌入-重排序协同架构的有效性",
+    "轻量级模型组合（1B+1B）实现超越大模型（8B）的检索性能",
+    "显著降低智能体系统端到端token消耗与推理成本"
+  ],
+  "method": {
+    "problem": "多模态文档检索中嵌入质量与计算效率难以兼顾",
+    "approach": "设计轻量级多模态嵌入模型，结合嵌入与重排序双阶段协同优化",
+    "design": [
+      "统一文本与文档图像编码器共享底层语义空间",
+      "引入文档结构感知的视觉特征提取模块",
+      "采用对比学习与跨模态对齐损失联合训练",
+      "支持嵌入模型与reranker模型解耦部署与弹性组合"
+    ],
+    "setup": "agentic search基准测试，含真实文档图像与复杂查询场景"
+  },
+  "conclusion": {
+    "findings": "多模态嵌入模型可通过合理架构设计与协同推理，在精度与效率间取得更优平衡",
+    "impact": "为文档AI、智能搜索代理等应用提供高效低开销的多模态检索新范式",
+    "limitations": "未公开模型具体参数量分布与训练数据细节；跨域泛化能力需进一步验证"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Nemotron 3.…",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "多模态检索瓶颈",
+        "note": "文本与文档图像嵌入割裂，大模型推理成本高",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "嵌入-重排序协同",
+        "note": "1B embedder + 1B reranker组合替代单一8B embedder",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "统一多模态嵌入",
+        "note": "支持文本与文档图像联合编码，适配真实OCR/扫描场景",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "精度与成本双赢",
+        "note": "准确率↑2.1%，token成本↓14%，详见原文实验部分",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "Agent检索新范式",
+        "note": "推动轻量化、模块化多模态检索系统设计",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

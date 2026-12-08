@@ -1,0 +1,72 @@
+{
+  "abstract": "本文为 alphaXiv 团队发布的 NeurIPS 2026 年度 Top 100 论文预览报告，系统梳理了入选论文的核心方向与代表性工作，涵盖递归语言模型、监督微调理论边界、KV cache 压缩架构及新型推理范式（如扩散草稿与负载感知验证），旨在呈现当前AI基础模型研究的关键演进趋势。",
+  "keyPoints": [
+    "Recursive Language Models 利用代码机制处理超长上下文输入",
+    "Finetuning with Sampling 探索监督微调性能的理论上限",
+    "DeepSeek-V4.1-Flash 实现 KV cache 显著压缩，提升推理效率",
+    "DFlash 引入扩散模型生成草稿以加速自回归解码",
+    "DSpark 提出负载感知验证机制优化推理资源分配"
+  ],
+  "method": {
+    "problem": "如何系统性识别并解读 NeurIPS 2026 前沿论文所反映的技术突破与范式演进",
+    "approach": "基于 alphaXiv 的论文筛选与分类框架，对 Top 100 论文进行主题聚类与亮点提炼",
+    "design": [
+      "按技术方向（如推理、训练、架构）对论文分组",
+      "每类选取代表性工作进行机制级解读",
+      "强调方法创新性与工程可行性平衡",
+      "关联已有技术脉络，标注演进位置"
+    ],
+    "setup": ""
+  },
+  "conclusion": {
+    "findings": "2026 年前沿工作正从单纯扩大规模转向结构精巧性、计算经济性与推理可控性协同优化",
+    "impact": "为大模型高效部署、可信推理与低成本迭代提供新范式参考",
+    "limitations": "预览性质导致部分技术细节与实证结果尚未公开，评估依赖摘要与初步分析"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "NeurIPS2026…",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "推理效率瓶颈",
+        "note": "长上下文、KV cache膨胀、验证开销大等问题制约实际部署",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "递归与扩散结合",
+        "note": "Recursive LM处理长输入；DFlash用扩散生成草稿加速解码",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "架构轻量化",
+        "note": "DeepSeek-V4.1-Flash大幅压缩KV cache；DSpark实现负载感知验证",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "微调理论边界",
+        "note": "Finetuning with Sampling揭示监督微调性能上限与采样策略关系",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "范式协同演进",
+        "note": "训练、推理、架构三线并进，推动模型向高效、可控、可解释发展",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

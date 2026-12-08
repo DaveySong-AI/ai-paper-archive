@@ -1,0 +1,72 @@
+{
+  "abstract": "IBM 研究在 NeurIPS 2026 提出动态短卷积（Dynamic Short Convolutions），作为 Transformer 的新基础原语：按 token 隐藏状态逐位置生成轻量卷积滤波器，仅增约 3% 非嵌入参数；在 150M–2B 参数模型上实现 1.33x–1.60x 计算加速，训练 FLOPs 降低 25%–37% 且损失相当。",
+  "keyPoints": [
+    "提出动态短卷积作为可学习、token-wise 的轻量卷积原语，替代部分自注意力",
+    "滤波器由隐藏状态实时生成，无需预设固定核，兼顾局部建模与动态适应性",
+    "参数增量极小（≈3% 非嵌入参数），兼容标准 Transformer 架构与训练流程",
+    "在多尺度模型（150M–2B）上验证显著计算效率提升，FLOPs 减少 25%–37%",
+    "不牺牲建模能力，在语言建模任务中达到与基线 Transformer 相当的损失"
+  ],
+  "method": {
+    "problem": "Transformer 中自注意力的高计算复杂度与全局冗余问题",
+    "approach": "用动态生成的短时序卷积替代部分注意力层，实现低开销局部上下文建模",
+    "design": [
+      "token-wise 动态滤波器生成：基于当前隐藏状态预测短卷积核（如长度为3–7）",
+      "共享权重约束：跨位置复用核心卷积参数，仅偏置或缩放因子动态化",
+      "插入式集成：在 Transformer 块中替换 FFN 前/后的注意力子层，保持残差结构",
+      "硬件友好设计：支持高度并行化卷积计算，避免 softmax 与长序列访存瓶颈"
+    ],
+    "setup": "在标准语言建模基准（如 C4、The Pile）上训练 150M 至 2B 参数模型，对比 vanilla Transformer"
+  },
+  "conclusion": {
+    "findings": "动态短卷积可有效替代部分自注意力，在保持建模能力前提下显著降低训练计算成本",
+    "impact": "为高效序列建模提供新原语，推动轻量化、硬件适配型 Transformer 架构发展",
+    "limitations": "对极长程依赖建模能力尚未充分验证；动态生成机制在推理延迟上的权衡需进一步分析"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "DSC",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "注意力计算冗余",
+        "note": "标准 Transformer 自注意力复杂度高，局部信息建模存在冗余",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "动态短卷积",
+        "note": "token-wise 生成短滤波器，长度3–7，共享核心参数+动态偏置",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "新基础原语",
+        "note": "首个将动态卷积作为可插拔原语嵌入 Transformer 主干的设计",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "FLOPs降25%–3…",
+        "note": "150M–2B模型上达相同损失所需训练计算显著减少，详见原文",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "架构范式演进",
+        "note": "启发后续工作探索混合局部-动态算子，替代传统注意力",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

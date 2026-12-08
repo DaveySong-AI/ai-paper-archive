@@ -1,0 +1,72 @@
+{
+  "abstract": "Anthropic 数学家 Alpoge 与匿名同事借助 Claude 大模型，在 GRH 证明后数日内取得 abc 猜想相关多项突破，包括数域上一致一阶最优 abc 形式、有效 Roth 定理、有效 Mordell 定理、Vojta 猜想及全混合 Shimura 簇上的有效 Zilber-Pink 猜想等；关键进展在于发现并形式化了正确的数学定义。",
+  "keyPoints": [
+    "首次报道大语言模型（Claude）深度参与 abc 猜想核心突破，聚焦定义创新而非单纯计算",
+    "成果涵盖 abc 猜想的数域推广、一致性和一阶最优性等多个长期难点方向",
+    "同步导出多个经典猜想的有效版本（如有效 Roth、有效 Mordell、Vojta、Zilber-Pink）",
+    "强调人机协同中 AI 在概念生成、定义提炼与逻辑关联发现中的作用",
+    "工作尚未正式发表，当前仅以社交媒体声明形式披露，细节与证明待同行验证"
+  ],
+  "method": {
+    "problem": "abc 猜想及其在数域上的统一、有效、一阶最优推广，及相关深层数论猜想的有效化",
+    "approach": "以 Claude 为协作推理伙伴，通过反复提问、定义迭代、反例检验与结构类比，辅助发现关键定义与框架",
+    "design": [
+      "基于 Szpiro 不等式与高度函数重构 abc 的数域一致性表述",
+      "引入新型‘自适应导子’（adaptive conductor）定义以控制分歧行为",
+      "构建跨猜想的统一高度不等式模板，连接 Roth、Mordell 与 Vojta",
+      "利用 Claude 对已有文献模式的归纳能力，识别未被显式提出的隐含定义"
+    ],
+    "setup": "详见原文"
+  },
+  "conclusion": {
+    "findings": "Claude 协助发现 abc 猜想在数域上的一致一阶最优形式及相关有效定理族，核心在于新定义的建立",
+    "impact": "若验证成立，将重塑数论中猜想驱动型研究范式，确立 LLM 在高阶数学概念创造中的辅助地位",
+    "limitations": "当前无预印本或技术细节；未说明证明的可验证性、形式化程度及 Claude 具体输入输出机制"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "abc×Claude",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "abc 猜想推广",
+        "note": "数域上一致、一阶最优、Szpiro 等价形式，41 年未解",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "人机定义协同",
+        "note": "Claude 辅助提炼关键定义，如自适应导子与统一高度模板",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "多猜想有效化",
+        "note": "同步获得有效 Roth、Mordell、Vojta、Zilber-Pink 等结果清单",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "定义驱动突破",
+        "note": "正确形式化是瓶颈，AI 帮助跨越概念鸿沟，非依赖计算暴力",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "数论研究范式",
+        "note": "提示 LLM 可能成为猜想发现与定义创新的新协作者，需新验证标准",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

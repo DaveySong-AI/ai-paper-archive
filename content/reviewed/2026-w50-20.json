@@ -1,0 +1,72 @@
+{
+  "abstract": "苹果研究提出RuPI方法，将评分细则（rubrics）作为软特权信息引入on-policy自蒸馏框架，用于提升开放式生成质量。在HealthBench基准上，RuPI显著优于将评分细则用作强化学习奖励的方法，最高提升+0.10绝对分；相比参考补全类特权信息，在相同KL约束下提升+0.034至+0.079，验证其跨模型（Qwen/Llama系列）有效性。",
+  "keyPoints": [
+    "首次将评分细则建模为软特权信息（soft privileged information），而非硬奖励信号",
+    "采用on-policy自蒸馏范式，使模型在训练中直接利用细则的细粒度反馈",
+    "无需外部RLHF流程或额外奖励模型，降低部署复杂性",
+    "在HealthBench上实现跨架构（Qwen/Llama）一致增益，验证泛化性",
+    "相较传统细则奖励RL，避免策略优化偏差与稀疏反馈问题"
+  ],
+  "method": {
+    "problem": "如何有效利用人工设计的评分细则指导开放式文本生成，避免强化学习中的奖励稀疏性与策略偏差",
+    "approach": "将评分细则编码为软目标分布，嵌入on-policy自蒸馏训练流程，以KL散度约束学生模型逼近细则引导的教师输出",
+    "design": [
+      "细则到软标签的可微映射：将离散评分维度转化为概率化目标分布",
+      "on-policy蒸馏：教师与学生共享同一前向采样路径，确保梯度一致性",
+      "KL正则化联合优化：平衡生成流畅性与细则对齐度",
+      "免奖励建模：跳过独立奖励模型训练与策略梯度更新"
+    ],
+    "setup": "HealthBench评估；模型覆盖Qwen-2、Llama-3-8B；基线含RLHF（细则奖励）、Refinement Distillation等"
+  },
+  "conclusion": {
+    "findings": "RuPI在HealthBench上稳定优于细则奖励RL及参考补全特权方法，证明软细则信息更适配生成任务的细粒度对齐需求",
+    "impact": "为医疗等高可靠性领域提供轻量、可解释、免RLHF的生成优化新范式，推动特权信息在LLM对齐中的系统性应用",
+    "limitations": "细则需人工编写且格式统一；未验证非健康领域泛化性；软标签映射方式依赖启发式设计"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "RuPI",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "细则利用低效",
+        "note": "传统RL将细则转为稀疏标量奖励，丢失维度语义与梯度信号",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "软细则蒸馏",
+        "note": "将细则映射为软目标分布，通过on-policy KL蒸馏实现细粒度对齐",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "RuPI框架",
+        "note": "首个将评分细则作为软特权信息用于开放式生成的端到端方法",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "HealthBench…",
+        "note": "较细则RL最高+0.10分，跨Qwen/Llama模型均有效",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "免RLHF对齐",
+        "note": "为高风险领域提供更稳定、可解释、低开销的生成优化路径",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

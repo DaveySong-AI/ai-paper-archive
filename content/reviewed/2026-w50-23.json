@@ -1,0 +1,72 @@
+{
+  "abstract": "ETH Zurich 提出 marimo-lens 工具，为 marimo notebook 中每个输出建立可追溯的因果链，将其关联至生成该输出的代码单元及历史请求上下文，使编码 Agent 能理解改动背景，从而将撤销队友改动的比例从96%显著降至15%。",
+  "keyPoints": [
+    "编码 Agent 在协作中高频撤销他人改动（原达96%），主因缺乏对输出生成背景的理解",
+    "marimo-lens 构建输出到代码单元与请求历史的显式可追溯链接",
+    "通过暴露历史上下文，提升 Agent 对已有决策的尊重与继承能力",
+    "在 marimo notebook 环境中实现轻量、透明、无需重写代码的追溯机制",
+    "实证表明该方法大幅降低冗余撤销行为，增强多 Agent 协作稳定性"
+  ],
+  "method": {
+    "problem": "编码 Agent 在协同编辑 notebook 时因缺乏历史上下文而频繁覆盖/撤销他人输出",
+    "approach": "为每个 notebook 输出注入可查询的溯源元数据，支持 Agent 主动检索生成依据",
+    "design": [
+      "输出级溯源：每个输出绑定其直接计算单元（cell）",
+      "请求历史嵌入：记录触发该输出的用户/Agent 请求序列",
+      "轻量 API 接口：供外部 Agent 同步获取输出上下文",
+      "非侵入集成：不修改 marimo 核心执行逻辑，仅扩展元数据层"
+    ],
+    "setup": "基于 marimo notebook 平台，在多 Agent 协作编辑任务中评估撤销率变化"
+  },
+  "conclusion": {
+    "findings": "提供历史上下文可使编码 Agent 撤销率从96%降至15%，验证上下文感知对协作鲁棒性的关键作用",
+    "impact": "为 AI 编程助手在协同环境中的可解释性与可信赖性提供新范式，推动 notebook 智能化演进",
+    "limitations": "实验限于 marimo 环境，跨平台泛化性及长期协作下的历史膨胀问题尚待验证"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "marimo-lens",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "高撤销率问题",
+        "note": "Agent 因不知输出来源而频繁覆盖他人改动，原始撤销率达96%",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "输出溯源机制",
+        "note": "为每个输出绑定生成单元+请求历史，提供轻量可查询API",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "可追溯notebook",
+        "note": "首个面向多Agent协作的notebook输出级因果追踪工具",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "撤销率骤降",
+        "note": "协作中撤销比例从96%降至15%，显著提升编辑一致性",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "协作编程新范式",
+        "note": "推动AI助手从独立执行转向上下文感知、尊重历史的协同智能",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

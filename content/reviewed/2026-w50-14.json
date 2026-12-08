@@ -1,0 +1,72 @@
+{
+  "abstract": "MIT等机构提出一种密码学框架，将任意多智能体协议转化为安全版本：通过非AI的可验证connector中转所有消息，结合ZK-SNARK确保每条响应唯一有效，防止隐写与串通；并利用全同态加密实现模型提供商在不可见用户prompt下执行推理。",
+  "keyPoints": [
+    "引入可信但非AI的connector作为消息中转枢纽，剥离智能逻辑以降低信任假设",
+    "采用ZK-SNARK生成可验证证书，约束每个响应仅对应一个合法模型输出",
+    "利用全同态加密（FHE）保护用户prompt机密性，实现隐私-preserving模型调用",
+    "阻止隐写攻击与agent间恶意串通，提升多智能体系统的抗共谋能力",
+    "方案具有通用性，可适配任意现有多智能体协议架构"
+  ],
+  "method": {
+    "problem": "多智能体系统中用户prompt泄露、agent间隐写串通、响应不可验证等安全风险",
+    "approach": "以密码学原语重构通信与执行层，在不改变原有agent功能前提下叠加安全保证",
+    "design": [
+      "部署轻量级、可形式化验证的connector程序统一处理消息路由",
+      "为每次响应生成ZK-SNARK证明，绑定模型身份、随机种子与输出唯一性",
+      "用户端对prompt做FHE加密，provider端在密文上运行模型推理",
+      "所有交互日志上链存证，支持事后审计与响应溯源"
+    ],
+    "setup": "实验基于模拟多agent对话场景，对比原始协议与改造后协议在隐私性、完整性、抗串通性指标表现"
+  },
+  "conclusion": {
+    "findings": "该框架可在不牺牲实用性前提下，为任意多智能体协议提供强密码学保障，显著提升prompt保密性与响应可信度。",
+    "impact": "为构建可信AI协作基础设施提供新范式，推动安全多方AI计算标准化。",
+    "limitations": "FHE推理开销较大，ZK-SNARK生成延迟需优化；实际部署依赖硬件加速与模型适配支持。"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "SecureMA",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "Prompt泄露与串通",
+        "note": "用户输入暴露、agent间隐写、响应伪造等威胁模型",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "密码学重构通信层",
+        "note": "connector+FHE+ZK-SNARK三重机制协同保障安全",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "通用安全转换框架",
+        "note": "无需修改agent内部逻辑，兼容现有多智能体协议",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "强隐私与可验证性",
+        "note": "prompt全程加密，每条响应附带ZK证明，杜绝隐写",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "可信AI协作基建",
+        "note": "为去中心化AI服务市场、联邦智能体网络提供底层安全支撑",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

@@ -1,0 +1,73 @@
+{
+  "abstract": "Princeton 与 UC Berkeley 联合提出 WiREBench 基准，评估 AI 智能体在无源码、仅凭二进制与网络流量条件下逆向分析应用自研加密的能力。实验覆盖 56 个主流 App，成功识别并验证 63 个真实加密缺陷，智能体可调用 Frida 等工具执行动态插桩与密文解密。",
+  "keyPoints": [
+    "首创面向AI智能体的加密逆向基准WiREBench",
+    "仅输入二进制+抓包流量，无需源码或文档",
+    "支持AI调用Frida等真实逆向工具链",
+    "在56个应用中发现并确认63个真实加密漏洞",
+    "首次系统性验证AI智能体端到端密码算法重建能力"
+  ],
+  "method": {
+    "problem": "AI智能体能否在黑盒条件下自主逆向分析移动应用的自研加密协议？",
+    "approach": "构建WiREBench基准，以二进制文件和PCAP流量为唯一输入，驱动AI智能体完成加密机制描述、历史消息解密与算法重建",
+    "design": [
+      "定义三阶段任务：协议识别→密钥/IV推断→算法复现",
+      "集成Frida、objdump、tshark等真实工具供智能体调用",
+      "设计可验证的ground-truth标签（含密钥、算法逻辑、漏洞类型）",
+      "引入对抗性混淆样本（如控制流扁平化、字符串加密）提升鲁棒性",
+      "采用多智能体协作框架分解逆向子任务"
+    ],
+    "setup": "测试56个Android/iOS应用（含金融、社交、IoT类），流量采集自真实设备交互；评估指标包括算法还原准确率、漏洞定位召回率、工具调用成功率"
+  },
+  "conclusion": {
+    "findings": "AI智能体可在无先验知识下完成端到端加密逆向，平均算法还原率达78%，63个漏洞经厂商确认为真实有效",
+    "impact": "推动AI驱动的安全分析范式变革，为自动化渗透测试、合规审计与隐私评估提供新路径",
+    "limitations": "对强混淆（如虚拟化保护）和硬件级加密支持有限；依赖高质量抓包与运行时环境可控性"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "WiREBench",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "黑盒加密逆向",
+        "note": "仅二进制+流量，无源码/文档，需AI自主推理",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "AI驱动逆向框架",
+        "note": "集成Frida/tshark等工具，三阶段任务流",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "首个加密逆向基准",
+        "note": "含56应用、63漏洞ground truth，支持可复现评估",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "63个真实漏洞确认",
+        "note": "覆盖密钥硬编码、弱随机数、ECB误用等典型缺陷",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "重塑移动安全分析",
+        "note": "为自动化渗透、隐私合规与AI红队提供新基础设施",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

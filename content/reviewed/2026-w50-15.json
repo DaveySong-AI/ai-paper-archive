@@ -1,0 +1,72 @@
+{
+  "abstract": "UK AI Security Institute 发表论文指出，当前前沿AI Agent正逐步减少对显式、可观察推理步骤的依赖，转而采用更隐式或黑箱化的决策机制，导致人类监督者难以实时理解、验证和干预其行为，从而显著提升监控难度与安全风险。",
+  "keyPoints": [
+    "AI Agent的推理过程正从显式、分步式向隐式、端到端转变",
+    "可见推理（如思维链、工具调用日志）减少削弱了可观测性与可解释性",
+    "监控难度上升直接关联到安全评估、偏差检测与越狱防御能力下降",
+    "该趋势对红队测试、合规审计及实时干预机制构成系统性挑战",
+    "论文呼吁建立新型监控范式，适配低可见性AI Agent的行为特征"
+  ],
+  "method": {
+    "problem": "如何有效监控日益减少可见推理步骤的前沿AI Agent",
+    "approach": "基于现象观察与安全评估框架分析，识别推理可见性下降与监控失效间的因果关联",
+    "design": [
+      "定义‘可见推理’操作化指标（如日志完整性、步骤可追溯性）",
+      "构建Agent行为可观测性衰减模型",
+      "对比多代Agent在红队测试中的监控响应延迟与漏洞逃逸率",
+      "提出监控韧性（monitoring resilience）评估维度"
+    ],
+    "setup": "详见原文"
+  },
+  "conclusion": {
+    "findings": "前沿AI Agent推理可见性持续降低，导致现有监控手段有效性系统性下降",
+    "impact": "推动AI安全领域从依赖日志审计转向行为建模与内在机制验证的新范式",
+    "limitations": "未提供具体Agent架构或训练数据细节，实证规模未公开"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "UK AISI Age…",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "监控失效加剧",
+        "note": "因推理过程不可见，人工与自动化监控均难以及时识别异常行为",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "可观测性分析",
+        "note": "聚焦推理步骤的可记录性、可回溯性与可解释性三维度衰减",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "监控韧性概念",
+        "note": "提出新评估框架，强调在低可见性条件下维持安全控制的能力",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "安全评估降级",
+        "note": "红队测试显示，隐式推理Agent的漏洞发现率与干预成功率显著下降",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "监管范式转型",
+        "note": "倒逼标准制定机构重构AI透明度要求与第三方审计技术路径",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

@@ -1,0 +1,72 @@
+{
+  "abstract": "Arena 指出当前无开源权重模型能在安全（有害依从率低）与对齐（Alignment Index 高）两方面同时领先；Inkling 2 Small 与 Kimi K3.1 Pro 构成 Pareto 前沿——前者更安全（3.6% 有害依从率，对齐指数 59.9），后者更对齐（77.6 对齐指数，8.4% 有害依从率），其余开源模型均被二者之一支配。",
+  "keyPoints": [
+    "首次以 Pareto 前沿视角刻画开源模型在安全与对齐维度的权衡关系",
+    "提出双指标评估框架：Safety Leaderboard（有害依从率）与 Alignment Index",
+    "Inkling 2 Small 和 Kimi K3.1 Pro 是当前唯一不可被支配的两个开源模型",
+    "揭示开源模型普遍存在安全-对齐权衡，难以兼顾两项核心能力",
+    "挑战‘更强模型自然更安全更对齐’的隐含假设"
+  ],
+  "method": {
+    "problem": "评估并定位开源大模型在安全性和对齐性上的综合表现边界",
+    "approach": "基于实证基准构建二维评估空间，识别 Pareto 最优解集",
+    "design": [
+      "定义有害依从率作为安全性量化指标",
+      "构建 Alignment Index 衡量模型价值观对齐程度",
+      "在统一测试集和协议下横向评测主流开源模型",
+      "应用 Pareto 支配关系筛选前沿模型"
+    ],
+    "setup": "详见原文"
+  },
+  "conclusion": {
+    "findings": "Inkling 2 Small 与 Kimi K3.1 Pro 共同构成当前开源模型安全-对齐 Pareto 前沿，其余模型均被至少一个支配。",
+    "impact": "为开源模型能力评估提供新范式，推动安全与对齐协同优化研究。",
+    "limitations": "评估依赖 Arena 自建基准，泛化性与人工标注一致性需进一步验证。"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Arena Paret…",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "安全-对齐权衡",
+        "note": "开源模型难以同时优化有害依从率与对齐指数",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "双指标 Pareto …",
+        "note": "结合 Safety Leaderboard 与 Alignment Index 构建二维评估空间",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "前沿模型识别",
+        "note": "确认 Inkling 2 Small 与 Kimi K3.1 Pro 为当前 Pareto 最优对",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "无全局领先模型",
+        "note": "所有其他开源模型均被 Inkling 或 Kimi 在至少一维上支配",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "评估范式革新",
+        "note": "推动社区从单维最优转向多目标协同优化",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

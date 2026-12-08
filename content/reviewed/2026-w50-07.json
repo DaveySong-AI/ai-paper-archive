@@ -1,0 +1,72 @@
+{
+  "abstract": "Base Labs 在 NeurIPS 2026 发布三篇论文，涵盖 KV cache 压缩、视觉适配器与持续学习。其中首篇提出 Fast Diamond 架构——基于单层单头注意力的精简 Perceiver 写入器，在 Qwen3-4B 上实现每文档 0.05 秒推理，MCQ 准确率达 92.5%，显著优于 Cartridges（80.6%），接近全上下文性能（98.3%）。",
+  "keyPoints": [
+    "提出 Fast Diamond：单层单头注意力写入器，大幅简化 Perceiver 架构",
+    "在 Qwen3-4B 上验证高效 KV cache 压缩能力，兼顾速度与精度",
+    "MCQ 准确率 92.5%，较 Cartridges 提升超 11 个百分点",
+    "单文档处理耗时仅 0.05 秒，支持低延迟长上下文应用",
+    "为大模型 KV 缓存优化提供轻量级、可插拔的新范式"
+  ],
+  "method": {
+    "problem": "大模型长上下文推理中 KV cache 内存与计算开销过大",
+    "approach": "用极简注意力机制替代传统多层 Perceiver 写入器，实现高效 token 压缩",
+    "design": [
+      "单层单头注意力结构设计",
+      "保留关键位置感知能力的轻量写入逻辑",
+      "与 Qwen3-4B 解码器无缝集成",
+      "端到端训练适配 MCQ 推理任务"
+    ],
+    "setup": "实验基于 Qwen3-4B，在标准 MCQ 基准上评估，对比全上下文与 Cartridges 方法"
+  },
+  "conclusion": {
+    "findings": "Fast Diamond 在精度与延迟间取得更优平衡，验证了极简注意力在 KV 压缩中的有效性",
+    "impact": "为开源大模型长上下文部署提供低开销、高兼容性新方案，推动边缘侧推理实用化",
+    "limitations": "未披露跨模型泛化性及不同任务类型（如生成）表现，详见原文"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Fast Diamond",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "KV cache 开销大",
+        "note": "长上下文导致显存与延迟激增，制约实际部署",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "单层单头写入器",
+        "note": "精简 Perceiver，保留核心注意力压缩能力",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "Fast Diamon…",
+        "note": "轻量、快速、可即插即用的 KV 压缩模块",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "92.5% MCQ 准…",
+        "note": "0.05 秒/文档，显著优于 Cartridges，逼近全上下文性能",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "推动边缘长上下文推理",
+        "note": "为开源模型提供低门槛、高性能 KV 优化路径",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}
