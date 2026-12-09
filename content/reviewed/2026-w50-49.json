@@ -1,0 +1,73 @@
+{
+  "abstract": "Vectoral 团队部署了模拟 LiteLLM、vLLM 和 Ollama 的未鉴权 LLM 诱饵服务器，四周内捕获 426,832 次请求，源自 11,312 个 IP。多数为探测行为（76.5%），7.5% 尝试窃取敏感文件（如 .env、云凭据），另有读取系统文件、替换模型等高危攻击，首波活跃攻击在上线 5 小时内出现。",
+  "keyPoints": [
+    "首次大规模实测暴露 LLM 服务暴露面被自动化扫描的严重程度",
+    "未鉴权 LLM 接口成为新型攻击入口，远超传统 Web 蜜罐捕获频率",
+    "攻击者普遍使用标准化探测序列（/models、/health、/.env 等）",
+    "存在针对模型层的定向攻击：尝试加载恶意模型或覆盖底层权重",
+    "攻击流量高度集中，前 0.1% IP 贡献超 40% 请求量"
+  ],
+  "method": {
+    "problem": "评估真实网络环境中未防护 LLM 服务面临的主动攻击规模与模式",
+    "approach": "部署多协议兼容的 LLM 蜜罐网络，模拟主流开源推理框架的默认未鉴权配置，被动记录全部入站请求",
+    "design": [
+      "复现 LiteLLM/vLLM/Ollama 的 OpenAI 兼容 API 行为与响应格式",
+      "启用全路径日志（含 headers、body、IP、TLS 指纹、User-Agent）",
+      "设置无响应延迟、无速率限制以最大化捕获真实性",
+      "动态伪造模型列表与健康检查响应，避免暴露蜜罐特征",
+      "隔离存储原始请求 payload，支持离线归因分析"
+    ],
+    "setup": "运行周期 4 周；3 类诱饵服务各部署于独立云节点；IP 地址通过 BGP 宣告接入公共路由表；无任何主动引流措施"
+  },
+  "conclusion": {
+    "findings": "LLM 服务已成为自动化攻击者的高价值目标，其攻击密度与多样性远超预期；探测行为具有强工具化、脚本化特征；敏感信息窃取与模型层篡改已进入实战阶段",
+    "impact": "推动行业重新评估 LLM 部署安全基线，加速 API 网关鉴权、请求审计、模型签名验证等机制落地",
+    "limitations": "蜜罐无法捕获零日利用或定向 APT 攻击；未覆盖私有协议（如 GGUF 直连）场景；地理与行业分布偏差未校准"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "LLM-Honeypot",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "LLM暴露面风险",
+        "note": "未鉴权LLM接口是否正被大规模自动化扫描和利用？",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "多框架蜜罐",
+        "note": "部署LiteLLM/vLLM/Ollama三类仿真实例，全量记录请求",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "实测攻击图谱",
+        "note": "首次量化披露探测占比、凭据爬取率、模型层攻击手法",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "426K次请求",
+        "note": "4周捕获426,832请求，76.5%为探测，7.5%搜密钥",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "安全基线升级",
+        "note": "推动LLM服务默认启用鉴权、审计日志、模型完整性校验",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

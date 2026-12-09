@@ -1,0 +1,72 @@
+{
+  "abstract": "TasteVal 论文提出‘研究品味（research taste）’新评测维度，聚焦AI智能体设计ML实验的能力，并与编码能力解耦；采用节省的计算量作为核心指标，发现Opus 5.5模型在该任务上效率达人类专家2.30倍，且该能力约每3个月翻倍。",
+  "keyPoints": [
+    "首次将AI的ML实验设计能力（research taste）独立于编码能力进行量化评测",
+    "提出以‘节省计算量’为基准的品味得分（Taste Score），替代传统准确率或耗时指标",
+    "Opus 5.5在实验设计效率上超越人类专家2.30倍",
+    "AI的研究品味能力呈现指数增长趋势，周期约为3个月翻倍",
+    "由P-Zero Research团队发布，强调对AI科研自主性的评估范式革新"
+  ],
+  "method": {
+    "problem": "如何客观、可比地评估AI智能体在ML实验设计中的研究判断力（即‘品味’）",
+    "approach": "构建脱离实现细节的纯设计层评测框架，将实验方案生成与代码执行分离",
+    "design": [
+      "定义‘实验设计空间’为超参组合、数据划分、评估协议等抽象决策集合",
+      "引入人类专家基线，通过双盲评审与计算资源消耗对比校准品味得分",
+      "使用标准化实验模板约束变量范围，确保跨模型结果可复现",
+      "以等效GPU小时节省量作为核心量化指标"
+    ],
+    "setup": "详见原文"
+  },
+  "conclusion": {
+    "findings": "AI模型已具备超越人类专家的ML实验设计效率，且该能力呈快速指数演进",
+    "impact": "推动AI for Science评估体系从‘能实现’转向‘会判断’，为自主科研智能体提供新基准",
+    "limitations": "实验设计空间覆盖有限，未涵盖长期科学假设生成与跨领域迁移能力"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "TasteVal",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "评估研究品味",
+        "note": "分离实验设计能力与编码能力，解决现有评测混淆问题",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "计算节省量化",
+        "note": "以等效GPU小时节省为 Taste Score 核心，双盲对比人类基线",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "新评测范式",
+        "note": "首个聚焦ML实验设计判断力的解耦式评估框架",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "Opus 5.5超人",
+        "note": "实验设计效率达人类专家2.30倍，能力约每3个月翻倍",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "AI科研自主化",
+        "note": "为自驱动AI科学家提供关键能力标尺和演进追踪方法",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

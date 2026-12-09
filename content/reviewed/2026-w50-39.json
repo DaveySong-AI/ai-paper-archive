@@ -1,0 +1,72 @@
+{
+  "abstract": "MIT 等机构提出一种密码学增强框架，将任意多智能体协议转化为安全版本：通过非AI的可验证connector中转消息，结合ZK-SNARK确保每条响应唯一有效，防止隐写与串通；同时利用全同态加密（FHE）使服务提供商在不可见用户prompt下执行模型推理。",
+  "keyPoints": [
+    "引入轻量级、非AI的可验证connector作为所有agent间通信的可信中继",
+    "采用ZK-SNARK生成响应有效性证书，约束每个prompt+seed仅对应一个合法输出",
+    "使用全同态加密实现prompt端到端保密，服务商仅处理密文并返回密文响应",
+    "方案兼容任意现有多智能体协议，无需修改agent内部逻辑",
+    "从密码学层面阻断隐写信道与agent间恶意协同"
+  ],
+  "method": {
+    "problem": "多智能体系统中用户隐私泄露、响应被篡改、agent间隐写串通等安全风险",
+    "approach": "以密码学原语构建可信通信层，在不改变agent行为前提下实现端到端安全",
+    "design": [
+      "connector作为无状态、可形式化验证的中间件，强制所有消息经其路由",
+      "ZK-SNARK电路验证响应是否由注册模型+指定seed+密文prompt唯一生成",
+      "FHE封装用户prompt与agent间交互消息，服务商仅执行密文计算",
+      "引入随机种子绑定机制，防止重放与响应替换攻击"
+    ],
+    "setup": "详见原文"
+  },
+  "conclusion": {
+    "findings": "证明任意多智能体协议均可通过该密码学中间件升级为强安全版本，兼顾功能性与隐私性",
+    "impact": "为AI代理协作提供首个实用化隐私保护范式，推动可信AI系统架构演进",
+    "limitations": "FHE计算开销较大，ZK-SNARK证明生成延迟需权衡，实际部署依赖硬件加速"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "MIT-SecureMA",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "多智能体安全风险",
+        "note": "隐私泄露、隐写串通、响应伪造等问题阻碍可信部署",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "密码学中间件",
+        "note": "connector+FHE+ZK-SNARK三层构造，不侵入agent内部",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "协议无关安全升级",
+        "note": "首次实现任意多智能体协议的安全即插即用改造",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "端到端响应可控",
+        "note": "每条输出可验证唯一性，prompt全程密文，杜绝侧信道",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "可信AI新范式",
+        "note": "为AI代理经济、联邦协作等场景提供底层安全基座",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

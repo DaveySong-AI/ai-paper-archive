@@ -1,0 +1,72 @@
+{
+  "abstract": "IBM 研究在 NeurIPS 2026 提出动态短卷积（Dynamic Short Convolutions），作为 Transformer 的新基础原语：按 token 隐藏状态逐位置生成轻量卷积滤波器，仅增约 3% 非嵌入参数；在 150M–2B 参数模型上实现 1.33x–1.60x 计算加速，训练 FLOPs 降低 25%–37% 且损失不变。",
+  "keyPoints": [
+    "提出动态短卷积——一种 token-wise 可变、低开销的局部建模原语",
+    "滤波器由隐藏状态实时生成，无需额外输入依赖或长程注意力",
+    "参数增量仅约 3%（非嵌入部分），兼容标准 Transformer 架构",
+    "在多尺度模型（150M 至 2B）上显著提升训练效率与计算密度",
+    "不牺牲建模能力，在相同损失下大幅减少训练 FLOPs"
+  ],
+  "method": {
+    "problem": "Transformer 中长程注意力带来的高计算与内存开销，以及局部建模能力弱于卷积的固有缺陷",
+    "approach": "用轻量、动态生成的短卷积替代部分自注意力层，引入局部归纳偏置并保持序列长度无关复杂度",
+    "design": [
+      "基于当前 token 隐藏状态预测短（如 3–5）核卷积权重",
+      "共享参数化投影网络生成滤波器，避免显式存储每位置滤波器",
+      "与残差连接和 LayerNorm 无缝集成，支持端到端训练",
+      "支持混合架构：可替换部分注意力层或与之并行融合"
+    ],
+    "setup": "在 150M 至 2B 参数语言模型上验证；训练 FLOPs 与最终验证损失为关键指标；基线为标准 Transformer"
+  },
+  "conclusion": {
+    "findings": "动态短卷积在保持建模性能前提下，显著提升训练效率与参数利用效率",
+    "impact": "为高效 Transformer 设计提供新原语，推动低开销大模型训练与边缘部署",
+    "limitations": "未报告推理延迟、硬件适配性及跨模态泛化表现，详见原文"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "DSC",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "注意力开销高",
+        "note": "标准 Transformer 自注意力计算与内存随序列长度平方增长，局部建模能力弱",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "动态短卷积",
+        "note": "token-wise 生成短核滤波器，参数共享+轻量投影，替代/增强注意力层",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "新基础原语",
+        "note": "首个将动态滤波与短卷积结合、直接嵌入 Transformer 块的可学习局部操作",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "FLOPs 降 25–…",
+        "note": "在 150M–2B 模型上达到相同损失所需训练计算显著减少，加速比 1.33x–1.60x",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "高效架构范式",
+        "note": "为大模型轻量化、训练成本压缩及卷积-注意力协同设计提供新路径",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

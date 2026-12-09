@@ -1,0 +1,72 @@
+{
+  "abstract": "Base Labs 在 NeurIPS 2026 发布三篇论文，涵盖 KV cache 压缩、视觉适配器与持续学习。其中首篇提出 Fast Diamond 架构——基于 Perceiver 的单层单头注意力写入器，在 Qwen3-4B 上实现每文档 0.05 秒推理，MCQ 准确率达 92.5%，显著优于 Cartridges（80.6%），接近全上下文性能（98.3%）。",
+  "keyPoints": [
+    "提出 Fast Diamond：精简 Perceiver 为单层单头注意力写入器，大幅降低 KV cache 写入开销",
+    "在 Qwen3-4B 上验证高效性：单文档处理仅需 0.05 秒，兼顾速度与精度",
+    "MCQ 准确率 92.5%，较 Cartridges 提升超 11 个百分点，逼近全上下文上限",
+    "聚焦 KV cache 压缩这一大模型推理瓶颈问题，强调低延迟与高保真权衡",
+    "成果属 Base Labs 系统级优化方向，面向实际部署场景的轻量化增强"
+  ],
+  "method": {
+    "problem": "大模型推理中 KV cache 写入与管理开销大、延迟高，制约长上下文实时应用",
+    "approach": "将 Perceiver 架构两模块压缩为单层单头注意力写入器，实现高效 KV 编码与缓存压缩",
+    "design": [
+      "移除冗余感知模块，保留核心注意力写入通路",
+      "采用单头设计降低计算复杂度与内存带宽需求",
+      "引入轻量位置编码适配 Qwen3-4B 的上下文结构",
+      "端到端联合微调写入器与主干模型"
+    ],
+    "setup": "实验基于 Qwen3-4B，在 MCQ 评测集上对比全上下文、Cartridges 及 Fast Diamond；硬件配置与训练细节详见原文"
+  },
+  "conclusion": {
+    "findings": "Fast Diamond 在保持高准确率（92.5%）的同时，将 KV 写入延迟压至 0.05 秒/文档，验证了极简注意力写入器的有效性",
+    "impact": "为大模型 KV cache 压缩提供新范式，推动低延迟长上下文推理系统落地",
+    "limitations": "当前仅在 Qwen3-4B 和 MCQ 任务验证，跨模型、跨模态泛化性待检验"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Fast Diamond",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "KV cache 高开销",
+        "note": "大模型推理中 KV 写入与存储导致延迟上升、显存压力增大",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "单层单头写入器",
+        "note": "精简 Perceiver 架构，保留注意力写入核心，去除冗余模块",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "Fast Diamon…",
+        "note": "首个面向 Qwen3-4B 优化的极简 KV 写入器，兼顾速度与精度",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "0.05秒+92.5%",
+        "note": "单文档处理耗时 0.05 秒，MCQ 准确率 92.5%，显著优于基线",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "轻量推理新路径",
+        "note": "为边缘部署、实时交互等场景提供可扩展的 KV 压缩方案",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

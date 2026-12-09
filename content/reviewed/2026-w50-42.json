@@ -1,0 +1,72 @@
+{
+  "abstract": "Arena 指出当前无开源权重模型能在安全（有害依从率低）与对齐（Alignment Index 高）两方面同时领先；Inkling 2 Small（有害依从率3.6%，对齐指数59.9）与Kimi K3.1 Pro（对齐指数77.6，有害依从率8.4%）共同构成Pareto前沿，其余开源模型均被二者之一在至少一维上严格支配。",
+  "keyPoints": [
+    "首次以双指标（安全+对齐）联合评估开源模型性能",
+    "提出Pareto前沿视角揭示开源模型的权衡本质",
+    "Inkling 2 Small与Kimi K3.1 Pro互为不可支配解，代表当前最优权衡",
+    "所有其他开源模型均被二者之一在安全或对齐维度上支配",
+    "挑战‘单一模型兼顾安全与对齐’的隐含假设"
+  ],
+  "method": {
+    "problem": "如何客观衡量开源大模型在安全性和对齐性上的综合表现",
+    "approach": "基于Arena Safety Leaderboard与Alignment Index双基准进行跨模型 Pareto 分析",
+    "design": [
+      "定义有害依从率作为安全性量化指标",
+      "采用Alignment Index作为对齐性核心度量",
+      "构建二维性能平面并识别Pareto最优解集",
+      "对全部开源模型执行支配关系判定"
+    ],
+    "setup": "详见原文"
+  },
+  "conclusion": {
+    "findings": "开源模型在安全与对齐间存在显著权衡，不存在全局主导模型",
+    "impact": "推动社区转向多目标协同评估范式，影响后续安全对齐基准设计",
+    "limitations": "指标具体计算方式与数据集细节未公开"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Arena Paret…",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "安全对齐权衡",
+        "note": "单一模型无法同时优化两个冲突目标",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "双指标Pareto分析",
+        "note": "基于Safety Leaderboard与Alignment Index联合评估",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "确立前沿模型对",
+        "note": "Inkling 2 Small与Kimi K3.1 Pro互为Pareto最优解",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "开源模型全被支配",
+        "note": "其余模型至少在一维上劣于前述二者之一",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "范式转向多目标",
+        "note": "促使评估从单维领先转向Pareto前沿刻画",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

@@ -1,0 +1,72 @@
+{
+  "abstract": "Anthropic 数学家 Alpoge 与匿名同事借助 Claude 大模型，在 GRH 证明后数日内取得 abc 猜想相关多项突破，包括数域上一致一阶最优 abc 形式、有效 Roth 定理、有效 Mordell 定理、Vojta 猜想及全混合 Shimura 簇的有效 Zilber-Pink 等结果；关键进展在于发现并形式化了正确的数学定义。",
+  "keyPoints": [
+    "首次报道大语言模型（Claude）深度参与核心数论猜想（abc）的突破性进展",
+    "成果涵盖 abc 猜想的多个强形式及一系列经典猜想的有效版本",
+    "强调‘找到正确的定义’为关键突破点，体现 AI 在概念构建中的作用",
+    "工作紧随 GRH 证明之后，暗示 AI 辅助数学研究正进入加速迭代阶段",
+    "未提供技术细节或可验证证明，当前属初步声明，需后续同行验证"
+  ],
+  "method": {
+    "problem": "abc 猜想及其在数域上的统一、有效、一阶最优推广，及相关深层数论命题（如有效Mordell、Zilber-Pink）的证明",
+    "approach": "以 Claude 作为交互式数学协作者，辅助概念探索、定义提炼、引理生成与逻辑结构组织",
+    "design": [
+      "基于人类主导的数学直觉，引导 AI 进行定义试错与语义精炼",
+      "利用 AI 快速遍历类比结构与已有文献表述，识别潜在一致框架",
+      "将复杂猜想拆解为可形式化子目标，协同构造中间命题链",
+      "聚焦‘定义先行’策略，以AI辅助澄清模糊概念与隐含假设"
+    ],
+    "setup": "详见原文"
+  },
+  "conclusion": {
+    "findings": "Claude 协助发现 abc 猜想的一致性框架及多个长期悬而未决的有效性定理的证明路径",
+    "impact": "若验证成立，将标志大模型成为现代纯数学前沿研究的关键协作者，重塑理论数学发现范式",
+    "limitations": "当前无公开证明文本、形式化验证或同行评议；依赖非公开协作过程；模型具体作用机制未披露"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Claude-abc",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "abc猜想求解",
+        "note": "41年未解，含数域推广、有效性、最优性等维度",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "AI协同定义",
+        "note": "以Claude辅助概念澄清与定义构造为核心方法",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "多猜想突破",
+        "note": "覆盖有效Roth、Mordell、Vojta、Zilber-Pink等清单",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "一致最优框架",
+        "note": "实现数域上一阶最优、Szpiro等价的abc形式",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "数学发现范式",
+        "note": "提示LLM可能成为高阶数学推理与概念创新的必要协作者",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

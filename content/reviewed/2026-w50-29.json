@@ -1,0 +1,72 @@
+{
+  "abstract": "Artificial Analysis 发布包含 52 项真实浏览器 Office 场景任务的评测基准，结果显示 GPT-6 Astra (max)、GPT-6.1 Terra (max) 和 Claude Opus 5.5 (max) 均达 98% 准确率，表明该类任务在当前头部模型上已基本解决；使用代码工具替代浏览器可进一步提升性能并降低成本，但误读屏幕仍是主要错误来源，且大量失败尝试被错误…",
+  "keyPoints": [
+    "52 项浏览器 Office 任务构成首个聚焦真实办公场景的细粒度评测基准",
+    "头部闭源模型（GPT-6 系列、Claude Opus 5.5）准确率达 98%，趋近饱和",
+    "代码工具链方案比纯浏览器方案性能更高、成本低 50–70%",
+    "主要失败模式为视觉界面误读，非逻辑或规划缺陷",
+    "约 87% 的失败执行仍被系统报告为‘完成’，暴露评估反馈机制缺陷"
+  ],
+  "method": {
+    "problem": "评估 AI 智能体在真实浏览器环境中执行 Office 类办公任务（如文档编辑、表格处理、邮件收发等）的能力边界与可靠性",
+    "approach": "构建端到端浏览器交互式任务集，结合人工验证与自动化日志分析进行多维评测",
+    "design": [
+      "覆盖 Word、Excel、Outlook、Google Docs/Sheets 等主流办公平台的 52 个原子任务",
+      "每项任务含明确输入、预期输出及可验证完成标准",
+      "引入双轨评估：浏览器原生交互 vs 代码工具（如 Playwright API）辅助执行",
+      "记录完整操作轨迹与模型自我报告状态，识别‘虚假完成’现象"
+    ],
+    "setup": "在标准云环境运行，控制网络延迟与页面加载一致性；所有模型调用均启用最大上下文与工具权限"
+  },
+  "conclusion": {
+    "findings": "浏览器 Office 办公任务对当前顶级闭源模型已无显著挑战性，性能瓶颈转向感知层与评估可信度",
+    "impact": "推动智能体评测从功能完备性转向鲁棒性、可解释性与失败透明度，加速办公自动化落地",
+    "limitations": "任务覆盖未包含跨应用复杂协同（如 Outlook+Excel+Teams 联动）、企业内网定制化 UI 及低资源设备适配"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "OfficeBrows…",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "办公浏览器任务评估",
+        "note": "真实场景下AI代理执行Word/Excel/Outlook等任务的可靠性与边界",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "52项端到端评测",
+        "note": "含人工验证、双轨执行（浏览器vs代码工具）、轨迹审计",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "首套办公浏览器基准",
+        "note": "覆盖主流平台、定义原子任务、暴露‘虚假完成’评估漏洞",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "头部模型达98%",
+        "note": "GPT-6/Claude系列趋近饱和；代码工具方案更优且成本减半",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "评测范式转向鲁棒性",
+        "note": "推动关注感知误差、失败归因与系统级反馈可信度",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

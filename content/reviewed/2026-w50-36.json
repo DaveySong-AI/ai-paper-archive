@@ -1,0 +1,72 @@
+{
+  "abstract": "Princeton 与 UC Berkeley 提出 WiREBench 基准，评估 AI 智能体在无源码、仅二进制+网络流量条件下逆向分析应用自研加密的能力。实验覆盖 56 个主流 App，AI 成功推断加密逻辑、解密历史通信并重建算法，共确认 63 个真实加密缺陷。",
+  "keyPoints": [
+    "首创面向加密逆向的 AI 智能体评测基准 WiREBench",
+    "仅依赖应用二进制与抓包流量，不提供源码或文档",
+    "AI 可调用 Frida 等真实动态插桩工具进行交互式分析",
+    "在 56 个应用中系统性发现 63 个已验证的加密设计/实现漏洞",
+    "揭示当前商用 App 自研加密普遍存在可被 AI 自动化攻破的风险"
+  ],
+  "method": {
+    "problem": "评估 AI 智能体在黑盒条件下对移动应用自研加密协议的逆向分析能力",
+    "approach": "构建端到端自动化逆向任务：从静态/动态分析→加密行为建模→算法重建→漏洞验证",
+    "design": [
+      "定义三阶段任务：描述加密机制、解密历史流量、重建可执行密码算法",
+      "集成真实工具链（Frida、objdump、Wireshark）供智能体调用",
+      "设计多粒度评估指标：语义正确性、解密成功率、算法可复现性",
+      "构建含 56 个真实 App 的多样化加密样本集（含混淆、定制 AES/RC4 变种等）"
+    ],
+    "setup": "详见原文"
+  },
+  "conclusion": {
+    "findings": "AI 智能体可在无先验知识下完成端到端加密逆向，63 个漏洞经人工复现确认",
+    "impact": "推动 AI 安全评测范式升级，警示工业界避免‘安全通过隐蔽’的加密实践",
+    "limitations": "未覆盖 iOS 全平台场景；对强混淆+反调试加固的应用成功率下降"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "WiREBench",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "黑盒加密逆向",
+        "note": "仅给二进制+流量，要求AI自主推断加密逻辑",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "三阶段任务链",
+        "note": "描述→解密→重建，支持Frida等真实工具调用",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "首个加密逆向基准",
+        "note": "含56个App样本、标准化评估协议与漏洞验证流程",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "63个真实漏洞",
+        "note": "覆盖通信加密、密钥派生、随机数生成等多类缺陷",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "重构安全开发观",
+        "note": "证明‘自研即安全’不可靠，需转向密码学最佳实践",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

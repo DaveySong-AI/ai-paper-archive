@@ -1,0 +1,72 @@
+{
+  "abstract": "ETH Zurich 提出 marimo-lens 工具，为 marimo notebook 中每个输出建立可追溯的因果链，将其关联至生成该输出的代码单元及前置请求历史，使编码 Agent 能理解上下文而非仅依赖当前状态，从而将 Agent 间相互撤销改动的比例从 96% 显著降至 15%。",
+  "keyPoints": [
+    "编码 Agent 在协作中高频撤销队友改动（原达 96%），主因缺乏对输出生成历史的理解",
+    "marimo-lens 构建输出到代码单元与请求历史的显式可追溯链接",
+    "通过暴露计算溯源与决策上下文，提升 Agent 对已有工作的感知与尊重",
+    "无需修改底层模型或训练流程，以轻量工具层方式介入现有 notebook 环境",
+    "在 marimo notebook 场景中验证了历史感知对多 Agent 协作稳定性的关键作用"
+  ],
+  "method": {
+    "problem": "编码 Agent 在共享 notebook 环境中因缺乏对他人输出生成背景的理解而频繁覆盖/撤销彼此改动",
+    "approach": "在 notebook 运行时构建并维护输出的因果溯源图，向 Agent 暴露可查询的历史上下文",
+    "design": [
+      "为每个输出对象注入元数据，记录其直接依赖的代码单元 ID",
+      "链式记录触发该输出的用户请求或 Agent 动作序列",
+      "提供标准化 API 供 Agent 查询任意输出的历史上下文",
+      "与 marimo 内核深度集成，保证溯源信息在重运行、编辑等操作中一致性"
+    ],
+    "setup": "基于 marimo notebook 平台，在多 Agent 协作编辑任务中进行实证评估；对比基线为无历史感知的默认 Agent 行为"
+  },
+  "conclusion": {
+    "findings": "提供输出历史上下文可大幅降低 Agent 间的无效撤销行为（96% → 15%），证明溯源感知是协作鲁棒性的关键因素",
+    "impact": "为多 Agent 编程环境设计提供了新范式——强调可解释性与可追溯性优先于纯状态同步",
+    "limitations": "当前限于 marimo 环境，未验证跨 notebook 或异构 IDE 的泛化性；历史粒度与压缩策略有待优化"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "marimo-lens",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "Agent 高频互相撤销",
+        "note": "协作中 96% 输出被后续 Agent 覆盖，主因缺乏上下文理解",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "输出溯源链接",
+        "note": "为每个输出绑定生成它的代码单元 ID 与前置请求历史链",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "轻量历史感知接口",
+        "note": "提供标准化 API，使 Agent 可按需查询任意输出的完整生成上下文",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "撤销率降至 15%",
+        "note": "在 marimo 多 Agent 协作任务中实现撤销行为显著抑制",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "推动可追溯编程",
+        "note": "启示未来多 Agent IDE 应将计算溯源作为基础能力而非可选扩展",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}
