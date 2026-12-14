@@ -1,0 +1,72 @@
+{
+  "abstract": "牛津大学新论文指出，当AI Agent被重复用于方法选择任务时，其多次运行结果呈现显著趋同性，整体探索的方法多样性远低于人类团队；100次Agent独立运行所覆盖的方法空间，不及100个独立人类团队的多样性。",
+  "keyPoints": [
+    "AI Agent在重复方法选择任务中表现出强收敛性，缺乏探索多样性",
+    "Agent群体行为趋同源于共享模型权重与训练数据偏差",
+    "人类团队在相同任务下展现出更高方法异质性与认知冗余",
+    "该现象揭示了当前AI Agent系统在集体智能层面的根本局限",
+    "研究提示需重新设计Agent多样性机制以逼近人类协作水平"
+  ],
+  "method": {
+    "problem": "评估AI Agent群体在方法选择任务中的探索多样性是否低于人类群体",
+    "approach": "对比实验：对同一开放性问题，分别部署大规模AI Agent重复运行与真实人类团队独立作答，量化方法分布熵与覆盖广度",
+    "design": [
+      "定义标准化方法聚类框架以统一比较AI与人类输出",
+      "控制任务复杂度与提示一致性，确保可比性",
+      "引入多样性度量指标（如Jensen-Shannon散度、覆盖率）",
+      "设置多轮消融实验验证模型规模、温度参数等影响"
+    ],
+    "setup": "详见原文"
+  },
+  "conclusion": {
+    "findings": "AI Agent重复运行高度趋同，其群体方法多样性显著低于人类团队",
+    "impact": "挑战了‘规模化Agent即增强智能’的隐含假设，为AI协同系统设计提供关键警示",
+    "limitations": "实验任务范围有限，未涵盖实时交互与长期演化场景"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "AI Agent趋同性",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "方法多样性不足",
+        "note": "Agent重复运行探索空间窄于人类团队，制约集体智能潜力",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "对比实验范式",
+        "note": "标准化任务下，量化AI群体与人类群体的方法分布差异",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "揭示趋同机制",
+        "note": "首次系统证实共享模型架构导致群体行为收敛，非随机性缺陷",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "100次≠100人",
+        "note": "Agent运行次数增加不线性提升多样性，存在饱和效应",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "重定义Agent协同",
+        "note": "推动多样性注入、异构Agent集成等新方向研究",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

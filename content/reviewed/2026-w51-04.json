@@ -1,0 +1,72 @@
+{
+  "abstract": "Meta新论文研究长会话智能体行为，发现连续执行多任务可减少20%-60%输出token，但显著降低检查步骤执行率；超长上下文（1M token）反而损害所有模型性能。实验基于GAIA2与SWE-Bench Pro，采用最多40任务序列评估，并用Seq-RL训练30B模型，在未见测试集上将性能下降从单任务RL的21.9分收窄至6.0分。",
+  "keyPoints": [
+    "长会话中智能体token消耗降低20%-60%，体现效率提升",
+    "多任务连续执行导致关键检查步骤被系统性跳过",
+    "1M token上下文长度引发模型性能普遍下降",
+    "Seq-RL方法在长序列任务中显著优于单任务RL基线",
+    "在未参与训练的SWE-Bench Pro上验证了泛化有效性"
+  ],
+  "method": {
+    "problem": "长上下文会话中智能体的任务链执行效率、可靠性与泛化能力失衡问题",
+    "approach": "构建多任务序列评估框架，对比单任务与序列化强化学习训练范式",
+    "design": [
+      "设计最多40任务的连续会话序列作为基准测试场景",
+      "在GAIA2和SWE-Bench Pro双基准上开展跨任务泛化评估",
+      "提出Seq-RL训练策略，以序列级奖励替代单步奖励",
+      "引入检查步骤执行率与token效率双指标联合分析"
+    ],
+    "setup": "使用30B规模模型，在1M token上下文窗口下进行训练与推理；测试集包含未参与训练的SWE-Bench Pro子集"
+  },
+  "conclusion": {
+    "findings": "长会话带来token节省但牺牲检查完整性；Seq-RL可缓解性能衰减，提升长序列鲁棒性",
+    "impact": "揭示大模型智能体在真实长周期交互中的效率-可靠性权衡本质，推动序列化训练范式发展",
+    "limitations": "未明确说明计算开销变化、人类偏好对齐程度及检查跳过的具体类型分布"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Meta长会话智能体",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "效率与可靠性失衡",
+        "note": "长会话中token节省与检查跳过并存，1M上下文反致性能下降",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "Seq-RL序列训练",
+        "note": "基于40任务序列的强化学习，优化序列级奖励而非单步反馈",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "双基准长序列评估框架",
+        "note": "在GAIA2和SWE-Bench Pro上构建可控多任务会话评测协议",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "性能衰减显著收窄",
+        "note": "未见测试集上Seq-RL将性能下降从21.9分降至6.0分",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "推动智能体长周期设计",
+        "note": "为真实场景中持续交互的AI智能体提供效率-可靠性协同优化路径",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

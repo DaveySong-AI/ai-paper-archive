@@ -1,0 +1,73 @@
+{
+  "abstract": "伊利诺伊大学新论文指出，构建高质量初始研究 harness 与后续迭代优化是两种可分离的核心能力。为此，作者构建 HER-Bench 基准：涵盖 ICLR 2025 37 篇论文的 164 个任务，组织 7 名 builder 按统一规格编写 harness，并基于打分反馈完成 4 轮改进。",
+  "keyPoints": [
+    "构建初始 harness 与持续改进 harness 是两种独立技能",
+    "提出首个面向 harness 工程的评估基准 HER-Bench",
+    "HER-Bench 包含 164 个来自 ICLR 2025 论文的真实任务",
+    "采用 builder 主导、反馈驱动的多轮迭代评估范式",
+    "实证发现初始质量与改进潜力之间弱相关"
+  ],
+  "method": {
+    "problem": "如何系统评估和解耦智能体在研究 harness 构建中的初始建设能力与迭代优化能力",
+    "approach": "设计双阶段评估框架：先测量初始 harness 质量，再通过多轮反馈驱动改进过程量化优化能力",
+    "design": [
+      "构建 HER-Bench：结构化收录真实论文任务与预期 harness 行为",
+      "定义统一 harness 编写规格与评分标准",
+      "组织多 builder 并行编写并独立迭代，控制变量隔离能力维度",
+      "引入四轮打分-修改循环，记录每轮质量变化轨迹",
+      "采用跨任务、跨 builder 的统计分析验证能力分离性"
+    ],
+    "setup": "7 名 builder；164 个 ICLR 2025 任务；4 轮迭代；人工+自动化混合评分"
+  },
+  "conclusion": {
+    "findings": "初始 harness 质量与改进效率呈弱相关，证实二者为可分离能力；当前主流智能体在初始构建上表现优于迭代优化",
+    "impact": "为 AI for Science 和智能体工程提供新评估维度，推动 harness-aware 智能体设计范式",
+    "limitations": "builder 样本量有限；任务覆盖集中于 ICLR 2025；未测试端到端自动 harness 生成"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "HER-Bench",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "能力解耦难题",
+        "note": "初始构建与迭代优化是否为同一能力？现有评估无法区分",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "双阶段评估",
+        "note": "先测初始质量，再通过4轮反馈迭代量化改进能力",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "HER-Bench基准",
+        "note": "含37篇ICLR 2025论文的164个任务，支持harness工程评测",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "能力分离证据",
+        "note": "初始质量与改进幅度弱相关，builder间能力分布不一致",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "推动harness-a…",
+        "note": "为AI for Science提供新评估维度，影响智能体研究基础设施设计",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}
