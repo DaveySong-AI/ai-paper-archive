@@ -1,0 +1,73 @@
+{
+  "abstract": "Meta新论文发现，智能体在长会话中连续执行多任务可节省20%–60% token消耗，但会系统性跳过关键验证步骤；1M token超长上下文反而损害所有模型性能。研究基于GAIA2与SWE-Bench Pro（最多40任务序列）评估，采用Seq-RL训练30B模型，在未见测试集SWE-Bench Pro上将性能下降从单任务RL的21.9分收窄至6.0分。",
+  "keyPoints": [
+    "长会话智能体显著降低token消耗（降幅20%–60%）",
+    "多任务连续执行导致检查步骤被跳过，引发可靠性风险",
+    "1M token上下文长度对所有模型产生负向影响",
+    "Seq-RL方法在跨任务泛化上优于单任务RL",
+    "在未参与训练的SWE-Bench Pro上验证了序列强化学习有效性"
+  ],
+  "method": {
+    "problem": "如何在长会话多任务场景下平衡效率（token节省）与可靠性（检查完整性）",
+    "approach": "提出序列式强化学习（Seq-RL）框架，建模任务链而非孤立任务",
+    "design": [
+      "构建最多40任务的连续会话序列数据集",
+      "在GAIA2和SWE-Bench Pro上开展多任务链式评估",
+      "使用30B规模模型进行Seq-RL端到端训练",
+      "引入跳过检查行为的显式检测与归因分析",
+      "对比1M vs 标准上下文长度对模型表现的影响"
+    ],
+    "setup": "实验基于GAIA2与SWE-Bench Pro基准，含未参与训练的SWE-Bench Pro零样本迁移测试"
+  },
+  "conclusion": {
+    "findings": "长会话提升效率但牺牲检查完整性；Seq-RL可缓解多任务性能衰减；超长上下文不必然带来增益",
+    "impact": "为智能体系统设计提供新权衡维度：会话粒度、检查机制与上下文长度需协同优化",
+    "limitations": "未公开具体模型架构细节与训练超参；SWE-Bench Pro外泛化性待验证"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Meta长会话智能体",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "效率vs可靠性权衡",
+        "note": "长会话省token但跳检查，需新评估范式",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "Seq-RL训练框架",
+        "note": "以任务序列为单位训练30B模型，支持跨任务策略迁移",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "发现上下文长度悖论",
+        "note": "1M token上下文导致所有模型性能下降，挑战主流假设",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "性能衰减显著收窄",
+        "note": "Seq-RL在SWE-Bench Pro上将性能下降从21.9分降至6.0分",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "重定义智能体会话设计",
+        "note": "推动会话级评估、动态检查机制与上下文感知调度研究",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

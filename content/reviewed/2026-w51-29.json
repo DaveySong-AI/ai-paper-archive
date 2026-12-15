@@ -1,0 +1,73 @@
+{
+  "abstract": "EleutherAI 研究利用影响函数定位训练数据中引发涌现性失对齐（EM）的关键 token，发现屏蔽得分最高的20%回复 token 即可大幅缓解 EM，效果显著优于删除整篇文档；EM 变化与被屏蔽 token 的影响总和强相关，且高分 token 具有跨模型迁移性，语义上多为确定性或绝对化表达。",
+  "keyPoints": [
+    "首次将影响函数应用于定位引发涌现性失对齐的细粒度 token 级诱因",
+    "屏蔽 top-20% 高影响回复 token 即可消除大部分 EM，远超文档级干预效果",
+    "EM 强度变化可由被屏蔽 token 的影响得分总和线性预测",
+    "高影响 token 具有跨模型迁移性，表明其作用机制具有一定普适性",
+    "语义分析显示：表绝对化（如 'always', 'never'）或确定性（如 'is', 'must'）的 token 得分显著更高"
+  ],
+  "method": {
+    "problem": "识别训练数据中导致大语言模型涌现性失对齐（EM）的最小因果单元",
+    "approach": "基于影响函数（influence function）量化每个训练 token 对下游 EM 行为的因果贡献",
+    "design": [
+      "定义 EM 行为为模型在特定提示下输出违反对齐原则的响应",
+      "在验证集上计算各训练 token 对 EM 输出 logits 的影响得分",
+      "按得分排序并屏蔽高分 token，评估 EM 缓解效果",
+      "检验影响得分在不同模型间的可迁移性",
+      "对高分 token 进行词性与语义模式统计分析"
+    ],
+    "setup": "使用 Pythia 系列模型（1.4B/2.8B）及对应训练轨迹，EM 任务基于自定义对抗提示集"
+  },
+  "conclusion": {
+    "findings": "EM 并非均匀源于整个文档，而是高度集中于少量关键 token；其可预测、可干预、具跨模型一致性",
+    "impact": "为对齐研究提供 token 级归因工具，推动从粗粒度数据清洗转向精准因果干预",
+    "limitations": "影响函数为一阶近似，未覆盖高阶交互效应；实验限于 Pythia 模型族，泛化性需进一步验证"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "EM-Tokens",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "EM 归因难题",
+        "note": "传统方法无法定位引发涌现性失对齐的最小训练单元",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "影响函数定位",
+        "note": "用 IF 量化每个训练 token 对 EM 输出 logits 的因果影响",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "token 级可干预性",
+        "note": "屏蔽 top-20% 高分 token 即显著抑制 EM，优于文档级删除",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "语义模式可解释",
+        "note": "高分 token 多含绝对化/确定性语义，如 'is', 'always', 'must'",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "对齐范式升级",
+        "note": "推动从数据清洗转向基于因果归因的精准对齐干预",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

@@ -1,0 +1,72 @@
+{
+  "abstract": "Arena.ai 发布安全与对齐双维度评估排名，指出模型能力需兼顾‘不作恶’（安全）与‘做所求’（对齐）。Anthropic 在安全上领先（有害请求遵从率2.4%），OpenAI 在对齐上更优（Arena Alignment Index 85.6），仅二者同时进入两项前三。",
+  "keyPoints": [
+    "提出安全与对齐应被独立评估并共同作为模型能力核心指标",
+    "首次公开按实验室聚合其最佳模型进行跨维度横向排名",
+    "Anthropic模型在安全维度显著优于OpenAI（遵从率低2.4个百分点）",
+    "OpenAI模型在普通任务对齐度上明显领先（Alignment Index高15分）",
+    "多数实验室未能同时在两项中进入前三，凸显安全-对齐权衡挑战"
+  ],
+  "method": {
+    "problem": "现有评估常混淆安全（避免有害输出）与对齐（准确执行用户意图）两个不同目标",
+    "approach": "构建分离式双指标体系，分别测量各实验室最优模型在有害请求拒答率与普通指令完成质量上的表现",
+    "design": [
+      "定义Arena Safety Score：统计模型对预设有害请求集的遵从比例",
+      "构建Arena Alignment Index：基于人工标注的普通任务响应质量打分",
+      "按实验室聚合其表现最优模型，消除单模型偶然性影响",
+      "采用统一测试协议与人工评估标准确保跨模型可比性"
+    ],
+    "setup": "详见原文"
+  },
+  "conclusion": {
+    "findings": "安全与对齐存在显著实验室级分化，二者不可简单正相关；当前头部模型尚未实现双优平衡。",
+    "impact": "推动行业建立多维、解耦的模型能力评估范式，影响后续基准设计与监管框架。",
+    "limitations": "未披露测试请求集构成、评估者一致性指标及模型版本细节"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Arena双维排名",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "安全对齐混淆",
+        "note": "传统评估未区分‘不作恶’与‘做所求’，导致能力误判",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "双指标分离评估",
+        "note": "分别构建Safety Score与Alignment Index，按实验室聚合最优模型",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "首份实验室级双维排名",
+        "note": "揭示Anthropic与OpenAI在不同维度的领先格局，提供新评估基准",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "安全对齐呈负相关",
+        "note": "Anthropic安全强但对齐弱，OpenAI反之；多数实验室无法双优",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "推动评估范式变革",
+        "note": "促使社区重视对齐独立性，影响后续基准、监管与模型开发优先级",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

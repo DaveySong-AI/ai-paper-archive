@@ -1,0 +1,73 @@
+{
+  "abstract": "Ash-Droid 是一个轻量级端到端机器人控制框架，首次在仅 8 GB 内存的 Jetson Orin Nano Super 边缘设备上，直接部署仿真训练的策略，驱动真实 SO-101 机械臂完成取笔入杯、递零食等任务，全程离线、无遥操作、无云端依赖。",
+  "keyPoints": [
+    "实现仿真到真实（Sim-to-Real）策略在极低资源边缘设备（8 GB Jetson）上的端到端部署",
+    "无需微调或域随机化，直接迁移仿真训练的技能至真实机械臂",
+    "全栈轻量化设计：模型压缩、低精度推理与高效运动控制协同优化",
+    "任务执行完全本地化，不依赖网络、云端或人类干预",
+    "验证了高保真仿真在资源受限边缘机器人中的实用边界"
+  ],
+  "method": {
+    "problem": "如何在内存仅 8 GB 的嵌入式平台（Jetson Orin Nano Super）上，直接运行仿真训练的机器人控制策略并稳定驱动真实机械臂？",
+    "approach": "基于轻量神经控制器 + 仿真预训练 + 硬件感知部署的端到端闭环控制范式",
+    "design": [
+      "采用紧凑型状态-动作映射网络，参数量压缩至百千级",
+      "使用量化感知训练（QAT）支持 INT8 推理，降低内存与计算开销",
+      "集成低延迟运动层，将网络输出映射为实时关节扭矩指令",
+      "构建高保真 SO-101 仿真环境（含物理引擎与传感器噪声建模）",
+      "通过闭环反馈校正仿真-现实偏差，避免显式域自适应"
+    ],
+    "setup": "硬件：Jetson Orin Nano Super（8 GB RAM），SO-101 6-DOF 机械臂；任务：取笔入杯、递零食；评估指标：成功率、端到端延迟、内存峰值占用"
+  },
+  "conclusion": {
+    "findings": "Ash-Droid 在无微调、无云端、无遥操作条件下，成功将仿真策略部署于 8 GB 边缘设备并驱动真实机械臂完成多步操作任务。",
+    "impact": "为资源受限场景下的具身智能提供了可复现的 Sim-to-Real 轻量化落地路径，推动边缘机器人向低成本、高自主方向发展。",
+    "limitations": "任务泛化性限于仿真覆盖的动作空间；未测试动态障碍物或强扰动场景；机械臂型号适配需重新标定"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Ash-Droid",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "边缘Sim-to-Re…",
+        "note": "8GB设备上部署仿真策略并驱动真机，无云无遥控",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "轻量端到端控制",
+        "note": "QAT量化网络+硬件感知运动层+高保真仿真训练",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "全本地化部署",
+        "note": "首次在Jetson Orin Nano Super上实现真机闭环控制",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "两项任务成功",
+        "note": "取笔入杯与递零食均完成，全程离线，成功率详见原文",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "边缘具身智能",
+        "note": "降低机器人部署门槛，验证轻量Sim-to-Real实用边界",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

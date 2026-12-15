@@ -1,0 +1,94 @@
+{
+  "abstract": "Meta 提出 Leanified Hoare Logic，将经典 Hoare 逻辑以精简、可验证的方式嵌入 Lean 定理证明器，支持高可信度程序正确性验证；配套推出 Cert、Flight、Breeze 三种差异化应用方法，覆盖形式化验证、轻量级推理与自动化证明场景。",
+  "keyPoints": [
+    "首次在 Lean 中实现最小化、可验证的 Hoare 逻辑内核",
+    "提出三类应用范式：Cert（全形式化验证）、Flight（运行时感知推理）、Breeze（自动化证明辅助）",
+    "强调理论简洁性与工程实用性平衡，降低形式化验证门槛",
+    "所有组件均通过 Lean 自身完成元理论验证，保障逻辑一致性",
+    "为 AI 驱动的代码推理提供可信赖的形式化基础"
+  ],
+  "method": {
+    "problem": "如何在现代交互式定理证明器中稳健、轻量地嵌入经典程序逻辑，支撑 AI 辅助代码验证",
+    "approach": "基于 Lean 的依赖类型系统，对 Hoare 逻辑进行语义重构与最小公理化，实现端到端可验证嵌入",
+    "design": [
+      "定义精简的 Hoare 三元组语义，剥离非必要元理论假设",
+      "采用 shallow embedding 策略，复用 Lean 原生逻辑基础设施",
+      "设计统一验证接口，支持 Cert/Flight/Breeze 三类后端适配",
+      "引入运行时契约桥接机制，连接形式规范与执行行为"
+    ],
+    "setup": "基于 Lean 4 实现，所有证明均在 Lean 内完成，未依赖外部工具或可信计算基扩展"
+  },
+  "conclusion": {
+    "findings": "Leanified Hoare Logic 在保持理论严谨性的同时显著提升可用性，三类应用方法验证了其在不同抽象层级的有效性",
+    "impact": "为 AI 增强型软件工程提供首个可组合、可验证的程序逻辑嵌入范式，推动形式化方法走向主流开发流程",
+    "limitations": "当前主要面向顺序命令式程序，对并发、异步及硬件交互的支持尚不完善"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "LHL",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "逻辑嵌入难题",
+        "note": "传统 Hoare 逻辑难以在现代证明器中轻量、可信嵌入",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "Lean 浅层嵌入",
+        "note": "复用 Lean 原生逻辑，定义最小 Hoare 三元组语义",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "三大应用方法",
+        "note": "Cert（全验证）、Flight（运行时感知）、Breeze（自动化辅助）",
+        "children": [
+          {
+            "type": "contribution",
+            "label": "Cert",
+            "note": "端到端形式化验证框架",
+            "children": [],
+            "id": "n3-4-5"
+          },
+          {
+            "type": "contribution",
+            "label": "Flight",
+            "note": "融合执行轨迹的轻量推理",
+            "children": [],
+            "id": "n3-5-6"
+          },
+          {
+            "type": "contribution",
+            "label": "Breeze",
+            "note": "AI 友好型证明策略生成",
+            "children": [],
+            "id": "n3-6-7"
+          }
+        ],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "可验证内核",
+        "note": "全部元理论性质经 Lean 自身验证，无外部可信假设",
+        "children": [],
+        "id": "n7-8"
+      },
+      {
+        "type": "impact",
+        "label": "AI+形式化桥梁",
+        "note": "为大模型代码推理提供可信赖逻辑基础，详见原文",
+        "children": [],
+        "id": "n8-9"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

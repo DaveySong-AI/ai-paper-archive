@@ -1,0 +1,72 @@
+{
+  "abstract": "GitHub与微软AI for Good Lab联合分析表明，Copilot Fusion Max在Terminal-Bench 4.1基准上执行编码任务时，单次尝试能耗比Claude Code + Opus 5.5 Max低约41%，成本降低58%，凸显其在绿色AI与高效开发代理中的能效优势。",
+  "keyPoints": [
+    "首次公开量化Copilot Fusion在真实终端编码任务中的能耗优势",
+    "采用Terminal-Bench 4.1作为标准化评估基准",
+    "能耗降低41%与成本降低58%同步达成，体现软硬协同优化效果",
+    "强调AI编码代理的可持续性（Sustainability）成为新关键指标",
+    "结果基于实际API调用与云资源计量，非理论推算"
+  ],
+  "method": {
+    "problem": "量化并比较主流AI编码代理在真实终端交互任务中的能源消耗与经济成本",
+    "approach": "基于标准化基准测试（Terminal-Bench 4.1）开展端到端API级能耗与成本实测分析",
+    "design": [
+      "定义‘单次尝试’为完整解决一个终端任务的全链路请求（含重试）",
+      "将云服务计费粒度（如token、compute-second）映射为等效kWh能耗",
+      "统一测试环境：相同网络条件、任务集、超参配置与评估协议",
+      "对比对象限定为当时头部闭源编码模型系统（Claude Code + Opus 5.5 Max）"
+    ],
+    "setup": "Terminal-Bench 4.1基准，涵盖Shell命令生成、错误诊断、脚本调试等21类终端任务；测试由GitHub与微软AI for Good Lab联合执行"
+  },
+  "conclusion": {
+    "findings": "Copilot Fusion Max在同等任务完成率下显著降低单位任务能耗与成本，验证融合式架构（本地轻量推理+云端强模型协同）的能效优越性。",
+    "impact": "推动AI编程工具从纯性能导向转向‘性能-能耗-成本’三维评估范式，为绿色软件工程提供实证基准。",
+    "limitations": "未披露具体硬件配置与电力来源碳强度；基准覆盖终端场景，不直接外推至IDE内全栈编码任务"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Copilot Fus…",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "编码代理能耗量化",
+        "note": "缺乏统一基准衡量AI编程工具的实际能源开销",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "Terminal-Be…",
+        "note": "基于21类终端任务的API级能耗与成本映射分析",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "41%能耗降幅",
+        "note": "Copilot Fusion Max相较Claude+Opus的实测节能比例",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "成本同步下降58%",
+        "note": "反映计算效率提升与服务架构优化的双重收益",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "绿色AI评估范式",
+        "note": "推动开发者工具可持续性成为核心产品指标",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

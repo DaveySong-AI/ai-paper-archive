@@ -1,0 +1,72 @@
+{
+  "abstract": "本文分析表明，同一AI模型在不同推理努力级别下的Intelligence Index得分差异可达29分，显著超过不同先进模型（如Claude Fable 5.2与GLM-5.4）在最大努力下的23分差距，凸显推理努力对评估结果的主导影响。",
+  "keyPoints": [
+    "同一模型的Intelligence Index得分随推理努力变化而大幅波动",
+    "最高与最低努力级别下得分差达29分",
+    "该波动幅度超过两个前沿模型在满负荷推理下的性能差距（23分）",
+    "模型能力评估需明确标注推理努力级别，否则结果不可比",
+    "‘人工分析’（Artificial Analysis）强调可控推理过程对智能测量的关键性"
+  ],
+  "method": {
+    "problem": "模型智能评估结果受推理努力程度干扰，导致跨模型比较失真",
+    "approach": "在固定模型上系统调节推理努力维度（如思考步数、验证轮次、自我修正强度），测量Intelligence Index变化",
+    "design": [
+      "定义可量化的推理努力标尺（低/中/高/max）",
+      "对同一模型在各努力级别下重复执行标准化测试套件",
+      "采用Intelligence Index作为统一评分指标",
+      "对比同模型跨努力得分差与跨模型同努力得分差"
+    ],
+    "setup": "详见原文"
+  },
+  "conclusion": {
+    "findings": "推理努力是Intelligence Index得分的首要方差来源，其效应量超过模型架构差异",
+    "impact": "推动智能评估范式从‘静态模型打分’转向‘努力-能力联合建模’，影响基准设计与能力报告标准",
+    "limitations": "未公开努力维度的具体操作定义与测试集细节"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "AA分析",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "评估可比性缺失",
+        "note": "不同努力下得分不可通约，跨模型比较失效",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "努力梯度测试",
+        "note": "在同一模型上施加多级可控推理努力并测分",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "努力主导效应",
+        "note": "证实推理努力引起的得分差（29分）>模型间差（23分）",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "29分波动",
+        "note": "单模型Intelligence Index在努力维度上的最大跨度",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "评估范式革新",
+        "note": "要求未来智能测评必须耦合努力声明与能力报告",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

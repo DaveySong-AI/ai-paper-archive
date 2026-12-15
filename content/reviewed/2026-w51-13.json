@@ -1,0 +1,79 @@
+{
+  "abstract": "Google AI & Economy ATLAS 2.0 基于6000万次去标识化AI交互数据（覆盖151国），揭示三大核心发现：青年用户（18–34岁）采用率是中老年（45–64岁）的两倍；AI已渗透至占全球就业90%以上的职业；互联网接入能力而非用户意愿，构成AI普及的主要瓶颈。",
+  "keyPoints": [
+    "青年群体AI采用速度为中老年群体的两倍",
+    "AI应用已覆盖全球超90%就业岗位对应的职业领域",
+    "数字基础设施（尤其是互联网接入）是AI普及的关键制约因素",
+    "数据源自Gemini应用、Search AI Mode与Gemini API的去标识化真实交互",
+    "研究覆盖151个国家，体现全球尺度的实证洞察"
+  ],
+  "method": {
+    "problem": "理解AI技术在全球范围内的实际使用模式、人群差异与普及障碍",
+    "approach": "基于大规模真实世界AI交互日志开展描述性统计与跨人口/地理维度分析",
+    "design": [
+      "采集6000万次去标识化用户交互行为数据",
+      "按年龄、国家、职业类别等多维标签进行聚合分析",
+      "区分使用强度、任务类型与接入环境（如网络可用性）",
+      "将AI使用率与联合国及世界银行基础设施指标进行关联比对"
+    ],
+    "setup": "数据来自Gemini应用、Google Search AI Mode和Gemini API；时间范围为2025年Q3至2026年Q2；覆盖151个国家；所有用户身份均已去标识化"
+  },
+  "conclusion": {
+    "findings": "AI采用呈现显著年龄分层；职业渗透广度远超预期；基础设施鸿沟比需求鸿沟更突出",
+    "impact": "为政策制定者提供AI普惠性评估新基准，推动‘连接先行’的AI发展战略",
+    "limitations": "未涵盖非Google生态AI工具使用情况；职业分类依赖用户自述或上下文推断；因果关系需进一步验证"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "ATLAS 2.0",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "AI普及障碍",
+        "note": "识别影响全球AI采用的关键社会与技术约束因素",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "真实交互分析",
+        "note": "基于6000万次去标识化Gemini及Search AI交互日志",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "三大实证发现",
+        "note": "年龄差异、职业覆盖广度、接入瓶颈为最突出结论",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "青年采用率翻倍",
+        "note": "18–34岁用户使用强度是45–64岁人群的2倍，详见原文",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "result",
+        "label": "90%+职业覆盖",
+        "note": "AI已用于占全球就业超90%的职业场景，含教育、医疗、制造等",
+        "children": [],
+        "id": "n5-6"
+      },
+      {
+        "type": "impact",
+        "label": "政策新基准",
+        "note": "推动将网络基建作为AI普惠前提，影响数字发展战略优先级",
+        "children": [],
+        "id": "n6-7"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

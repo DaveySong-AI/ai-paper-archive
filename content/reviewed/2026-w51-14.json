@@ -1,0 +1,72 @@
+{
+  "abstract": "Perplexity 公布实测结果：采用 Gemini 4 Neon（强模型）主导、Deepseek V4.1-Flash（弱模型）协同执行子任务的混合 Agent 架构，在 158 项真实任务中达成 53.1% 准确率，单任务成本 $3.32，显著优于 OpenRouter Auto Router（41.4%）和 TypeSafe Jev Router（40.9%），表明人工配对策略可超越自动…",
+  "keyPoints": [
+    "强弱模型协同架构（Gemini 4 Neon + Deepseek V4.1-Flash）在 Agent 任务中表现最优",
+    "性能提升非源于模型能力叠加，而来自任务分解与角色分工的显式设计",
+    "自动路由方案（如 OpenRouter、Jev Router）在复杂 Agent 流程中存在决策偏差与开销冗余",
+    "成本效益比验证：强弱配对在精度与单任务成本间取得更优平衡",
+    "结果挑战‘全自动模型选择’范式，提示人工启发式路由仍有不可替代价值"
+  ],
+  "method": {
+    "problem": "如何在多步 Agent 任务中高效分配计算资源以兼顾性能与成本",
+    "approach": "放弃端到端自动路由，采用主控-协作者双模型配对范式，由强模型负责规划与监督，弱模型执行可并行化/低风险子任务",
+    "design": [
+      "主模型（Gemini 4 Neon）承担任务解析、步骤编排与结果校验",
+      "协作者模型（Deepseek V4.1-Flash）专用于文本生成、格式转换等确定性子任务",
+      "引入轻量级委派协议，避免跨模型状态同步开销",
+      "基于任务类型预设委派规则，不依赖实时 perplexity 动态评估"
+    ],
+    "setup": "158 项覆盖规划、工具调用、多跳推理的真实世界 Agent 任务；对比 OpenRouter Auto Router 与 TypeSafe Jev Router；指标为任务完成准确率与单任务美元成本"
+  },
+  "conclusion": {
+    "findings": "强弱模型显式配对在 Agent 任务中综合表现优于主流自动路由方案",
+    "impact": "推动 Agent 系统设计从‘黑盒路由’转向‘可解释角色分工’范式，影响模型部署与成本优化实践",
+    "limitations": "未公开委派规则细节与失败案例分析；未测试其他强弱模型组合；任务集覆盖范围有限"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Perplexity配…",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "Agent任务资源分配",
+        "note": "如何在多步推理中平衡性能与成本？自动路由是否最优？",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "强弱主从配对",
+        "note": "Gemini 4 Neon主控+Deepseek V4.1-Flash协作者，显式分工",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "实证优于自动路由",
+        "note": "53.1%准确率 vs 41.4%/40.9%，成本$3.32，挑战自动路由假设",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "158任务基准结果",
+        "note": "详见原文，含准确率、成本、失败模式统计",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "推动角色化Agent设计",
+        "note": "启示工业界采用可控、可审计的模型协作而非纯自动调度",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

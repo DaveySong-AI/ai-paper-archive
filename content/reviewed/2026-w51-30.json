@@ -1,0 +1,72 @@
+{
+  "abstract": "Meta 提出 Leanified Hoare Logic（LHL），将 Hoare 逻辑形式化嵌入 Lean 证明助手，降低代码正确性验证门槛。团队开发 code-proof 智能体技能，结合 Muse Code/Wonder 模型，成功为 Apache HTTP Server 2.4.51 的路径遍历修复生成并验证形式化证明，并提出 Cert、Flight、Breeze 三种验证方法。",
+  "keyPoints": [
+    "首次在 Lean 中完整嵌入 Hoare 逻辑，支持可组合、可验证的程序断言推理",
+    "发布 code-proof 智能体技能，使大模型具备端到端生成与验证 Hoare 三元组的能力",
+    "首次在真实系统（Apache HTTP Server 2.4.51）上完成路径遍历漏洞修复的形式化验证",
+    "提出 Cert（交互式精修）、Flight（快速轻量验证）、Breeze（自动化证明搜索）三种协同验证策略",
+    "验证流程完全开源，支持复现与社区共建"
+  ],
+  "method": {
+    "problem": "传统形式化验证门槛高、工具链割裂，难以被开发者广泛采用",
+    "approach": "将 Hoare 逻辑深度嵌入 Lean，构建统一、可执行、可交互的代码证明基础设施",
+    "design": [
+      "定义 Lean 中的 Hoare 三元组语义及推理规则，确保与经典 Hoare 逻辑语义一致",
+      "设计 program logic layer，支持 C 风格指针操作与内存安全断言的建模",
+      "开发 code-proof 智能体接口，连接 Muse 系列模型与 Lean 证明引擎",
+      "实现 Cert/Flight/Breeze 三模式调度机制，适配不同验证粒度与资源约束"
+    ],
+    "setup": "基于 Apache HTTP Server 2.4.51 路径遍历补丁（CVE-2023-27658 相关），使用 Muse Code 生成中间断言，Muse Wonder 生成证明草稿，在 Lean 4.8+ 环境中完成全自动化验证"
+  },
+  "conclusion": {
+    "findings": "LHL 在保持理论严谨性的同时显著提升工程可用性；code-proof 技能可稳定生成可验证证明；三种方法在验证效率与可靠性间取得有效平衡",
+    "impact": "推动形式化验证从研究实验室走向工业级 C 系统开发，为 AI 驱动的可信软件工程提供新范式",
+    "limitations": "当前依赖 Muse 模型生成质量；对并发与浮点行为建模尚不完善；大规模模块化验证流程待优化"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "LHL",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "验证门槛高",
+        "note": "传统工具链复杂，开发者难上手，缺乏与现代AI模型的协同接口",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "Lean嵌入Hoare",
+        "note": "在Lean中重定义Hoare三元组、分离逻辑断言与执行语义，支持可组合推理",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "code-proof智…",
+        "note": "首个支持端到端生成+验证Hoare证明的开源智能体技能，集成Muse系列模型",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "Apache路径遍历验证",
+        "note": "对真实CVE修复代码完成全链路形式化验证，证明其消除路径遍历风险",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "AI驱动可信工程",
+        "note": "为LLM+定理证明联合验证提供可复用架构，推动‘证明即文档’实践",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

@@ -1,0 +1,72 @@
+{
+  "abstract": "牛津大学新论文指出，当AI Agent被多次独立运行以进行方法选择时，其探索出的解决方案呈现高度趋同性；相较之下，人类团队在相同规模下展现出更丰富的方法多样性。100次Agent运行所覆盖的方法空间远小于100个独立人类团队。",
+  "keyPoints": [
+    "AI Agent重复运行易陷入方法趋同，缺乏探索多样性",
+    "Agent群体行为表现出强路径依赖与收敛性",
+    "人类团队在方法探索上具有天然多样性优势",
+    "该现象挑战了‘扩大Agent数量即可提升创新性’的常见假设",
+    "结果暗示需重新设计Agent协作机制以增强探索广度"
+  ],
+  "method": {
+    "problem": "评估AI Agent群体在方法选择任务中的探索多样性",
+    "approach": "对比AI Agent重复独立运行与人类团队独立工作的方法分布差异",
+    "design": [
+      "定义标准化方法选择任务（如科学推理或算法设计）",
+      "对同一任务执行多轮Agent独立运行并记录所选方法",
+      "同步收集大规模人类团队（如众包或实验室组）的独立方法选择数据",
+      "使用方法聚类与多样性指标（如Shannon熵、覆盖率）量化比较"
+    ],
+    "setup": "详见原文"
+  },
+  "conclusion": {
+    "findings": "AI Agent重复分析显著趋同，方法多样性远低于人类团队",
+    "impact": "为AI Agent系统设计提供关键警示：需引入显式多样性机制或混合人机协同范式",
+    "limitations": "实验任务范围与Agent架构未明确，泛化性待验证"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "牛津AI趋同研究",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "方法探索多样性低",
+        "note": "Agent重复运行是否真能拓展解法空间？",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "Agent vs 人类…",
+        "note": "控制任务一致，量化方法分布差异",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "揭示趋同性本质",
+        "note": "首次系统证明Agent群体缺乏探索鲁棒性",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "100次Agent <…",
+        "note": "方法覆盖率与熵值均显著低于人类团队",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "重思Agent规模化",
+        "note": "提示需设计去中心化、抗同质化协作机制",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

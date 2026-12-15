@@ -1,0 +1,72 @@
+{
+  "abstract": "textGrain 是 UPenn 与 OpenAI 提出的新型文本水印方法，通过在 token 级别调控采样随机性比例实现可检测性与生成多样性平衡；在 GPT-5.6 Sol 上保留 64.87% 原始采样熵，300-token 回答检测率达 94.25%（1% 误报率），目前已部署于欧盟合规的 ChatGPT 和 Codex 输出。",
+  "keyPoints": [
+    "提出 token 级水印嵌入机制，动态控制采样随机性比例",
+    "在高检测率（94.25%）下显著保留生成多样性（64.87% 原始熵）",
+    "水印设计具备可移除性，兼顾实用性与鲁棒性",
+    "已实际部署于 OpenAI 欧盟合规产品（ChatGPT/Codex）",
+    "面向大模型文本溯源需求，支持监管与内容可信验证"
+  ],
+  "method": {
+    "problem": "在保持 LLM 生成文本多样性前提下实现高精度、低误报的水印嵌入与检测",
+    "approach": "基于采样过程注入轻量级、可调随机性偏置，在 token 生成时隐式编码水印信号",
+    "design": [
+      "token 级水印强度自适应调节机制",
+      "熵保留约束下的概率分布重加权策略",
+      "轻量无参检测器设计，支持快速离线验证",
+      "水印信号与原始采样过程解耦，保障可移除性"
+    ],
+    "setup": "实验基于 GPT-5.6 Sol 模型，测试集为 300-token 长度回答，误报率固定为 1%"
+  },
+  "conclusion": {
+    "findings": "textGrain 在维持高生成质量的同时实现强水印检测能力，验证了可控随机性注入作为水印载体的有效性",
+    "impact": "为 AI 生成内容监管提供首个大规模落地的文本水印方案，推动模型可审计性与合规性实践",
+    "limitations": "检测性能依赖 token 长度与模型采样设置，短文本或极端温度参数下鲁棒性需进一步验证"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "textGrain",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "水印与多样性冲突",
+        "note": "传统水印常损害生成质量，textGrain 直面该核心矛盾",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "token级随机性调控",
+        "note": "在采样阶段按token注入可控偏置，不修改模型权重",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "高熵保留水印",
+        "note": "64.87%原始采样熵保留率，突破多样性-可检测性权衡瓶颈",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "94.25%检测率",
+        "note": "300-token文本下1%误报率，已在GPT-5.6 Sol验证",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "欧盟合规部署",
+        "note": "OpenAI已将textGrain用于ChatGPT和Codex的欧盟文本输出",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

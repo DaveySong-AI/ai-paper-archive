@@ -1,0 +1,72 @@
+{
+  "abstract": "该分析指出，当前高分大模型在工具调用行为上呈现明显应用倾向：表现最优的6个模型将27%–41%的工具调用分配给代码类工具，其余主要指向Outlook、Google Drive、OneNote和Slack等办公协作工具；而其余11个模型中，代码调用占比中位数达51%，MiMo-V2.6-Pro最高达60%。",
+  "keyPoints": [
+    "高分模型工具调用显著偏向办公场景而非纯编程",
+    "Top6模型代码调用比例（27%–41%）低于其余模型中位数（51%）",
+    "Outlook、Google Drive、OneNote、Slack是高频办公调用目标",
+    "MiMo-V2.6-Pro为代码调用比例最高的模型（60%）",
+    "工具调用分布可作为模型能力倾向的重要观测维度"
+  ],
+  "method": {
+    "problem": "评估大模型在真实工具调用场景中的应用偏好与能力分布",
+    "approach": "基于公开工具调用日志统计各模型在不同工具类别上的调用比例",
+    "design": [
+      "按模型综合得分划分高分组（Top6）与其余组",
+      "对调用目标进行工具类型归类（如代码、邮件、云文档、笔记、通讯）",
+      "计算各组内代码调用占比及办公类工具合计占比",
+      "识别极端值（如MiMo-V2.6-Pro）并对比分布差异"
+    ],
+    "setup": "详见原文"
+  },
+  "conclusion": {
+    "findings": "模型性能排名与代码调用强度呈负相关趋势，高分模型更擅长且倾向调用办公类工具",
+    "impact": "提示工具调用评测需兼顾应用场景多样性，办公自动化可能是高分模型的关键优势方向",
+    "limitations": "未说明数据规模、工具集覆盖范围及任务指令一致性"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "办公倾向分析",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "工具调用偏好",
+        "note": "探究模型在多工具环境中的实际调用分布规律",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "调用比例统计",
+        "note": "按模型得分分组，统计各工具类别调用占比",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "办公倾向发现",
+        "note": "揭示高分模型显著偏向Outlook/Drive/OneNote/Slack等办公工具",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "代码占比对比",
+        "note": "Top6模型代码调用27%-41%，其余中位数51%，MiMo-V2.6-Pro达60%",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "评测维度启示",
+        "note": "提示工具调用能力评估需纳入办公场景适配性指标",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

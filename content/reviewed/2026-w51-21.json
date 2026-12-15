@@ -1,0 +1,72 @@
+{
+  "abstract": "Baseten 开源了基于 Inkling 2 Small 的后训练模型 Nibbling，公开完整训练配方、消融实验与权重。通过审计公开 RL 环境筛选高质量任务，构建 6 个合成环境，并引入长度惩罚机制，显著提升 token 利用率与推理时间效率。",
+  "keyPoints": [
+    "开源 Nibbling 模型及全部后训练权重与配置",
+    "精简 RL 任务集：审计公开环境，仅保留少量高质量任务",
+    "新增 6 个自研合成 RL 环境以增强泛化能力",
+    "引入显式长度惩罚，优化 token 效率与响应速度",
+    "提供系统性消融实验验证各训练组件贡献"
+  ],
+  "method": {
+    "problem": "提升小型 RL 推理模型（Inkling 2 Small）在真实场景中的任务完成质量、响应效率与泛化鲁棒性",
+    "approach": "基于监督微调（SFT）与强化学习（RL）的混合后训练范式，聚焦任务质量与推理成本联合优化",
+    "design": [
+      "高质量任务过滤：对多个公开 RL 环境进行人工与自动审计",
+      "合成环境构建：设计 6 个可控、可复现的 RL 合成任务",
+      "长度感知奖励建模：在 RL 阶段加入 token 数与时延的显式惩罚项",
+      "分阶段训练流程：先 SFT 再 RL，每阶段含独立验证与早停机制"
+    ],
+    "setup": "详见原文"
+  },
+  "conclusion": {
+    "findings": "Nibbling 在保持模型轻量级前提下，显著提升任务成功率与响应效率；长度惩罚有效降低平均 token 使用量与延迟。",
+    "impact": "为小型 RL 推理模型的高效后训练提供可复现范式与开源基准，推动边缘侧智能体研究。",
+    "limitations": "合成环境与真实世界任务分布存在差距；未覆盖多模态或长程规划场景。"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Nibbling",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "小模型RL低效",
+        "note": "Inkling 2 Small 在真实RL任务中响应慢、token浪费多、泛化弱",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "混合后训练",
+        "note": "SFT+RL双阶段，融合真实任务筛选、合成环境构建与长度惩罚",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "全栈开源",
+        "note": "含权重、配方、消融实验、6个合成环境代码，完全可复现",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "高效高质",
+        "note": "任务成功率提升，平均token数与时延下降，详见原文量化结果",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "轻量RL新基线",
+        "note": "为边缘端、低延迟RL推理提供首个开源、可定制的小模型训练范式",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

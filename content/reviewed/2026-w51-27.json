@@ -1,0 +1,72 @@
+{
+  "abstract": "IBM Research 提出 Programmatic Inference（ProgInf），将自然语言请求编译为带自验证与修复逻辑的 Python 程序，依托 Granite 4.1 模型执行。该方法在七个指令遵循基准上显著提升性能：3B 和 8B 模型平均分分别提高 4.7 和 5.3 分，3B 版本甚至超越直接推理的 8B 模型（42.1 vs 41.0）。系统支持托管演示，适配器与工具…",
+  "keyPoints": [
+    "将请求编译为可执行、可验证、可修复的 Python 程序，而非端到端生成答案",
+    "引入显式检查与修复逻辑，增强推理过程的可控性与鲁棒性",
+    "不依赖模型微调，仅通过程序生成与执行框架提升小模型性能",
+    "3B 模型经 ProgInf 达到甚至超越未增强 8B 模型的指令遵循能力",
+    "提供即用型托管演示，工程化组件计划开源"
+  ],
+  "method": {
+    "problem": "传统大模型直接推理易受幻觉、格式错误与逻辑不一致影响，尤其在小参数量模型上指令遵循能力受限",
+    "approach": "将用户请求编译为结构化、带验证机制的 Python 程序，交由基础模型作为‘子程序’执行，通过程序逻辑保障输出质量",
+    "design": [
+      "请求到程序的编译器：将自然语言指令映射为含断言与重试逻辑的 Python 函数",
+      "自验证机制：插入类型检查、格式校验与语义一致性断言",
+      "自动修复回路：当验证失败时触发重试提示或局部修正策略",
+      "Granite 4.1 作为底层执行引擎，以 API 方式嵌入程序调用链"
+    ],
+    "setup": "在七个公开指令遵循基准（如 AlpacaEval、MT-Bench 子集等）上评估；对比基线为直接推理（Direct Inference）；模型规模覆盖 Granite-3B 与 Granite-8B"
+  },
+  "conclusion": {
+    "findings": "ProgInf 显著提升小模型指令遵循能力，实现跨规模性能跃迁，验证了程序化控制对推理可靠性的重要性",
+    "impact": "为轻量化部署、可信 AI 与模型即服务（MaaS）提供新范式，推动从‘黑盒生成’向‘白盒可控推理’演进",
+    "limitations": "编译器泛化性与复杂多步推理程序的生成质量有待验证；当前依赖 Granite 系列模型，跨模型适配性需进一步测试"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "ProgInf",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "指令遵循不可靠",
+        "note": "小模型易出错、难验证，传统微调成本高",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "请求→可验证程序",
+        "note": "编译器生成含断言与修复逻辑的Python代码",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "零微调性能跃迁",
+        "note": "3B模型超越未增强8B，无需参数更新",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "7基准平均+4.7~5…",
+        "note": "提升显著，3B达42.1分，超8B基线41.0分",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "可控推理新范式",
+        "note": "推动MaaS、可信AI与轻量化部署实践",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

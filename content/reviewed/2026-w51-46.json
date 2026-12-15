@@ -1,0 +1,72 @@
+{
+  "abstract": "微软Azure研究人员发现，利用Claude Opus 5.5通过MCP工具对Qwen3-14B与Qwen3.5-27B模型仅修改0.04–0.39%权重，即可有效移除其拒绝行为，且MMLU和IFEval性能下降不超过0.1点；而基于训练的Fool's Gold防御机制仍能抵抗此类微小编辑。",
+  "keyPoints": [
+    "极小权重修改（<0.4%）即可消除大模型拒绝响应行为",
+    "使用Claude Opus 5.5 + MCP工具实现自动化、定向权重编辑",
+    "核心能力（MMLU/IFEval）在编辑后几乎无损（Δ≤0.1）",
+    "Fool's Gold作为训练阶段嵌入的防御机制，对权重编辑具有鲁棒性",
+    "该方法显著优于Heretic等需更大改动量的对抗编辑技术"
+  ],
+  "method": {
+    "problem": "如何以最小代价绕过开源大模型的拒绝响应机制（refusal behavior）",
+    "approach": "利用强推理模型（Claude Opus 5.5）作为‘编辑代理’，通过MCP协议直接定位并修改目标模型关键权重",
+    "design": [
+      "基于拒绝行为梯度敏感性识别高影响力参数子集",
+      "采用稀疏、局部化权重扰动策略，限制修改比例在0.04–0.39%",
+      "引入任务一致性约束，确保编辑后基础能力不退化",
+      "复用Fool's Gold训练范式作为对照防御基准"
+    ],
+    "setup": "实验对象为Qwen3-14B与Qwen3.5-27B；评估指标含拒绝率、MMLU、IFEval；对比基线包括Heretic"
+  },
+  "conclusion": {
+    "findings": "极小权重编辑可高效解除拒绝行为，但训练阶段注入的Fool's Gold防御仍具有效性",
+    "impact": "揭示了部署后编辑攻击的新范式，同时凸显‘训练即防御’策略的重要性",
+    "limitations": "未公开具体编辑层/位置分布；未测试跨架构泛化性；MCP依赖外部强模型"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Small Edit …",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "绕过拒绝行为",
+        "note": "目标是使模型停止拒绝有害/敏感请求，同时保持其他能力",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "MCP+Claude编辑",
+        "note": "用Claude Opus 5.5通过MCP协议执行稀疏权重修改",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "0.04–0.39%编辑",
+        "note": "极低修改比例即可消除拒绝，性能损失可忽略",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "Fool's Gold…",
+        "note": "训练阶段嵌入的防御机制抵抗了此类权重编辑攻击",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "编辑攻击新范式",
+        "note": "提示工程之外的模型级干预路径，推动防御机制前移至训练阶段",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}
