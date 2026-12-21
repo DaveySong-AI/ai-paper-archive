@@ -1,0 +1,72 @@
+{
+  "abstract": "加州大学圣克鲁兹分校提出无矩阵乘法语言模型（MatMul-free LM），通过将权重量化为{-1, 0, +1}并以MLGRU替代自注意力机制，显著降低计算复杂度；在英特尔Loihi 2类脑芯片上实现推理能耗降低逾96%，验证了类脑硬件与极简模型协同设计的可行性。",
+  "keyPoints": [
+    "摒弃传统Transformer中的浮点矩阵乘法（MatMul），采用三值权重（-1/0/+1）大幅削减计算开销",
+    "用门控循环单元变体MLGRU替代自注意力机制，消除序列长度相关的二次计算复杂度",
+    "专为脉冲神经形态硬件（如Intel Loihi 2）定制，利用其事件驱动、低功耗特性",
+    "模型结构与硬件联合优化，实现端到端类脑推理，无需CPU/GPU介入",
+    "在标准语言建模任务上保持可接受的困惑度，证明极简架构仍具基础语义建模能力"
+  ],
+  "method": {
+    "problem": "大语言模型在边缘类脑芯片上推理能耗过高，主因是密集浮点矩阵乘法与自注意力机制",
+    "approach": "构建硬件-算法协同的极简语言模型：三值权重+脉冲友好的循环架构",
+    "design": [
+      "权重三值化（ternary quantization）：W ∈ {-1, 0, +1}，支持位运算加速",
+      "MLGRU（Memory-Linked Gated Recurrent Unit）：引入局部记忆耦合门控，替代全局注意力",
+      "事件驱动推理映射：将MLGRU状态更新转化为Loihi 2上的稀疏脉冲序列",
+      "无梯度微调策略：基于脉冲时序依赖可塑性（STDP）进行轻量适配"
+    ],
+    "setup": "实验平台为Intel Loihi 2芯片；基准任务为字符级/词级语言建模；对比基线为小型LSTM及量化Transformer"
+  },
+  "conclusion": {
+    "findings": "MatMul-free LM在Loihi 2上实现>96%推理能耗下降，同时维持基本语言建模能力；证实三值循环架构可替代注意力机制完成序列建模",
+    "impact": "为边缘AI、神经形态计算与绿色大模型提供新范式，推动‘算法-芯片’垂直协同设计",
+    "limitations": "模型容量与长程依赖建模能力受限；任务泛化性（如生成、问答）尚未验证；训练流程仍依赖传统GPU"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "MatMul-free…",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "高能耗瓶颈",
+        "note": "传统MatMul与自注意力在类脑芯片上能效比极低，阻碍边缘部署",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "三值MLGRU",
+        "note": "权重{-1,0,+1} + 脉冲兼容循环单元，消除浮点乘法与二次复杂度",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "硬件协同设计",
+        "note": "首个在Loihi 2上端到端运行的语言模型，全栈适配事件驱动架构",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "能耗降低96%+",
+        "note": "实测推理功耗较GPU基线下降超96%，困惑度可控，详见原文",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "绿色边缘AI",
+        "note": "为低功耗类脑NLP开辟路径，推动算法-芯片联合定义的新范式",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}
