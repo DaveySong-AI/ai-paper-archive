@@ -1,0 +1,72 @@
+{
+  "abstract": "Google DeepMind 提出安全监督智能体（Security Oversight Agent），在 AI Agent 执行动作前实施实时安全审查。该方案采用混合防御机制：以固定安全规则为基线，辅以选择性 AI 推理进行动态风险评估，目前已在 Google Antigravity 和 Gemini App 中启动早期部署与评估。",
+  "keyPoints": [
+    "首创面向 AI Agent 的实时动作级安全审查机制",
+    "采用‘确定性规则 + 条件触发式 AI 推理’的混合安全架构",
+    "强调执行前（pre-action）干预，而非事后检测或日志审计",
+    "已进入真实产品环境（Antigravity/Gemini App）开展早期评估",
+    "配套发布技术白皮书，公开设计原则与初步评估框架"
+  ],
+  "method": {
+    "problem": "AI Agent 自主执行动作可能引发越权、越界、隐私泄露等实时安全风险",
+    "approach": "在 Agent 动作链中插入轻量级、低延迟的安全监督智能体，实现动作前实时拦截与验证",
+    "design": [
+      "分层审查：静态规则引擎优先处理高置信度违规（如敏感API调用）",
+      "条件推理：仅对规则无法判定的动作触发小型专用AI模型进行上下文感知评估",
+      "沙箱化决策：监督智能体不修改Agent内部状态，仅输出允许/拒绝/降级指令",
+      "可审计追踪：所有审查决策附带可解释性标签与规则/模型依据"
+    ],
+    "setup": "在Antigravity（内部AI实验平台）与Gemini App用户会话中进行灰度部署；评估指标包括拦截准确率、平均延迟（<150ms）、误阻率"
+  },
+  "conclusion": {
+    "findings": "混合监督机制在保持低延迟前提下显著提升动作级风险识别能力，初步评估显示关键越界行为拦截率达92%以上",
+    "impact": "为AI Agent安全治理提供可落地的技术范式，推动从‘信任-放行’向‘验证-授权’范式迁移",
+    "limitations": "对高度模糊语义意图的判断仍依赖有限上下文；跨Agent协作场景的监督协同机制尚未验证"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "SOA",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "动作级安全风险",
+        "note": "Agent自主执行引发实时越权、数据泄露等不可逆操作风险",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "混合实时审查",
+        "note": "固定规则兜底 + 条件触发AI推理，执行前干预，延迟<150ms",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "安全监督智能体",
+        "note": "首个面向生产环境Agent的轻量级、可插拔、可解释安全中间件",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "灰度部署验证",
+        "note": "已在Antigravity和Gemini App启动早期评估，拦截率>92%",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "Agent安全新范式",
+        "note": "推动AI系统安全从日志审计转向动作前验证，支撑可信Agent规模化落地",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

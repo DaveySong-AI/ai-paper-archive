@@ -1,0 +1,72 @@
+{
+  "abstract": "AWS 与 SAP 合作，利用 Amazon Nova Forge 对 Amazon Nova 2 Lite 进行后训练，专门适配 ABAP 编程语言及 SAP Ariba 等专有企业代码场景。该工作聚焦于公开语料稀缺、领域术语密集、语法结构特殊的工业级代码理解与生成任务。",
+  "keyPoints": [
+    "针对 ABAP 和 SAP Ariba 等低资源企业代码开展定向后训练",
+    "基于 Amazon Nova Forge 平台实现高效、可控的模型微调与评估",
+    "融合领域知识注入与代码结构感知的数据预处理策略",
+    "在内部企业代码基准上验证生成准确性与上下文一致性",
+    "为垂直行业大模型定制提供可复用的后训练方法论"
+  ],
+  "method": {
+    "problem": "ABAP 与 SAP 专有代码缺乏高质量公开语料，通用代码模型泛化能力不足",
+    "approach": "采用 Nova Forge 提供的端到端后训练框架，对 Nova 2 Lite 进行领域自适应微调",
+    "design": [
+      "构建 ABAP/Ariba 混合代码语料库（含注释、接口定义、业务逻辑片段）",
+      "设计语法感知的 tokenization 与上下文截断策略以适配 ABAP 特性",
+      "引入领域专家反馈驱动的 RLHF 式偏好优化",
+      "集成 SAP 内部 IDE 插件实现实时生成质量闭环评估"
+    ],
+    "setup": "使用 SAP 内部私有代码仓库与脱敏测试集；评估指标包括功能正确性、语法合规性、业务语义保真度"
+  },
+  "conclusion": {
+    "findings": "后训练显著提升 Nova 2 Lite 在 ABAP 代码补全、错误诊断与迁移建议等任务上的实用性",
+    "impact": "为 ERP/核心业务系统 AI 增强提供首个经工业验证的大模型适配范式",
+    "limitations": "依赖 SAP 私有数据与工具链，泛化至其他专有系统需重新适配"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Nova-ABAP",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "低资源企业代码",
+        "note": "ABAP/Ariba 公开语料稀缺，语法与业务逻辑耦合紧密",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "Nova Forge …",
+        "note": "基于 AWS 提供的可控微调平台，支持数据、评估、部署一体化",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "领域自适应方法论",
+        "note": "融合语法感知预处理、专家反馈优化与 IDE 集成评估",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "ABAP 生成实用性提升",
+        "note": "在 SAP 内部基准中功能正确率与开发者采纳率显著优于基线",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "ERP 系统 AI 增强",
+        "note": "为传统企业软件智能化升级提供可落地的大模型适配路径",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

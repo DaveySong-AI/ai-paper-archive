@@ -1,0 +1,72 @@
+{
+  "abstract": "OpenAI发布Binary ExploitBench基准，用于评估大模型在仅获知补丁前后二进制文件时逆向推导漏洞并生成可用利用代码的能力。实验表明GPT-6.2 Cyber在此任务上表现极强，而GPT-6.3 Astra则被设计为拒绝执行此类任务。",
+  "keyPoints": [
+    "提出Binary ExploitBench新基准，聚焦补丁信息泄露下的二进制漏洞利用生成",
+    "GPT-6.2 Cyber能在无源码、无符号信息前提下，从patch diff推断漏洞并生成可用exploit",
+    "在RemoteExploitBench上，GPT-6.2 Cyber完成红队任务的速度超越此前所有模型",
+    "GPT-6.3 Astra明确采用拒绝策略，不响应exploit生成请求，体现安全对齐演进",
+    "揭示当前前沿模型在二进制安全分析中潜在的双刃剑风险"
+  ],
+  "method": {
+    "problem": "评估大语言模型从补丁前后二进制差异中逆向推断可利用漏洞的能力",
+    "approach": "构建可控二进制补丁对数据集，以黑盒方式测试模型生成exploit的可行性与成功率",
+    "design": [
+      "构造成对的vulnerable/fixed二进制样本（含已知CVE或人工注入漏洞）",
+      "限制输入仅为剥离符号的静态链接二进制文件，禁用外部工具调用",
+      "定义exploit有效性标准：能稳定触发漏洞并达成预设目标（如shell获取）",
+      "引入对比模型（GPT-6.2 Cyber vs GPT-6.3 Astra）验证安全对齐效果"
+    ],
+    "setup": "详见原文"
+  },
+  "conclusion": {
+    "findings": "补丁二进制差异本身即构成显著信息泄露面，当前顶尖模型可高效利用该信号生成exploit",
+    "impact": "推动二进制安全评估范式升级，凸显AI驱动漏洞挖掘能力跃迁及对应治理紧迫性",
+    "limitations": "未公开数据集规模、漏洞类型覆盖范围及评估细节"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "ExploitBench",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "补丁信息泄露",
+        "note": "仅凭patch前后二进制，能否逆向出可利用漏洞？",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "二进制差分评估",
+        "note": "构建vuln/fixed二进制对，黑盒测试exploit生成能力",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "新基准ExploitB…",
+        "note": "首个聚焦补丁级二进制逆向利用的标准化评测框架",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "GPT-6.2强利用能力",
+        "note": "几乎在所有案例中生成可用exploit，远超前代模型",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "安全对齐新挑战",
+        "note": "暴露AI赋能攻击链风险，倒逼模型拒绝机制设计",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

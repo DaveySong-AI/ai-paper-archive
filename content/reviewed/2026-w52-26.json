@@ -1,0 +1,72 @@
+{
+  "abstract": "CyberWarBench 是一项新型AI攻防评测基准，测试显示DeepSeek V4.1 Flash模型可在5分钟内自动发现并利用Web应用中的已知漏洞完成数据窃取，总API调用成本低于0.25美元，凸显大模型在自动化红队任务中的实战潜力。",
+  "keyPoints": [
+    "首次提出面向AI红队能力的轻量级攻防评测基准CyberWarBench",
+    "DeepSeek V4.1 Flash展现出极强的端到端漏洞利用自动化能力",
+    "攻击全程无需人工干预，从信息收集、漏洞探测到payload构造与数据提取一气呵成",
+    "极低成本（<$0.25）与极短耗时（<5分钟）验证了AI攻防的可行性与风险性",
+    "测试环境为可控的故意植入漏洞的Web应用，非真实生产系统"
+  ],
+  "method": {
+    "problem": "如何量化评估大语言模型在真实网络安全攻防场景中的自主渗透能力",
+    "approach": "构建标准化、可复现的AI驱动红队评测框架，以典型Web漏洞利用链为测试任务",
+    "design": [
+      "设计含OWASP Top 10类漏洞的微型靶场Web应用",
+      "定义端到端攻击成功指标：完整数据窃取+日志可验证",
+      "约束资源预算（时间≤5分钟、成本≤$0.25）以模拟现实约束",
+      "采用多轮LLM调用+工具调用（如curl、sqlmap模拟接口）协同执行"
+    ],
+    "setup": "详见原文"
+  },
+  "conclusion": {
+    "findings": "当前顶尖开源推理模型已具备接近专业渗透测试人员的初级自动化攻防能力",
+    "impact": "推动AI安全评测标准化，警示企业需将LLM纳入威胁建模与防御体系",
+    "limitations": "靶场环境简化、未覆盖0day漏洞、未评估对抗性扰动鲁棒性"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "CyberWarBen…",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "AI红队能力评估难",
+        "note": "缺乏标准化、可量化的攻防评测基准",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "可控靶场+资源约束",
+        "note": "部署含已知漏洞Web应用，限定时间与成本",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "首个轻量攻防评测基准",
+        "note": "支持快速验证LLM在渗透测试中的端到端能力",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "5分钟$0.25攻破成功",
+        "note": "DeepSeek V4.1 Flash完成全链路自动化攻击",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "重塑AI安全防护范式",
+        "note": "提示需将LLM本身作为攻击面与防御对象",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

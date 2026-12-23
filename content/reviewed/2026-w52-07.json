@@ -1,0 +1,72 @@
+{
+  "abstract": "Epoch AI 新分析指出，可在48GB内存笔记本运行的开放权重小模型，在Epoch Capabilities Index上的性能平均滞后前沿闭源大模型约11个月，揭示了开源模型在能力追赶上的时间延迟。",
+  "keyPoints": [
+    "开放权重小模型（适配48GB MacBook Pro）在能力指数上平均落后前沿模型11个月",
+    "采用Epoch Capabilities Index作为统一评估基准",
+    "凸显开源模型与闭源前沿模型间存在显著但可量化的性能时滞",
+    "为本地AI部署可行性与技术代差提供了实证参考",
+    "结果基于模型尺寸、硬件约束与公开能力评测的交叉分析"
+  ],
+  "method": {
+    "problem": "量化开放权重小模型相对于前沿闭源模型的能力滞后程度",
+    "approach": "基于Epoch Capabilities Index对多代模型进行时间轴对齐的能力回溯评估",
+    "design": [
+      "定义‘笔记本可运行’为参数量与推理内存占用适配48GB GPU/统一内存设备",
+      "选取具备公开权重、完整评测记录的开放模型作为分析样本",
+      "将各模型在Epoch Capabilities Index上的得分映射至其发布日期与前沿模型得分曲线",
+      "计算开放模型达到某前沿模型得分所需的时间差，取平均值"
+    ],
+    "setup": "详见原文"
+  },
+  "conclusion": {
+    "findings": "开放权重小模型平均需约11个月才能追平同期前沿模型在Epoch Capabilities Index上的表现",
+    "impact": "为开发者评估本地部署模型时效性、开源生态进展速度及AI普惠化节奏提供关键指标",
+    "limitations": "未区分任务类型差异，未涵盖推理优化带来的实际延迟压缩效果"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Epoch小模型时滞分析",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "能力滞后量化",
+        "note": "如何衡量开源小模型相对于前沿模型的性能时间差？",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "能力指数回溯",
+        "note": "基于Epoch Capabilities Index按发布时间对齐模型得分曲线",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "11个月时滞结论",
+        "note": "首次系统给出笔记本级开源模型追赶前沿的平均时间尺度",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "硬件约束映射",
+        "note": "以48GB MacBook Pro为基准界定‘可运行小模型’边界",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "本地AI部署参考",
+        "note": "为边缘/终端AI选型、开源策略制定提供实证依据",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

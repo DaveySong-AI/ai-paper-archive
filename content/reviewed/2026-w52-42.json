@@ -1,0 +1,73 @@
+{
+  "abstract": "MiniMax发布Chip First Exam（Analog 2608），包含50个晶体管级模拟与混合信号电路设计任务，旨在评测前沿AI Agent在工业级EDA签核流程下完成端到端芯片设计的能力，聚焦真实电路实现、仿真验证与物理可实现性。",
+  "keyPoints": [
+    "首个面向晶体管级模拟电路的Agent评测基准，覆盖放大器、带隙、LDO等典型电路",
+    "强调工业EDA工具链集成（如Spectre、Calibre）与签核标准（PDK、DRC/LVS）",
+    "任务定义包含规格输入、网表生成、版图协同、仿真验证与签核通过全流程",
+    "支持多模态输入（文本规格+原理图草图）与多阶段推理评估",
+    "开源数据集与评估框架，推动AI for EDA在模拟设计领域的可复现研究"
+  ],
+  "method": {
+    "problem": "评估AI Agent在无人工干预下完成晶体管级模拟电路端到端设计并满足工业签核要求的能力",
+    "approach": "构建标准化评测基准，将真实电路设计任务形式化为可执行、可验证、可签核的Agent交互序列",
+    "design": [
+      "基于工业PDK定义50个典型模拟电路任务，每任务含规格文档与参考实现",
+      "设计多阶段评估协议：功能正确性→仿真收敛性→版图合规性→签核通过率",
+      "集成商业EDA工具API接口，支持自动仿真与物理验证调用",
+      "引入专家评审机制对Agent输出进行语义合理性与工程可行性双维度打分",
+      "提供统一Agent接口规范（输入/输出schema、超时约束、资源限制）"
+    ],
+    "setup": "详见原文"
+  },
+  "conclusion": {
+    "findings": "当前前沿Agent在简单单元电路设计上初具能力，但在复杂反馈结构、工艺角鲁棒性优化及版图-电路协同方面仍显著落后于人类工程师",
+    "impact": "确立模拟电路AI设计能力的量化评测范式，加速AI for EDA从数字逻辑向模拟/射频/混合信号领域拓展",
+    "limitations": "任务覆盖范围限于成熟工艺节点（如180nm/65nm），未涵盖先进封装与3D IC等新兴场景"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Chip First …",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "模拟电路AI设计评测",
+        "note": "解决AI Agent在晶体管级模拟设计中缺乏标准化、可签核的评估基准问题",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "工业签核驱动评测",
+        "note": "以PDK、DRC/LVS、Spectre仿真等工业标准为硬约束构建50任务基准",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "开源评测框架Analo…",
+        "note": "含任务集、评估脚本、EDA接口封装与基线Agent实现，支持社区扩展",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "Agent能力断层明显",
+        "note": "功能实现达标率约40%，但签核通过率不足15%，暴露物理感知与工艺知识短板",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "推动AI for An…",
+        "note": "为学术界与工业界提供首个面向模拟设计的Agent能力标尺与演进路线图",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

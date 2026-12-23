@@ -1,0 +1,72 @@
+{
+  "abstract": "Amazon 与杜克大学提出极稀疏监督范式：在 LLM on-policy 知识蒸馏后训练中，每条推理轨迹仅保留单个随机 token 的梯度更新信号，其余 token 梯度置零。实验表明该方法在保持学生模型推理能力的同时大幅降低计算开销。",
+  "keyPoints": [
+    "提出极稀疏梯度监督——每条轨迹仅保留1个随机token的梯度",
+    "适用于on-policy distillation后训练范式",
+    "在数学推理、代码生成等任务上保持甚至提升学生模型性能",
+    "显著减少反向传播计算量与显存占用",
+    "揭示LLM推理能力提升可能依赖局部关键token的监督信号"
+  ],
+  "method": {
+    "problem": "LLM后训练中监督信号冗余导致计算开销大，全序列梯度更新效率低",
+    "approach": "在on-policy distillation框架下，对教师引导的推理轨迹实施极稀疏梯度掩码",
+    "design": [
+      "每条采样轨迹独立随机选择一个token位置保留梯度",
+      "其余所有token位置梯度强制置零（包括loss mask与backward mask）",
+      "保持原始策略采样与logits输出不变，仅修改梯度流",
+      "兼容标准KL散度或交叉熵蒸馏目标"
+    ],
+    "setup": "基于Llama-2/3架构，在GSM8K、HumanEval等基准上验证；使用teacher model生成on-policy轨迹"
+  },
+  "conclusion": {
+    "findings": "单token梯度足以驱动有效后训练，推理能力提升不依赖稠密监督信号",
+    "impact": "为高效LLM对齐提供新范式，推动边缘部署与绿色AI研究",
+    "limitations": "未系统分析最优token选择策略（如是否应偏向end-of-sequence或高不确定性位置）"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "SparseGrad",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "监督冗余",
+        "note": "全序列梯度更新计算开销大，存在大量低信息量token",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "单token梯度",
+        "note": "每条on-policy轨迹随机mask仅1个token梯度，其余置零",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "极稀疏范式",
+        "note": "首次验证单token梯度在LLM后训练中仍具充分监督能力",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "性能保持",
+        "note": "GSM8K等任务上学生模型表现不降，部分设置下略有提升",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "高效对齐",
+        "note": "降低显存与计算需求，利于资源受限场景下的模型优化",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

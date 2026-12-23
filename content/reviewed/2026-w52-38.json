@@ -1,0 +1,71 @@
+{
+  "abstract": "Gemini agents 通过智能协同优化，显著提升 AlphaFold 3 对罕见、快速演化及大型多蛋白复合物结构的预测精度；在 CASP17 高难度靶点测试中，接近实验精度的预测数量由 5 个提升至 10 个，实现翻倍。",
+  "keyPoints": [
+    "首次将 Gemini agents 引入蛋白质结构预测流程，增强 AlphaFold 3 的鲁棒性",
+    "重点改善对罕见突变、快速进化序列及大型多亚基复合物的建模能力",
+    "在 CASP17 十个最具挑战性靶点上达成全部 10 个近实验级预测",
+    "无需修改 AlphaFold 3 原始模型参数，以 agent-based 后处理与迭代精修为核心机制"
+  ],
+  "method": {
+    "problem": "AlphaFold 3 在罕见变异、快速演化序列及大型多蛋白复合物上的预测置信度低、几何精度不足",
+    "approach": "引入 Gemini agents 构建闭环推理-优化框架，对 AlphaFold 3 初始预测进行多轮结构验证、物理合理性校验与协同精修",
+    "design": [
+      "基于多模态反馈的结构可信度评估 agent",
+      "物理约束驱动的局部构象重采样 agent",
+      "跨亚基界面一致性优化 agent",
+      "针对演化稀疏区域的序列-结构联合推理 agent"
+    ],
+    "setup": "CASP17 十个高难度靶点（含膜蛋白、病毒组装体、CRISPR 效应复合物等），评估指标为 pLDDT≥85 且 RMSD≤2.0Å 的近实验精度预测数"
+  },
+  "conclusion": {
+    "findings": "Gemini agents 显著拓宽 AlphaFold 3 的适用边界，在极端困难靶点上实现预测成功率翻倍",
+    "impact": "为动态、异质、演化受限的蛋白质系统提供新范式，推动 AI for Science 在结构生物学中的可信部署",
+    "limitations": "agent 调用开销增加计算成本；对无同源模板的从头设计场景效果待验证"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Gemini-Alph…",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "难预测结构瓶颈",
+        "note": "罕见突变、快演化、大复合物导致AF3置信度与精度下降",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "Gemini agen…",
+        "note": "多agent闭环：评估→重采样→界面优化→演化推理",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "CASP17全靶达标",
+        "note": "10/10高难度靶点达近实验精度，较基线翻倍",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "泛化能力提升",
+        "note": "在膜蛋白、病毒组装体等真实复杂体系中验证有效",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "AI结构预测新范式",
+        "note": "开启可解释、可迭代、物理约束增强的预测时代",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

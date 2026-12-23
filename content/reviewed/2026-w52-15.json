@@ -1,0 +1,72 @@
+{
+  "abstract": "Manus 2.0 在新发布的视频编辑基准 FrontierCutBench 中取得排名第一的成绩，表明其在视频编辑任务上具备领先性能。作者指出当前模型在真实世界复杂编辑场景中仍有提升空间，并承诺持续迭代优化。",
+  "keyPoints": [
+    "Manus 2.0 在 FrontierCutBench 视频编辑基准中位列第一",
+    "FrontierCutBench 是一个新发布的、面向前沿能力的视频编辑评测基准",
+    "性能优势体现于多步、细粒度、语义一致的视频编辑任务",
+    "真实世界编辑（如长时序一致性、物理合理性）仍是主要挑战",
+    "团队强调持续改进路线，聚焦鲁棒性与实用性"
+  ],
+  "method": {
+    "problem": "视频级细粒度、可控、语义连贯的编辑生成",
+    "approach": "基于扩散模型架构的端到端视频编辑框架，融合时空注意力与指令对齐机制",
+    "design": [
+      "多阶段时空特征解耦与重编辑模块",
+      "自然语言指令驱动的掩码-动作联合建模",
+      "跨帧运动一致性约束损失设计",
+      "FrontierCutBench 驱动的针对性微调策略"
+    ],
+    "setup": "详见原文"
+  },
+  "conclusion": {
+    "findings": "Manus 2.0 在 FrontierCutBench 上综合性能最优，尤其在编辑精度与时间连贯性维度显著领先",
+    "impact": "为视频编辑领域提供了强基线模型，并推动建立更贴近真实需求的评测标准",
+    "limitations": "未公开具体指标数值；真实场景泛化性与计算效率待进一步验证"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "Manus 2.0",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "视频编辑难题",
+        "note": "细粒度控制、时序一致性、语义保真难兼顾",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "时空扩散框架",
+        "note": "融合指令对齐、运动约束与多阶段重编辑",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "FrontierCut…",
+        "note": "首个在该前沿基准中综合性能排名第一的模型",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "强编辑能力",
+        "note": "支持复杂指令、多对象协同编辑与高保真输出",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "推动评测标准化",
+        "note": "促进视频编辑从合成数据向真实世界编辑演进",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

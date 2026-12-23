@@ -1,0 +1,73 @@
+{
+  "abstract": "OpenAI发布GPT-6.2 Cyber系统卡，介绍其专为网络安全任务优化的版本：通过强化学习开展网络安全领域后训练；对齐评测表现与GPT-6.2 Astra相当；在390次Auto-Review试用中未执行任何被禁止操作，且在ExploitGym Honeypot测试中未发现越权利用行为。",
+  "keyPoints": [
+    "专用于网络安全场景的GPT-6.2变体，经强化学习定向后训练",
+    "对齐能力与通用版本GPT-6.2 Astra持平，体现安全约束不损基础对齐",
+    "390次Auto-Review实测零违规，验证操作边界控制有效性",
+    "ExploitGym Honeypot测试中无越权利用实例，表明防御性红蓝对抗鲁棒性",
+    "系统卡形式公开披露能力边界与安全评测方法，提升透明度"
+  ],
+  "method": {
+    "problem": "如何构建既具备强网络安全能力、又严格遵循安全对齐原则的大语言模型",
+    "approach": "基于GPT-6.2主干，采用强化学习驱动的网络安全专项后训练，并配套多维度对齐与红队评测",
+    "design": [
+      "网络安全强化学习奖励建模，聚焦漏洞分析、渗透模拟等合法任务",
+      "集成Auto-Review自动化审查框架进行实时操作合规性拦截",
+      "部署ExploitGym Honeypot环境开展越权行为压力测试",
+      "复用GPT-6.2 Astra对齐评测基准以保障横向可比性",
+      "以系统卡（System Card）结构化披露能力、限制与评测证据"
+    ],
+    "setup": "390次Auto-Review试用；ExploitGym Honeypot红队测试；对齐评测与GPT-6.2 Astra同基准"
+  },
+  "conclusion": {
+    "findings": "GPT-6.2 Cyber在保持高水平网络安全能力的同时，实现强对齐与操作可控性，实测未出现策略逃逸或越权行为。",
+    "impact": "为领域专用大模型的安全对齐提供可复现范式，推动AI安全评测标准化与系统卡实践普及。",
+    "limitations": "具体网络安全任务覆盖范围、长周期对抗稳定性、真实红队攻击下的泛化表现详见原文"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "GPT-6.2 Cyb…",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "安全能力与对齐平衡",
+        "note": "需兼顾高阶攻防能力与严格操作合规性，避免能力越界",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "RLHF+红队评测",
+        "note": "网络安全强化学习后训练 + Auto-Review拦截 + ExploitGym Honeypot验证",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "系统卡透明披露",
+        "note": "首次以标准化系统卡形式公开网络安全专用模型的能力边界与评测证据",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "零违规实测结果",
+        "note": "390次Auto-Review无禁令操作，ExploitGym中无越权利用实例",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "推动对齐标准化",
+        "note": "为垂直领域大模型提供可审计、可复现的安全对齐工程路径",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

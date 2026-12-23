@@ -1,0 +1,72 @@
+{
+  "abstract": "Fireworks联合多家机构评测MiniMax M4模型，在专用智能指数（SII）前10榜单中，M4是唯一开源模型；其单任务推理成本约为次低模型的一半、最高价模型的十分之一，展现出显著的成本效益优势。",
+  "keyPoints": [
+    "M4是SII前10中唯一的开源模型",
+    "单任务成本约为次低模型的50%，仅为最高成本模型的10%",
+    "在多步复杂任务中完成率显著高于其他主流闭源模型",
+    "评测涵盖真实世界代理任务，强调任务完成度而非单纯响应质量",
+    "开源属性与低成本共同强化其在实际Agent部署中的可行性"
+  ],
+  "method": {
+    "problem": "评估大模型作为智能体（Agent）在真实复杂任务中的完成能力与经济性",
+    "approach": "基于SII框架开展端到端任务执行评测，结合成本建模与开源可验证性分析",
+    "design": [
+      "采用多步骤、需工具调用与状态追踪的真实场景任务集",
+      "引入任务完成率（Task Completion Rate）为核心指标，替代传统token级准确率",
+      "统一API调用与计算资源计量方式，实现跨模型成本横向对比",
+      "公开评测流程与部分基准数据，支持结果复现与社区验证"
+    ],
+    "setup": "详见原文"
+  },
+  "conclusion": {
+    "findings": "M4在任务完成率与单位成本间取得突出平衡，验证了开源模型在Agent赛道的竞争力",
+    "impact": "为开源Agent生态提供高性价比基线模型，推动低成本智能体应用落地",
+    "limitations": "评测未覆盖长时序记忆、多用户协同等高级Agent能力"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "M4评测",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "Agent任务完成评估",
+        "note": "聚焦真实复杂任务的端到端执行效果，非标准NLP基准",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "SII+成本双维度评测",
+        "note": "以任务完成率为核心，统一计量API调用与资源消耗",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "唯一开源SII Top…",
+        "note": "打破闭源模型在高SII榜单中的垄断，提升开源Agent可信度",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "成本优势显著",
+        "note": "单任务成本约为次低模型一半，仅为最高模型十分之一",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "推动Agent普惠化",
+        "note": "低成本+开源双重属性加速智能体在中小企业与研究场景落地",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

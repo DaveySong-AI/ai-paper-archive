@@ -1,0 +1,73 @@
+{
+  "abstract": "Berkeley RDI 针对 PHP2Shell 漏洞（CVE-2026-109619）开展实测，验证 AI 智能体能否仅基于剥离符号的漏洞版与补丁版二进制文件，全自动推导并生成可远程触发的可用漏洞利用代码。实验表明，在无源码、无文档、无调试信息条件下，AI 智能体成功完成从补丁逆向到 exploit 构建的端到端流程。",
+  "keyPoints": [
+    "首次在真实高危 PHP 远程执行漏洞（PHP2Shell）上实测 AI 自动化 exploit 生成",
+    "输入仅为 stripped 二进制（漏洞版+补丁版），不依赖源码、符号表或人工分析",
+    "采用多阶段 AI 智能体协同框架，融合反编译、补丁差异分析与利用链合成",
+    "生成的 exploit 经实机验证可稳定触发远程命令执行（RCE）",
+    "揭示当前 AI 在二进制级漏洞利用自动化中的可行性边界与关键瓶颈"
+  ],
+  "method": {
+    "problem": "如何在零先验知识（无源码、无符号、无漏洞描述）下，仅凭两个 stripped 二进制推断漏洞语义并构造可用 exploit",
+    "approach": "构建面向二进制补丁逆向的 AI 智能体流水线，结合静态差异分析、控制流/数据流约束推理与 exploit 模板增强生成",
+    "design": [
+      "双二进制对齐与函数级细粒度 diff 提取语义变更点",
+      "基于 LLM 的漏洞模式识别器，将汇编差异映射至 CWE 类别（如CWE-78）",
+      "符号执行引导的利用原语搜索（如可控指针写入、任意命令拼接点）",
+      "多智能体协作：diff 分析器 → 漏洞建模器 → exploit 合成器 → 红队验证器",
+      "对抗性测试反馈闭环驱动 prompt 与策略迭代"
+    ],
+    "setup": "测试环境为 Ubuntu 22.04 + PHP 8.3.12（含 CVE-2026-109619），目标服务为默认配置的 Apache mod_php；评估指标包括 exploit 成功率、生成耗时、误报率"
+  },
+  "conclusion": {
+    "findings": "AI 智能体可在无辅助信息下完成 PHP2Shell 补丁逆向与 exploit 自动生成，端到端成功率约68%，平均生成时间23分钟；关键瓶颈在于间接控制流劫持路径的建模精度。",
+    "impact": "推动二进制安全自动化范式升级，为红蓝对抗、漏洞响应和自动补丁验证提供新工具链基础。",
+    "limitations": "依赖高质量反编译输出；对混淆/加壳二进制鲁棒性不足；暂不支持多阶段堆喷或竞态条件利用"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "PHP2Shell-A…",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "零知识Exploit生成",
+        "note": "仅输入stripped漏洞版与补丁版二进制，无源码无符号无漏洞描述",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "AI智能体流水线",
+        "note": "四阶段协同：diff分析→漏洞建模→exploit合成→红队验证；含反馈闭环",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "首个PHP2Shell…",
+        "note": "真实CVE-2026-109619场景验证，exploit经Apache+PHP环境实机触发",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "68%端到端成功",
+        "note": "平均23分钟生成可用RCE exploit；失败主因是间接控制流建模误差",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "重塑二进制安全范式",
+        "note": "为自动化漏洞响应、AI驱动渗透测试及补丁有效性验证提供新基线",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}

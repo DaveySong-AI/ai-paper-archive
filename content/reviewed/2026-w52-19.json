@@ -1,0 +1,72 @@
+{
+  "abstract": "Thoughtful Lab 发布 CyberWarBench 基准，涵盖8个真实企业网络场景与73个合成零日漏洞，用于评估AI智能体的攻防能力。DeepSeek V4.1 Flash 1214 在攻击任务中以33.4分位居榜首，单次渗透成本仅0.23美元，显著优于Qwen4 Max等模型。",
+  "keyPoints": [
+    "首次提出面向红蓝对抗的AI智能体基准CyberWarBench",
+    "覆盖真实企业网络拓扑与合成零日漏洞的混合测试环境",
+    "DeepSeek V4.1 Flash 1214在攻击效率与成本控制上实现领先",
+    "攻击得分量化评估AI智能体的多跳渗透与策略规划能力",
+    "强调低成本、高成功率的自动化网络攻击现实可行性"
+  ],
+  "method": {
+    "problem": "缺乏可复现、贴近实战的AI智能体网络攻防能力评估基准",
+    "approach": "构建包含真实网络结构与合成漏洞的端到端红蓝对抗仿真环境",
+    "design": [
+      "设计8个基于真实企业IT架构的异构内网场景",
+      "注入73个可控触发条件的合成零日漏洞（含权限提升、横向移动等）",
+      "定义多阶段攻击成功路径与细粒度评分机制",
+      "支持API级交互与动作空间标准化（如SSH、HTTP、exploit调用）"
+    ],
+    "setup": "详见原文"
+  },
+  "conclusion": {
+    "findings": "AI智能体已具备低成本、自动化穿透企业内网的能力；攻击性能存在显著模型差异",
+    "impact": "推动AI安全评估从单点任务向系统性网络战能力演进，警示企业防御体系升级紧迫性",
+    "limitations": "合成漏洞真实性与真实APT行为建模仍需加强"
+  },
+  "mindmap": {
+    "type": "root",
+    "label": "CyberWarBen…",
+    "note": null,
+    "children": [
+      {
+        "type": "problem",
+        "label": "攻防评估缺失",
+        "note": "缺乏贴近真实企业网络与零日漏洞的AI能力基准",
+        "children": [],
+        "id": "n1-2"
+      },
+      {
+        "type": "method",
+        "label": "混合仿真基准",
+        "note": "融合8个真实网络拓扑+73个合成零日漏洞，支持API级交互",
+        "children": [],
+        "id": "n2-3"
+      },
+      {
+        "type": "contribution",
+        "label": "首个网络战基准",
+        "note": "首次定义多跳渗透路径评分、成本约束与红蓝双视角评估框架",
+        "children": [],
+        "id": "n3-4"
+      },
+      {
+        "type": "result",
+        "label": "DeepSeek登顶",
+        "note": "V4.1 Flash以33.4分、0.23美元单次成本获攻击榜第一",
+        "children": [],
+        "id": "n4-5"
+      },
+      {
+        "type": "impact",
+        "label": "安全范式警醒",
+        "note": "揭示AI驱动自动化攻击的现实威胁，倒逼防御智能化升级",
+        "children": [],
+        "id": "n5-6"
+      }
+    ],
+    "id": "n1"
+  },
+  "status": "reviewed",
+  "generatedBy": "llm",
+  "reviewedAt": null
+}
